@@ -52,6 +52,18 @@
    {
     "section": "gv5-172",
     "use": "List my card there and wonder after weeks why it has not sold."
+   },
+   {
+    "section": "gv5-116",
+    "use": "Run an online card shop beside my job until the shipping got too far behind."
+   },
+   {
+    "section": "gv5-151",
+    "use": "List cards in bulk with the upload template, though its condition values are being removed."
+   },
+   {
+    "section": "g203",
+    "use": "Escalate my refund request to it after the waiting week and keep my buyer protection in place."
    }
   ]
  },
@@ -92,6 +104,10 @@
    {
     "section": "g26",
     "use": "Buy the single cards my deck is still missing instead of opening more boxes."
+   },
+   {
+    "section": "gv15-11",
+    "use": "Apply its condition standards to call a card Lightly Played from the defects I can count."
    }
   ]
  },
@@ -124,6 +140,10 @@
    {
     "section": "g178",
     "use": "Buy the top-graded copy of a card I love, weighing its value as well as my liking."
+   },
+   {
+    "section": "gv15-10",
+    "use": "Track my grading submission's status while I wait for it to be received."
    }
   ]
  },
@@ -156,6 +176,10 @@
    {
     "section": "g171",
     "use": "Watch other collectors' haul videos for clues about restock days near me."
+   },
+   {
+    "section": "g214",
+    "use": "Watch opening streams live or from pre-chosen channels and record every pull I see."
    }
   ]
  },
@@ -180,6 +204,10 @@
    {
     "section": "g113",
     "use": "Set up or join a server to get closer to players and look for a group."
+   },
+   {
+    "section": "g100",
+    "use": "Share things in the store's server, which I've stopped doing since the owner never answered."
    }
   ]
  },
@@ -204,6 +232,14 @@
    {
     "section": "g171",
     "use": "Keep coming back on the weekday that seems to have the most product."
+   },
+   {
+    "section": "gv6-65",
+    "use": "Try to get a claim filed for the order that went wrong."
+   },
+   {
+    "section": "gv15-10",
+    "use": "Order sealed cards online and wait for the package to show up."
    }
   ]
  },
@@ -272,6 +308,10 @@
    {
     "section": "g50",
     "use": "Play practice games against other people online whenever I have time, without waiting for a store event."
+   },
+   {
+    "section": "g214",
+    "use": "Put its published pull rates next to my data as a reference."
    }
   ]
  },
@@ -292,6 +332,18 @@
    {
     "section": "g134",
     "use": "Find the game's community once I know I love the game."
+   },
+   {
+    "section": "g112",
+    "use": "Say I'm heading to the store so fellow players can come for a few games."
+   },
+   {
+    "section": "g118",
+    "use": "Ask the subreddit for help and thank everyone whose comments helped me."
+   },
+   {
+    "section": "gv3-60",
+    "use": "Post a critique of the subreddit together with proposals for change."
    }
   ]
  },
@@ -352,6 +404,10 @@
    {
     "section": "gv5-172",
     "use": "List my card there as well and get no buyer for weeks."
+   },
+   {
+    "section": "g174",
+    "use": "Buy a few loose packs instead of a whole display I cannot afford."
    }
   ]
  },
@@ -484,6 +540,10 @@
    {
     "section": "gv5-151",
     "use": "Sell through the app and find it slow for how popular it is."
+   },
+   {
+    "section": "g100",
+    "use": "Buy a lot of cards from one seller's live stream, until he banned me."
    }
   ]
  },
@@ -500,6 +560,10 @@
    {
     "section": "g69",
     "use": "Look up how card interactions work in the middle of our first games."
+   },
+   {
+    "section": "g191",
+    "use": "Search for print-run numbers to judge how scarce a printing really is."
    }
   ]
  },
@@ -516,6 +580,10 @@
    {
     "section": "g134",
     "use": "Play a bit online to see whether I want to dive back in."
+   },
+   {
+    "section": "g238",
+    "use": "Craft the cards I want for the deck with wildcards, which caps the swaps I can try."
    }
   ]
  },
@@ -708,6 +776,10 @@
    {
     "section": "gv3-42",
     "use": "Tried it for the feel I wanted and didn't get it, so I started my own game."
+   },
+   {
+    "section": "g21",
+    "use": "Play a loaner deck in a limited-time event without having to build it myself."
    }
   ]
  },
@@ -1188,6 +1260,49 @@
    {
     "section": "g174",
     "use": "Play the deck I like online because the paper list costs more than I will pay."
+   }
+  ]
+ },
+ {
+  "name": "Collectr",
+  "kind": "product",
+  "url": "https://getcollectr.com",
+  "domain": "getcollectr.com",
+  "placements": [
+   {
+    "section": "g157",
+    "use": "Look up where a new pull ranks among the best cards in our collection."
+   }
+  ]
+ },
+ {
+  "name": "Square",
+  "kind": "tool",
+  "url": "https://squareup.com",
+  "domain": "squareup.com",
+  "placements": [
+   {
+    "section": "gv5-151",
+    "use": "Build my shop's website, which is limited but fine for now."
+   }
+  ]
+ },
+ {
+  "name": "Shopify",
+  "kind": "tool",
+  "url": "https://www.shopify.com",
+  "domain": "shopify.com",
+  "placements": []
+ },
+ {
+  "name": "Etsy",
+  "kind": "tool",
+  "url": "https://www.etsy.com",
+  "domain": "etsy.com",
+  "placements": [
+   {
+    "section": "g178",
+    "use": "Buy a nice proxy of the alt-art card instead of paying for the real one."
    }
   ]
  }
