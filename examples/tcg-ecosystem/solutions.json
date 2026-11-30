@@ -180,6 +180,10 @@
    {
     "section": "g214",
     "use": "Watch opening streams live or from pre-chosen channels and record every pull I see."
+   },
+   {
+    "section": "gv7-12",
+    "use": "Watched a short video to learn deck size and energy requirements."
    }
   ]
  },
@@ -344,6 +348,14 @@
    {
     "section": "gv3-60",
     "use": "Post a critique of the subreddit together with proposals for change."
+   },
+   {
+    "section": "g64",
+    "use": "Use other players' responses when deciding whether to bring my deck to league."
+   },
+   {
+    "section": "gv7-217",
+    "use": "Consulted Pokémon forums to decide which cards to use."
    }
   ]
  },
@@ -1288,13 +1300,6 @@
   ]
  },
  {
-  "name": "Shopify",
-  "kind": "tool",
-  "url": "https://www.shopify.com",
-  "domain": "shopify.com",
-  "placements": []
- },
- {
   "name": "Etsy",
   "kind": "tool",
   "url": "https://www.etsy.com",
@@ -1303,6 +1308,66 @@
    {
     "section": "g178",
     "use": "Buy a nice proxy of the alt-art card instead of paying for the real one."
+   }
+  ]
+ },
+ {
+  "name": "Magic Online",
+  "kind": "product",
+  "url": "https://www.mtgo.com",
+  "domain": "www.mtgo.com",
+  "placements": [
+   {
+    "section": "g48",
+    "use": "Play matches online with a friend who can ask about each decision."
+   }
+  ]
+ },
+ {
+  "name": "Draftmancer",
+  "kind": "product",
+  "url": "https://draftmancer.com",
+  "domain": "draftmancer.com",
+  "placements": [
+   {
+    "section": "gv3-42",
+    "use": "Build a custom template to draft my Lorcana cube online."
+   }
+  ]
+ },
+ {
+  "name": "JudgeApps",
+  "kind": "product",
+  "url": "https://apps.magicjudges.org",
+  "domain": "apps.magicjudges.org",
+  "placements": [
+   {
+    "section": "gv3-93",
+    "use": "Check local competitive event listings before moving."
+   }
+  ]
+ },
+ {
+  "name": "Meetup",
+  "kind": "tool",
+  "url": "https://www.meetup.com",
+  "domain": "www.meetup.com",
+  "placements": [
+   {
+    "section": "g68",
+    "use": "Sign up for a recommended local game night before a work trip."
+   }
+  ]
+ },
+ {
+  "name": "Warhorn",
+  "kind": "tool",
+  "url": "https://warhorn.net",
+  "domain": "warhorn.net",
+  "placements": [
+   {
+    "section": "g106",
+    "use": "Post games and direct newcomers to introductory sessions."
    }
   ]
  }
