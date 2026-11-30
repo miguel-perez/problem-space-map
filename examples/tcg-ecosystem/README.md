@@ -2,12 +2,14 @@
 
 What people who play, collect, sell, teach or make card games are trying to do. The newest sources also include people organizing and attending physical tabletop sessions. Run `MAP=examples/tcg-ecosystem/map.json npm run dev` to open this version locally. The hosted example follows its own deployment schedule. [Hosted map](https://miguel.design/problem-space-map/tcg/)
 
+The last three tabletop field checks contributed four operator-acquired summaries and zero owner-interview rows. One group covers two people who reached a second venue. The other two concern going on standby and wanting a rematch. All three fall below this map’s four-account display threshold. The separate complete-game study has 285 operator-acquired summaries awaiting placement.
+
 ## What the map includes
 
 | Measure | Evidence in the 30 November 2026 build |
 |---|---|
-| Corpus | 7,457 operator-acquired summaries from 2,171 accounts, plus 332 summaries from five owner-interview accounts. The full graph has 7,789 summaries from 2,176 accounts. Public sources span different games, platforms and roles. These counts describe whom the research reached. |
-| Displayed hierarchy | 251 tasks raised by at least four accounts, under 68 goals and 16 purposes. The full graph contains 1,792 task groups. Footprints count distinct accounts within a group. An account can appear in several groups, and parent footprints include evidence from narrower child tasks omitted from this view. |
+| Corpus | 7,746 operator-acquired summaries from 2,321 accounts, plus 332 summaries from five owner-interview accounts. The full graph has 8,078 summaries from 2,326 accounts. Public sources span different games, platforms and roles. These counts describe whom the research reached. |
+| Displayed hierarchy | 251 tasks raised by at least four accounts, under 68 goals and 16 purposes. The full graph contains 1,795 task groups. Footprints count distinct accounts within a group. An account can appear in several groups, and parent footprints include evidence from narrower child tasks omitted from this view. |
 | Satisfaction | Models read a person's account of how a task went and cited a source statement for each decision. Among 3,525 operator account–task pairs, 3,460 received a score from 0 to 10 and 65 had insufficient evidence. Among 98 interview account–task pairs, 97 received scores and one had insufficient evidence. The map uses the mean of the numeric scores per task, rounded to one decimal. Every displayed task has at least one numeric value. |
 | Historical midpoint | The earlier coding rubric assigned 5 both to neutral outcomes and to missing evaluations. All 504 such historical ratings are marked as ambiguous in the research data, comprising 490 operator and 14 interview account–task pairs. They remain in the displayed average for continuity. The companion opportunity ranking excludes them from its informative mean. |
 | Products and tools | The map shows 86 products or tools in 171 placements across 90 tasks, at most four per task. Four previously published editorial placements used TCGplayer, Pokémon TCG Live, Pirate Ship and Scryfall. The remaining placements trace to a named use in an account. Where a logo is unavailable, the map shows the initial. |
