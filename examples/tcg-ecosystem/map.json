@@ -1,20 +1,20 @@
 {
   "title": "Card Game Ecosystem Problem Space Map",
-  "description": "What people who play, collect, sell, make and work around card games seek, including evidence from adjacent tabletop settings. 8,078 source summaries from 2,326 accounts.",
+  "description": "What people who play, collect, sell, make and work around card games seek, including evidence from adjacent tabletop settings. 8,161 source summaries from 2,380 accounts.",
   "siteUrl": "https://miguel.design/problem-space-map/tcg/",
   "levels": [
     "Purpose",
     "Goal",
     "Task"
   ],
-  "note": "From tcg-corpus-v21-08abc. The graph holds 7,746 operator-acquired summaries from 2,321 accounts and 332 summaries from 5 owner-interview accounts. Each of 251 tasks was raised by at least four accounts. Reach counts distinct accounts per task. Satisfaction is a model's reading of a person's statements, averaged per task. It was never measured. 66 reviewed person–task pairs lack evidence of an outcome and have no numeric value. 504 historical scores of 5 combine neutral and unstated outcomes. Every displayed task has at least one numeric score. Named products have a maximum of four placements per task; four historical editorial suggestions are identified in the research records.",
+  "note": "From tcg-corpus-v22. The graph holds 7,829 operator-acquired summaries from 2,375 accounts and 332 summaries from 5 owner-interview accounts. Each of 261 tasks was raised by at least four accounts. Reach counts distinct accounts per task. Satisfaction is a model's reading of a person's statements, averaged per task. It was never measured. 114 reviewed person–task pairs lack evidence of an outcome and have no numeric value. 504 historical scores of 5 combine neutral and unstated outcomes. 2 tasks lack a numeric score and use a neutral display height. Named products have a maximum of four placements per task; four historical editorial suggestions are identified in the research records.",
   "sections": [
     {
       "id": "n1",
       "level": 3,
       "label": "I work at making my deck do what I want it to",
       "parent": null,
-      "people": 248,
+      "people": 261,
       "satisfaction": 5
     },
     {
@@ -22,7 +22,7 @@
       "level": 3,
       "label": "I play for the love and fun of it, in my own way",
       "parent": null,
-      "people": 240,
+      "people": 287,
       "satisfaction": 5
     },
     {
@@ -30,7 +30,7 @@
       "level": 3,
       "label": "I want to play the game right and well, and see how far I can go",
       "parent": null,
-      "people": 290,
+      "people": 314,
       "satisfaction": 5
     },
     {
@@ -38,7 +38,7 @@
       "level": 3,
       "label": "I'm finding my way into the game and my place in it",
       "parent": null,
-      "people": 303,
+      "people": 344,
       "satisfaction": 5
     },
     {
@@ -46,7 +46,7 @@
       "level": 3,
       "label": "The people are what I come for",
       "parent": null,
-      "people": 254,
+      "people": 263,
       "satisfaction": 5
     },
     {
@@ -54,7 +54,7 @@
       "level": 3,
       "label": "I want the game to be there for other people, so I teach, host and bring them in",
       "parent": null,
-      "people": 311,
+      "people": 326,
       "satisfaction": 5
     },
     {
@@ -62,7 +62,7 @@
       "level": 3,
       "label": "I weigh what place the game has in my life",
       "parent": null,
-      "people": 173,
+      "people": 188,
       "satisfaction": 5
     },
     {
@@ -78,7 +78,7 @@
       "level": 3,
       "label": "The cards themselves matter to me: I love them, keep them and look into them",
       "parent": null,
-      "people": 179,
+      "people": 195,
       "satisfaction": 5
     },
     {
@@ -86,7 +86,7 @@
       "level": 3,
       "label": "I take care over how I get, pay for and part with cards",
       "parent": null,
-      "people": 471,
+      "people": 504,
       "satisfaction": 5
     },
     {
@@ -94,7 +94,7 @@
       "level": 3,
       "label": "I want the game made, run and played fairly, and I mind when it isn't",
       "parent": null,
-      "people": 252,
+      "people": 287,
       "satisfaction": 5
     },
     {
@@ -102,7 +102,7 @@
       "level": 3,
       "label": "I read the game's stories and am pulled in or left cold by how they are told",
       "parent": null,
-      "people": 11,
+      "people": 13,
       "satisfaction": 5
     },
     {
@@ -110,7 +110,7 @@
       "level": 3,
       "label": "I put what I know and feel about the game into something others can read, watch or hear",
       "parent": null,
-      "people": 133,
+      "people": 142,
       "satisfaction": 5
     },
     {
@@ -118,7 +118,7 @@
       "level": 3,
       "label": "I make a living, or part of one, from the game",
       "parent": null,
-      "people": 215,
+      "people": 216,
       "satisfaction": 5
     },
     {
@@ -134,7 +134,7 @@
       "level": 3,
       "label": "I make cards, card art and card games of my own and work at making them well",
       "parent": null,
-      "people": 92,
+      "people": 100,
       "satisfaction": 5
     },
     {
@@ -142,7 +142,7 @@
       "level": 2,
       "label": "I build my deck to a purpose, choosing each card for what it does there",
       "parent": "n1",
-      "people": 86,
+      "people": 90,
       "satisfaction": 5
     },
     {
@@ -150,7 +150,7 @@
       "level": 2,
       "label": "I pick the deck that fits me, the field I expect and the occasion",
       "parent": "n1",
-      "people": 111,
+      "people": 112,
       "satisfaction": 5
     },
     {
@@ -158,7 +158,7 @@
       "level": 2,
       "label": "I find out by trying what my cards and my deck are really worth",
       "parent": "n1",
-      "people": 95,
+      "people": 102,
       "satisfaction": 5
     },
     {
@@ -166,7 +166,7 @@
       "level": 2,
       "label": "I build from the cards I have or can get",
       "parent": "n1",
-      "people": 66,
+      "people": 67,
       "satisfaction": 5
     },
     {
@@ -174,7 +174,7 @@
       "level": 2,
       "label": "I play what I love and want my deck to be my own",
       "parent": "n2",
-      "people": 80,
+      "people": 81,
       "satisfaction": 5
     },
     {
@@ -182,7 +182,7 @@
       "level": 2,
       "label": "I take delight in building, trying and playing my decks",
       "parent": "n2",
-      "people": 75,
+      "people": 86,
       "satisfaction": 5
     },
     {
@@ -190,7 +190,7 @@
       "level": 2,
       "label": "I shape our games so they are fun for everyone at the table",
       "parent": "n2",
-      "people": 61,
+      "people": 70,
       "satisfaction": 5
     },
     {
@@ -198,7 +198,7 @@
       "level": 2,
       "label": "I enjoy the events and outings for themselves, whatever my result",
       "parent": "n2",
-      "people": 77,
+      "people": 79,
       "satisfaction": 5
     },
     {
@@ -206,7 +206,7 @@
       "level": 2,
       "label": "I think my way through a game: before it, during it and afterwards",
       "parent": "n3",
-      "people": 102,
+      "people": 110,
       "satisfaction": 5
     },
     {
@@ -214,7 +214,7 @@
       "level": 2,
       "label": "I feel a game swing for me or against me as it goes",
       "parent": "n3",
-      "people": 80,
+      "people": 84,
       "satisfaction": 5
     },
     {
@@ -222,7 +222,7 @@
       "level": 2,
       "label": "I want to know what the rules really require",
       "parent": "n3",
-      "people": 55,
+      "people": 62,
       "satisfaction": 5
     },
     {
@@ -230,7 +230,7 @@
       "level": 2,
       "label": "I want to get better and measure myself against stronger players",
       "parent": "n3",
-      "people": 110,
+      "people": 113,
       "satisfaction": 5
     },
     {
@@ -238,7 +238,7 @@
       "level": 2,
       "label": "I go after a result and feel how it comes out",
       "parent": "n3",
-      "people": 117,
+      "people": 122,
       "satisfaction": 5
     },
     {
@@ -246,7 +246,7 @@
       "level": 2,
       "label": "Something draws me to the game and I take it up",
       "parent": "n4",
-      "people": 130,
+      "people": 157,
       "satisfaction": 5
     },
     {
@@ -254,7 +254,7 @@
       "level": 2,
       "label": "I work out how things are done here and try to keep up",
       "parent": "n4",
-      "people": 87,
+      "people": 104,
       "satisfaction": 5
     },
     {
@@ -262,7 +262,7 @@
       "level": 2,
       "label": "I decide whether to turn up, and work up the nerve for it",
       "parent": "n4",
-      "people": 78,
+      "people": 80,
       "satisfaction": 5
     },
     {
@@ -270,7 +270,7 @@
       "level": 2,
       "label": "Once I try it, it is good and people make me welcome",
       "parent": "n4",
-      "people": 68,
+      "people": 70,
       "satisfaction": 5
     },
     {
@@ -278,7 +278,7 @@
       "level": 2,
       "label": "The friends and familiar faces around the game are what I value most",
       "parent": "n5",
-      "people": 93,
+      "people": 94,
       "satisfaction": 5
     },
     {
@@ -286,7 +286,7 @@
       "level": 2,
       "label": "I want people to play with, face to face",
       "parent": "n5",
-      "people": 73,
+      "people": 77,
       "satisfaction": 5
     },
     {
@@ -294,7 +294,7 @@
       "level": 2,
       "label": "I want to share the game with my family and see my child enjoy it",
       "parent": "n5",
-      "people": 55,
+      "people": 59,
       "satisfaction": 5
     },
     {
@@ -302,7 +302,7 @@
       "level": 2,
       "label": "I'm grateful for what people do for me and want to give something back",
       "parent": "n5",
-      "people": 42,
+      "people": 43,
       "satisfaction": 5
     },
     {
@@ -318,7 +318,7 @@
       "level": 2,
       "label": "I bring new people in and help them learn to play",
       "parent": "n6",
-      "people": 127,
+      "people": 135,
       "satisfaction": 5
     },
     {
@@ -326,7 +326,7 @@
       "level": 2,
       "label": "I put on events for others and care that they work for everyone",
       "parent": "n6",
-      "people": 93,
+      "people": 97,
       "satisfaction": 5
     },
     {
@@ -334,7 +334,7 @@
       "level": 2,
       "label": "I watch whether the scene around me is alive and will last",
       "parent": "n6",
-      "people": 54,
+      "people": 58,
       "satisfaction": 5
     },
     {
@@ -342,7 +342,7 @@
       "level": 2,
       "label": "I fit playing around the rest of my life and my energy, and miss it when I can't",
       "parent": "n7",
-      "people": 73,
+      "people": 74,
       "satisfaction": 5
     },
     {
@@ -350,7 +350,7 @@
       "level": 2,
       "label": "I ask whether the game is still worth what it takes from me",
       "parent": "n7",
-      "people": 68,
+      "people": 80,
       "satisfaction": 5
     },
     {
@@ -358,7 +358,7 @@
       "level": 2,
       "label": "I look back on what the game has been to me",
       "parent": "n7",
-      "people": 35,
+      "people": 37,
       "satisfaction": 5
     },
     {
@@ -406,7 +406,7 @@
       "level": 2,
       "label": "I collect the cards I love and the ones that mean something to me",
       "parent": "n9",
-      "people": 91,
+      "people": 94,
       "satisfaction": 5
     },
     {
@@ -414,7 +414,7 @@
       "level": 2,
       "label": "I keep my collection in order, look after it and work to complete it",
       "parent": "n9",
-      "people": 71,
+      "people": 73,
       "satisfaction": 5
     },
     {
@@ -422,7 +422,7 @@
       "level": 2,
       "label": "I'm curious about the cards as made things",
       "parent": "n9",
-      "people": 31,
+      "people": 35,
       "satisfaction": 5
     },
     {
@@ -430,7 +430,7 @@
       "level": 2,
       "label": "Getting to buy what I want is a struggle I plan around",
       "parent": "n10",
-      "people": 143,
+      "people": 148,
       "satisfaction": 5
     },
     {
@@ -438,7 +438,7 @@
       "level": 2,
       "label": "I keep my spending within what makes sense for me",
       "parent": "n10",
-      "people": 93,
+      "people": 115,
       "satisfaction": 5
     },
     {
@@ -454,7 +454,7 @@
       "level": 2,
       "label": "I decide what to sell, keep or pass on, and live with the choice",
       "parent": "n10",
-      "people": 109,
+      "people": 116,
       "satisfaction": 5
     },
     {
@@ -462,7 +462,7 @@
       "level": 2,
       "label": "I want a straight deal and set my terms to get one",
       "parent": "n10",
-      "people": 138,
+      "people": 140,
       "satisfaction": 5
     },
     {
@@ -486,7 +486,7 @@
       "level": 2,
       "label": "I take a stand on wrongs and arguments in the community",
       "parent": "n11",
-      "people": 54,
+      "people": 55,
       "satisfaction": 5
     },
     {
@@ -494,7 +494,7 @@
       "level": 2,
       "label": "I judge how well the game and its products are designed",
       "parent": "n11",
-      "people": 68,
+      "people": 98,
       "satisfaction": 5
     },
     {
@@ -502,7 +502,7 @@
       "level": 2,
       "label": "I judge how the company, organizers and shops treat players",
       "parent": "n11",
-      "people": 96,
+      "people": 101,
       "satisfaction": 5
     },
     {
@@ -510,7 +510,7 @@
       "level": 2,
       "label": "I follow a story from the game's world and react to how it is told",
       "parent": "n12",
-      "people": 11,
+      "people": 13,
       "satisfaction": 5
     },
     {
@@ -518,7 +518,7 @@
       "level": 2,
       "label": "I write up what I know and what I've been through",
       "parent": "n13",
-      "people": 47,
+      "people": 53,
       "satisfaction": 5
     },
     {
@@ -526,7 +526,7 @@
       "level": 2,
       "label": "I decide what goes into my video, show or survey and how",
       "parent": "n13",
-      "people": 69,
+      "people": 70,
       "satisfaction": 5
     },
     {
@@ -550,7 +550,7 @@
       "level": 2,
       "label": "I run my shop and keep it going",
       "parent": "nv3-1",
-      "people": 35,
+      "people": 36,
       "satisfaction": 5
     },
     {
@@ -558,7 +558,7 @@
       "level": 2,
       "label": "I build tools and analyses for the game, for myself and for others",
       "parent": "n13",
-      "people": 26,
+      "people": 28,
       "satisfaction": 5
     },
     {
@@ -582,7 +582,7 @@
       "level": 2,
       "label": "I design my own card game and work out its cards, rules, theme and balance",
       "parent": "nv5-1",
-      "people": 35,
+      "people": 38,
       "satisfaction": 5
     },
     {
@@ -590,7 +590,7 @@
       "level": 2,
       "label": "I get my own cards printed and made the way I want them, working out process, cost and quality",
       "parent": "nv5-1",
-      "people": 27,
+      "people": 30,
       "satisfaction": 5
     },
     {
@@ -606,7 +606,7 @@
       "level": 2,
       "label": "I choose the sleeves, boxes, mats and bags that go with my cards and judge how they serve me",
       "parent": "n9",
-      "people": 18,
+      "people": 28,
       "satisfaction": 5
     },
     {
@@ -662,7 +662,7 @@
       "level": 2,
       "label": "I design custom cards for a game I already play and work at making them fit and play well",
       "parent": "nv5-1",
-      "people": 10,
+      "people": 13,
       "satisfaction": 5
     },
     {
@@ -682,19 +682,35 @@
       "satisfaction": 5
     },
     {
+      "id": "bv22-replay",
+      "level": 2,
+      "label": "I find out what holds my interest in playing a game.",
+      "parent": "n2",
+      "people": 16,
+      "satisfaction": 5
+    },
+    {
+      "id": "bv22-medium",
+      "level": 2,
+      "label": "I weigh how I want to play the same game on screen or at the table.",
+      "parent": "n2",
+      "people": 8,
+      "satisfaction": 5
+    },
+    {
       "id": "g1g2",
       "level": 1,
       "label": "I put a card in or take it out by the job my deck needs done",
       "parent": "b1",
-      "people": 42,
-      "satisfaction": 6.1
+      "people": 44,
+      "satisfaction": 6.2
     },
     {
       "id": "g3",
       "level": 1,
       "label": "I find out how good a card, a list or a deck really is, often not what I first thought",
       "parent": "b3",
-      "people": 66,
+      "people": 67,
       "satisfaction": 5.9
     },
     {
@@ -702,7 +718,7 @@
       "level": 1,
       "label": "I take a card or a count on the say-so of players who know the deck",
       "parent": "b1",
-      "people": 12,
+      "people": 13,
       "satisfaction": 6.7
     },
     {
@@ -734,8 +750,8 @@
       "level": 1,
       "label": "I set out what I want this deck to do and build to that plan",
       "parent": "b1",
-      "people": 15,
-      "satisfaction": 6.2
+      "people": 16,
+      "satisfaction": 6.4
     },
     {
       "id": "g10",
@@ -750,7 +766,7 @@
       "level": 1,
       "label": "I choose my cards and decks for love and fun, not only for what wins",
       "parent": "b5",
-      "people": 37,
+      "people": 38,
       "satisfaction": 6.4
     },
     {
@@ -790,7 +806,7 @@
       "level": 1,
       "label": "My deck isn't doing what I built it to do",
       "parent": "b3",
-      "people": 15,
+      "people": 16,
       "satisfaction": 3.1
     },
     {
@@ -806,7 +822,7 @@
       "level": 1,
       "label": "I'm struck by how much a card or a deck can do",
       "parent": "b3",
-      "people": 16,
+      "people": 17,
       "satisfaction": 7.7
     },
     {
@@ -814,7 +830,7 @@
       "level": 1,
       "label": "This deck is a pleasure to play",
       "parent": "b6",
-      "people": 24,
+      "people": 25,
       "satisfaction": 8.4
     },
     {
@@ -822,15 +838,15 @@
       "level": 1,
       "label": "I enjoy the work of building, tuning and preparing decks",
       "parent": "b6",
-      "people": 10,
-      "satisfaction": 7.7
+      "people": 13,
+      "satisfaction": 7.8
     },
     {
       "id": "g23",
       "level": 1,
       "label": "I like trying what I haven't done before and finding out as I go",
       "parent": "b6",
-      "people": 19,
+      "people": 20,
       "satisfaction": 6.5
     },
     {
@@ -838,8 +854,8 @@
       "level": 1,
       "label": "I'm looking forward to the new cards and what they will do for my deck or my favourite",
       "parent": "b6",
-      "people": 17,
-      "satisfaction": 6.6
+      "people": 18,
+      "satisfaction": 6.7
     },
     {
       "id": "g25",
@@ -870,15 +886,15 @@
       "level": 1,
       "label": "I work out my line of play against what my opponent has or might have, at the table or beforehand",
       "parent": "b9",
-      "people": 64,
-      "satisfaction": 5.5
+      "people": 67,
+      "satisfaction": 5.6
     },
     {
       "id": "g33",
       "level": 1,
       "label": "Looking back, I see what I got wrong and should have played differently",
       "parent": "b9",
-      "people": 54,
+      "people": 57,
       "satisfaction": 4
     },
     {
@@ -886,7 +902,7 @@
       "level": 1,
       "label": "I work out what decided the game: my play, theirs or the draw",
       "parent": "b9",
-      "people": 27,
+      "people": 29,
       "satisfaction": 5.3
     },
     {
@@ -902,7 +918,7 @@
       "level": 1,
       "label": "I think this game is slipping away or already lost",
       "parent": "b10",
-      "people": 25,
+      "people": 26,
       "satisfaction": 3
     },
     {
@@ -918,16 +934,16 @@
       "level": 1,
       "label": "I'm pleased with a play I made or a card that came through for me",
       "parent": "b10",
-      "people": 19,
-      "satisfaction": 7.8
+      "people": 22,
+      "satisfaction": 8
     },
     {
       "id": "g39",
       "level": 1,
       "label": "That card or deck does too much to me, and I'm sore about losing to it",
       "parent": "b10",
-      "people": 19,
-      "satisfaction": 2.5
+      "people": 20,
+      "satisfaction": 2.4
     },
     {
       "id": "g40",
@@ -942,8 +958,8 @@
       "level": 1,
       "label": "I try to work out what this game's rules or card text actually require",
       "parent": "b11",
-      "people": 43,
-      "satisfaction": 4.4
+      "people": 50,
+      "satisfaction": 4.2
     },
     {
       "id": "g42",
@@ -974,8 +990,8 @@
       "level": 1,
       "label": "I'm struggling to keep up with what is going on in the game and its pace",
       "parent": "b15",
-      "people": 16,
-      "satisfaction": 3.1
+      "people": 18,
+      "satisfaction": 3
     },
     {
       "id": "g48",
@@ -1038,15 +1054,15 @@
       "level": 1,
       "label": "It hurts to lose or fall short when I wanted it badly",
       "parent": "b13",
-      "people": 26,
-      "satisfaction": 3.1
+      "people": 27,
+      "satisfaction": 3
     },
     {
       "id": "g57",
       "level": 1,
       "label": "I'm happy and proud of how I did, whether a win or a finish that shows I can hold my own",
       "parent": "b13",
-      "people": 57,
+      "people": 59,
       "satisfaction": 8
     },
     {
@@ -1078,8 +1094,8 @@
       "level": 1,
       "label": "Trying the game or an event for the first time, I find it more fun and easier than I expected and want more",
       "parent": "b17",
-      "people": 41,
-      "satisfaction": 7.9
+      "people": 43,
+      "satisfaction": 8
     },
     {
       "id": "g63",
@@ -1094,7 +1110,7 @@
       "level": 1,
       "label": "I decide whether to give this event a go",
       "parent": "b16",
-      "people": 36,
+      "people": 37,
       "satisfaction": 5.8
     },
     {
@@ -1110,7 +1126,7 @@
       "level": 1,
       "label": "Other parts of my life come first, and I fit the game around them",
       "parent": "b26",
-      "people": 22,
+      "people": 23,
       "satisfaction": 4.2
     },
     {
@@ -1126,7 +1142,7 @@
       "level": 1,
       "label": "I work out the practical side of getting to the event and into it",
       "parent": "b15",
-      "people": 18,
+      "people": 19,
       "satisfaction": 4.1
     },
     {
@@ -1166,7 +1182,7 @@
       "level": 1,
       "label": "I size up the place and the crowd before I commit to it",
       "parent": "b16",
-      "people": 5,
+      "people": 6,
       "satisfaction": 5.4
     },
     {
@@ -1302,7 +1318,7 @@
       "level": 1,
       "label": "I set my event's rules so everyone can join, enjoy it and be treated fairly",
       "parent": "b24",
-      "people": 11,
+      "people": 12,
       "satisfaction": 5.4
     },
     {
@@ -1310,7 +1326,7 @@
       "level": 1,
       "label": "I want an event that suits us to exist, so I run it, push for it or keep it going",
       "parent": "b24",
-      "people": 29,
+      "people": 30,
       "satisfaction": 5.4
     },
     {
@@ -1318,8 +1334,8 @@
       "level": 1,
       "label": "I care about getting the game across so each learner follows and enjoys it, and I like doing it",
       "parent": "b23",
-      "people": 24,
-      "satisfaction": 6.3
+      "people": 25,
+      "satisfaction": 6.2
     },
     {
       "id": "g106",
@@ -1334,8 +1350,8 @@
       "level": 1,
       "label": "I watch how alive the scene is: who turns up, what sells, whether it will hold",
       "parent": "b25",
-      "people": 29,
-      "satisfaction": 4.9
+      "people": 32,
+      "satisfaction": 4.8
     },
     {
       "id": "g110",
@@ -1398,7 +1414,7 @@
       "level": 1,
       "label": "I'm grateful to the people who go out of their way for me",
       "parent": "b21",
-      "people": 32,
+      "people": 33,
       "satisfaction": 8.2
     },
     {
@@ -1430,7 +1446,7 @@
       "level": 1,
       "label": "I want the game to be something my family and I share",
       "parent": "b20",
-      "people": 28,
+      "people": 30,
       "satisfaction": 6.9
     },
     {
@@ -1454,8 +1470,8 @@
       "level": 1,
       "label": "I pick the game that fits our table and time",
       "parent": "b7",
-      "people": 10,
-      "satisfaction": 7.2
+      "people": 12,
+      "satisfaction": 7.4
     },
     {
       "id": "g129",
@@ -1494,7 +1510,7 @@
       "level": 1,
       "label": "A series or character I already love pulls me into this card game, or back to it",
       "parent": "b14",
-      "people": 21,
+      "people": 23,
       "satisfaction": 7
     },
     {
@@ -1502,8 +1518,8 @@
       "level": 1,
       "label": "The game catches hold of me and I take it up, or come back to it",
       "parent": "b14",
-      "people": 54,
-      "satisfaction": 6.9
+      "people": 60,
+      "satisfaction": 7
     },
     {
       "id": "g136",
@@ -1534,7 +1550,7 @@
       "level": 1,
       "label": "I'm losing my drive to keep playing",
       "parent": "b27",
-      "people": 10,
+      "people": 11,
       "satisfaction": 3.1
     },
     {
@@ -1542,16 +1558,16 @@
       "level": 1,
       "label": "The direction the game and its scene have taken has cooled me on it",
       "parent": "b27",
-      "people": 26,
-      "satisfaction": 2.8
+      "people": 28,
+      "satisfaction": 2.7
     },
     {
       "id": "g141",
       "level": 1,
       "label": "Keeping up costs me more money and time than it gives back, so I cut back or let it go",
       "parent": "b27",
-      "people": 14,
-      "satisfaction": 3.3
+      "people": 16,
+      "satisfaction": 3.2
     },
     {
       "id": "g142",
@@ -1562,11 +1578,19 @@
       "satisfaction": 3.2
     },
     {
+      "id": "g145",
+      "level": 1,
+      "label": "That game or shop meant a lot to me, and I feel its ending",
+      "parent": "b28",
+      "people": 4,
+      "satisfaction": 4.2
+    },
+    {
       "id": "g146",
       "level": 1,
       "label": "I hold on to the memories of events and earlier days in the game",
       "parent": "b28",
-      "people": 22,
+      "people": 23,
       "satisfaction": 7.5
     },
     {
@@ -1582,8 +1606,8 @@
       "level": 1,
       "label": "I judge how well a game is designed from playing it and from learning why it is built that way",
       "parent": "b45",
-      "people": 32,
-      "satisfaction": 6
+      "people": 44,
+      "satisfaction": 6.1
     },
     {
       "id": "g150",
@@ -1598,7 +1622,7 @@
       "level": 1,
       "label": "I think the company or the organizers are treating players badly",
       "parent": "b46",
-      "people": 22,
+      "people": 23,
       "satisfaction": 2.6
     },
     {
@@ -1678,7 +1702,7 @@
       "level": 1,
       "label": "The product I want is scarce, so every sell-out or lost lottery stings and every purchase is a relief",
       "parent": "b37",
-      "people": 35,
+      "people": 36,
       "satisfaction": 4.4
     },
     {
@@ -1702,7 +1726,7 @@
       "level": 1,
       "label": "I hold my buying to what my budget allows and what I'll really use",
       "parent": "b38",
-      "people": 36,
+      "people": 38,
       "satisfaction": 5.2
     },
     {
@@ -1790,8 +1814,8 @@
       "level": 1,
       "label": "I'm curious about where a card came from and how it was made, and look closely to find out",
       "parent": "b36",
-      "people": 21,
-      "satisfaction": 5.4
+      "people": 22,
+      "satisfaction": 5.3
     },
     {
       "id": "g191",
@@ -1830,8 +1854,8 @@
       "level": 1,
       "label": "I regret having let my cards go",
       "parent": "b40",
-      "people": 12,
-      "satisfaction": 3
+      "people": 13,
+      "satisfaction": 2.9
     },
     {
       "id": "g197",
@@ -1846,7 +1870,7 @@
       "level": 1,
       "label": "I sell my cards because I need the money for something in my life",
       "parent": "b40",
-      "people": 15,
+      "people": 16,
       "satisfaction": 5.7
     },
     {
@@ -1870,7 +1894,7 @@
       "level": 1,
       "label": "I like my cards going to people who can use or look after them",
       "parent": "b40",
-      "people": 12,
+      "people": 13,
       "satisfaction": 7.1
     },
     {
@@ -1878,8 +1902,8 @@
       "level": 1,
       "label": "When an order or a deal goes wrong, I push to be put right",
       "parent": "b41",
-      "people": 27,
-      "satisfaction": 3.4
+      "people": 29,
+      "satisfaction": 3.3
     },
     {
       "id": "g204",
@@ -1934,7 +1958,7 @@
       "level": 1,
       "label": "I decide to set down my own experience and feelings about the game in writing",
       "parent": "b48",
-      "people": 8,
+      "people": 9,
       "satisfaction": 5
     },
     {
@@ -1950,7 +1974,7 @@
       "level": 1,
       "label": "I decide what my survey, ranking or compilation should count",
       "parent": "b49",
-      "people": 9,
+      "people": 10,
       "satisfaction": 5
     },
     {
@@ -1966,8 +1990,16 @@
       "level": 1,
       "label": "The story pulls me in, moves me or pleases me",
       "parent": "b47",
-      "people": 8,
-      "satisfaction": 7.1
+      "people": 9,
+      "satisfaction": 7.2
+    },
+    {
+      "id": "g222",
+      "level": 1,
+      "label": "The story leaves me cold or lets me down on something I care about",
+      "parent": "b47",
+      "people": 4,
+      "satisfaction": 2.5
     },
     {
       "id": "g223",
@@ -2024,6 +2056,14 @@
       "parent": "bv3-1",
       "people": 4,
       "satisfaction": 4
+    },
+    {
+      "id": "gv3-23",
+      "level": 1,
+      "label": "I want to give the community something of real value, free, not just talk at it",
+      "parent": "b48",
+      "people": 5,
+      "satisfaction": 3
     },
     {
       "id": "gv3-33",
@@ -2142,8 +2182,24 @@
       "level": 1,
       "label": "I'm excited ahead of my first event at a new place",
       "parent": "b8",
-      "people": 4,
+      "people": 5,
       "satisfaction": 8
+    },
+    {
+      "id": "gv4-10",
+      "level": 1,
+      "label": "I pick up a new card game quickly, helped by the games I already know",
+      "parent": "b15",
+      "people": 4,
+      "satisfaction": 7.3
+    },
+    {
+      "id": "gv4-25",
+      "level": 1,
+      "label": "I drop learning something when the effort outweighs what it gives me or how much I care",
+      "parent": "b27",
+      "people": 4,
+      "satisfaction": 1.7
     },
     {
       "id": "gv4-29",
@@ -2174,7 +2230,7 @@
       "level": 1,
       "label": "I justify what I spend by how much I love it",
       "parent": "b38",
-      "people": 4,
+      "people": 5,
       "satisfaction": 8
     },
     {
@@ -2222,16 +2278,16 @@
       "level": 1,
       "label": "I judge sleeves, mats, binders and bags by how they feel and hold up in use",
       "parent": "bv5-5",
-      "people": 6,
-      "satisfaction": 6
+      "people": 10,
+      "satisfaction": 6.4
     },
     {
       "id": "gv5-79",
       "level": 1,
       "label": "I judge sleeves and accessories by how they look, what they cost and whether they add anything",
       "parent": "bv5-5",
-      "people": 7,
-      "satisfaction": 6.4
+      "people": 10,
+      "satisfaction": 6.1
     },
     {
       "id": "gv5-89",
@@ -2390,7 +2446,7 @@
       "level": 1,
       "label": "I design my game around the people I'm making it for",
       "parent": "bv5-1",
-      "people": 5,
+      "people": 6,
       "satisfaction": 5.8
     },
     {
@@ -2462,8 +2518,8 @@
       "level": 1,
       "label": "A card or a box at a good price tempts me and I go for it",
       "parent": "b38",
-      "people": 9,
-      "satisfaction": 7.2
+      "people": 12,
+      "satisfaction": 7.5
     },
     {
       "id": "gv6-70",
@@ -2490,6 +2546,14 @@
       "satisfaction": 1.7
     },
     {
+      "id": "gv6-164",
+      "level": 1,
+      "label": "I see a game I like and want to make my own, different version of it",
+      "parent": "bv5-1",
+      "people": 4,
+      "satisfaction": 5
+    },
+    {
       "id": "gv6-186",
       "level": 1,
       "label": "I use the cards my pupils are obsessed with as a classroom reward and work out how to get them and hand them out",
@@ -2502,7 +2566,7 @@
       "level": 1,
       "label": "I work out as a parent what my child needs to start actually playing the game",
       "parent": "b20",
-      "people": 5,
+      "people": 6,
       "satisfaction": 5.2
     },
     {
@@ -2542,16 +2606,16 @@
       "level": 1,
       "label": "I pass on a product whose price isn't worth what's in it for me",
       "parent": "b38",
-      "people": 5,
-      "satisfaction": 5.8
+      "people": 7,
+      "satisfaction": 4.9
     },
     {
       "id": "gv7-212",
       "level": 1,
       "label": "I'm trying to get a local scene started for my game and look for the players and the shop it needs",
       "parent": "b23",
-      "people": 5,
-      "satisfaction": 4
+      "people": 7,
+      "satisfaction": 3.6
     },
     {
       "id": "gv7-213",
@@ -2566,8 +2630,8 @@
       "level": 1,
       "label": "I work out which decks and card pool to start newcomers on",
       "parent": "b23",
-      "people": 15,
-      "satisfaction": 5.3
+      "people": 16,
+      "satisfaction": 5.5
     },
     {
       "id": "gv7-220",
@@ -2576,6 +2640,14 @@
       "parent": "b24",
       "people": 5,
       "satisfaction": 9
+    },
+    {
+      "id": "gv7-249",
+      "level": 1,
+      "label": "I work out a way of sorting and storing my cards that will hold as the collection grows",
+      "parent": "b35",
+      "people": 4,
+      "satisfaction": 5
     },
     {
       "id": "gv7-258",
@@ -2688,6 +2760,30 @@
       "parent": "b23",
       "people": 6,
       "satisfaction": 7.3
+    },
+    {
+      "id": "gv22-11",
+      "level": 1,
+      "label": "I compare what I can do and how play feels in the tabletop and digital versions.",
+      "parent": "bv22-medium",
+      "people": 7,
+      "satisfaction": 7.8
+    },
+    {
+      "id": "gv22-83",
+      "level": 1,
+      "label": "I weigh the appeal of a card game against my expected spending to stay competitive or keep collecting.",
+      "parent": "b38",
+      "people": 4,
+      "satisfaction": 3
+    },
+    {
+      "id": "gv22-135",
+      "level": 1,
+      "label": "I try the game and feel little pull to play it again.",
+      "parent": "bv22-replay",
+      "people": 4,
+      "satisfaction": 3.8
     }
   ],
   "solutions": [
@@ -2904,6 +3000,10 @@
         {
           "section": "g100",
           "use": "Share things in the store's server, which I've stopped doing since the owner never answered."
+        },
+        {
+          "section": "g108",
+          "use": "Keep a friendly space for the people coming to our regular KeyForge night."
         }
       ]
     },
@@ -3132,6 +3232,10 @@
         {
           "section": "g137",
           "use": "Order several ready-built decks at once to get started."
+        },
+        {
+          "section": "gv5-79",
+          "use": "Bought the pack of 250 dividers there for about $20."
         }
       ]
     },
