@@ -1,13 +1,13 @@
 {
   "title": "Card Game Ecosystem Problem Space Map",
-  "description": "What people who play, collect, sell, make and work around card games seek, including evidence from adjacent tabletop settings. 7,792 source summaries from 2,179 accounts.",
+  "description": "What people who play, collect, sell, make and work around card games seek, including evidence from adjacent tabletop settings. 7,793 source summaries from 2,180 accounts.",
   "siteUrl": "https://miguel.design/problem-space-map/tcg/",
   "levels": [
     "Purpose",
     "Goal",
     "Task"
   ],
-  "note": "From tcg-corpus-v21-08ab. The graph holds 7,460 operator-acquired summaries from 2,174 accounts and 332 summaries from 5 owner-interview accounts. Each of 251 tasks was raised by at least four accounts. Reach counts distinct accounts per task. Satisfaction is a model's reading of a person's statements, averaged per task. It was never measured. 66 reviewed person–task pairs lack evidence of an outcome and have no numeric value. 504 historical scores of 5 combine neutral and unstated outcomes. Every displayed task has at least one numeric score. Named products have a maximum of four placements per task; four historical editorial suggestions are identified in the research records.",
+  "note": "From tcg-corpus-v21-08abc. The graph holds 7,461 operator-acquired summaries from 2,175 accounts and 332 summaries from 5 owner-interview accounts. Each of 251 tasks was raised by at least four accounts. Reach counts distinct accounts per task. Satisfaction is a model's reading of a person's statements, averaged per task. It was never measured. 66 reviewed person–task pairs lack evidence of an outcome and have no numeric value. 504 historical scores of 5 combine neutral and unstated outcomes. Every displayed task has at least one numeric score. Named products have a maximum of four placements per task; four historical editorial suggestions are identified in the research records.",
   "sections": [
     {
       "id": "n1",
