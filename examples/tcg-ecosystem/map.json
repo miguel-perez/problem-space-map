@@ -1,13 +1,13 @@
 {
   "title": "Card Game Ecosystem Problem Space Map",
-  "description": "What people who play, collect, sell, make and work around card games seek, including evidence from adjacent tabletop settings. 7,789 source summaries from 2,176 accounts.",
+  "description": "What people who play, collect, sell, make and work around card games seek, including evidence from adjacent tabletop settings. 7,790 source summaries from 2,177 accounts.",
   "siteUrl": "https://miguel.design/problem-space-map/tcg/",
   "levels": [
     "Purpose",
     "Goal",
     "Task"
   ],
-  "note": "From tcg-corpus-v21. The graph holds 7,457 operator-acquired summaries from 2,171 accounts and 332 summaries from 5 owner-interview accounts. Each of 251 tasks was raised by at least four accounts. Reach counts distinct accounts per task. Satisfaction is a model's reading of a person's statements, averaged per task. It was never measured. 66 reviewed person–task pairs lack evidence of an outcome and have no numeric value. 504 historical scores of 5 combine neutral and unstated outcomes. Every displayed task has at least one numeric score. Named products have a maximum of four placements per task; four historical editorial suggestions are identified in the research records.",
+  "note": "From tcg-corpus-v21-08a. The graph holds 7,458 operator-acquired summaries from 2,172 accounts and 332 summaries from 5 owner-interview accounts. Each of 251 tasks was raised by at least four accounts. Reach counts distinct accounts per task. Satisfaction is a model's reading of a person's statements, averaged per task. It was never measured. 66 reviewed person–task pairs lack evidence of an outcome and have no numeric value. 504 historical scores of 5 combine neutral and unstated outcomes. Every displayed task has at least one numeric score. Named products have a maximum of four placements per task; four historical editorial suggestions are identified in the research records.",
   "sections": [
     {
       "id": "n1",
@@ -46,7 +46,7 @@
       "level": 3,
       "label": "The people are what I come for",
       "parent": null,
-      "people": 251,
+      "people": 252,
       "satisfaction": 5
     },
     {
@@ -286,7 +286,7 @@
       "level": 2,
       "label": "I want people to play with, face to face",
       "parent": "n5",
-      "people": 70,
+      "people": 71,
       "satisfaction": 5
     },
     {
