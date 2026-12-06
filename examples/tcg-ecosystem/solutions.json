@@ -108,6 +108,10 @@
    {
     "section": "gv15-11",
     "use": "Apply its condition standards to call a card Lightly Played from the defects I can count."
+   },
+   {
+    "section": "gv6-70",
+    "use": "I compare local shop box prices against TCGplayer price and won't pay above it."
    }
   ]
  },
@@ -184,6 +188,10 @@
    {
     "section": "gv7-12",
     "use": "Watched a short video to learn deck size and energy requirements."
+   },
+   {
+    "section": "gv22-61",
+    "use": "I watch YouTube videos of tournament games to get better."
    }
   ]
  },
@@ -216,6 +224,30 @@
    {
     "section": "g108",
     "use": "Keep a friendly space for the people coming to our regular KeyForge night."
+   },
+   {
+    "section": "gv36-5",
+    "use": "We use Discord, which has the per-person volume controls I miss."
+   },
+   {
+    "section": "gv36-29",
+    "use": "I play Pokemon over Discord webcam, which is awful."
+   },
+   {
+    "section": "gv33-110",
+    "use": "I'll put the new SpellTable alternative on my Discord."
+   },
+   {
+    "section": "gv36-3",
+    "use": "I'm using the community Discord to find cEDH games on SpellTable."
+   },
+   {
+    "section": "gv33-38",
+    "use": "Rules comments come through Discord, and I don't want to spend more time there just to not miss one."
+   },
+   {
+    "section": "gv38-4",
+    "use": "I joined a ranked sim league Discord to find practice games, but it is almost dead."
    }
   ]
  },
@@ -320,6 +352,22 @@
    {
     "section": "g214",
     "use": "Put its published pull rates next to my data as a reference."
+   },
+   {
+    "section": "g42",
+    "use": "I play ranked games on Live and its pairings feel rigged to me."
+   },
+   {
+    "section": "gv36-5",
+    "use": "I played Live and it barely feels like a game."
+   },
+   {
+    "section": "g17",
+    "use": "I test and tweak my copied list on PTCG Live."
+   },
+   {
+    "section": "g134",
+    "use": "I started playing TCG Live online to get back into the game."
    }
   ]
  },
@@ -480,6 +528,10 @@
    {
     "section": "gv6-186",
     "use": "Ask friends there for old cards gathering dust that I can hand out in class."
+   },
+   {
+    "section": "gv7-212",
+    "use": "I posted on the group's Facebook page and recommend the Wargamer Opponents Wanted page."
    }
   ]
  },
@@ -604,6 +656,14 @@
    {
     "section": "g238",
     "use": "Craft the cards I want for the deck with wildcards, which caps the swaps I can try."
+   },
+   {
+    "section": "gv37-17",
+    "use": "I used Arena's hidden replay debug option, and it seems to have been removed."
+   },
+   {
+    "section": "gv26-39",
+    "use": "I've given up on Arena; it's just not for me."
    }
   ]
  },
@@ -772,6 +832,10 @@
    {
     "section": "g216",
     "use": "Post some painting videos as reels for more views while keeping the calmer long ones."
+   },
+   {
+    "section": "gv5-80",
+    "use": "I saw this deck box popping off on Instagram and knew I had to get it."
    }
   ]
  },
@@ -1076,6 +1140,38 @@
    {
     "section": "g73",
     "use": "Play over webcam with strangers, which I was too anxious to try until recently."
+   },
+   {
+    "section": "g14",
+    "use": "I join SpellTable lobbies titled by power level hoping for a fair match."
+   },
+   {
+    "section": "g62",
+    "use": "I played my first three Commander games on SpellTable."
+   },
+   {
+    "section": "g78",
+    "use": "I play EDH games in SpellTable lobbies."
+   },
+   {
+    "section": "gv36-4",
+    "use": "I play on SpellTable with two flex lights set at the right angle."
+   },
+   {
+    "section": "gv36-5",
+    "use": "I search cards in SpellTable but the list is one unsortable column."
+   },
+   {
+    "section": "gv36-29",
+    "use": "SpellTable gave me a better webcam experience when I played Magic."
+   },
+   {
+    "section": "gv36-3",
+    "use": "I'm looking at SpellTable to get more EDH games without driving to another store."
+   },
+   {
+    "section": "gv36-31",
+    "use": "My work laptop blocks Discord's web app but not SpellTable, so I play there."
    }
   ]
  },
@@ -1136,6 +1232,10 @@
    {
     "section": "g113",
     "use": "Play online because nobody else in my town plays, though it only scratches the itch so far."
+   },
+   {
+    "section": "gv36-31",
+    "use": "I've played a lot on OCTGN but don't know where to start with this plugin."
    }
   ]
  },
@@ -1280,6 +1380,22 @@
    {
     "section": "g174",
     "use": "Play the deck I like online because the paper list costs more than I will pay."
+   },
+   {
+    "section": "gv36-31",
+    "use": "I play on Talishar but get confused by its interface."
+   },
+   {
+    "section": "g18",
+    "use": "I plan to put potential lists into practice on Talishar first."
+   },
+   {
+    "section": "g67",
+    "use": "Talishar has become my backup for practice since my Armory is an hour away."
+   },
+   {
+    "section": "gv20-31",
+    "use": "I played heavily on Talishar and got good at beating its AI."
    }
   ]
  },
