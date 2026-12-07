@@ -185,14 +185,14 @@ b39-179,level2,I care about my work for the hobby and what it achieves,n39-20,I 
 b39-180,level2,I judge whether what I am offered for my work at events is fair,n39-20,I make my work and business in the hobby viable and worthwhile,9,9
 b39-181,level2,"I judge whether the companies, organisers and markets behind a game treat players fairly",n39-21,I judge whether those who run and sell a game treat its players fairly,86,72
 b39-182,level2,I want my game's community to thrive and be treated well,n39-21,I judge whether those who run and sell a game treat its players fairly,27,25
-g39-1,level1,I work out the best play from the board and what my opponent may hold,b39-1,I work out how to win from the game in front of me,114,56
+g39-1,level1,I work out the best play from the board and what my opponent may hold,b39-1,I work out how to win from the game in front of me,115,56
 g39-2,level1,I decide how to play given how the match is going,b39-1,I work out how to win from the game in front of me,8,8
-g39-3,level1,"I feel the danger, relief or luck of how a game is turning for me",b39-1,I work out how to win from the game in front of me,37,27
-g39-4,level1,"I work out what really decided a result: luck, the matchup, or one particular play",b39-1,I work out how to win from the game in front of me,34,29
+g39-3,level1,I judge how much danger I am in and whether I can still win as the game turns,b39-1,I work out how to win from the game in front of me,20,17
+g39-4,level1,"I work out what really decided a result: luck, the matchup, or one particular play",b39-1,I work out how to win from the game in front of me,35,30
 g39-5,level1,I gauge my chances against a particular matchup or field,b39-1,I work out how to win from the game in front of me,29,21
 g39-7,level1,I decide whether a game is still worth playing out,b39-1,I work out how to win from the game in front of me,7,7
 g39-8,level1,I appraise being singled out by other players at a multiplayer table,b39-1,I work out how to win from the game in front of me,4,4
-g39-9,level1,I follow how a game's fortunes and my opponent's plays turn out as I play,b39-1,I work out how to win from the game in front of me,27,18
+g39-9,level1,I follow how a game's fortunes and my opponent's plays turn out as I play,b39-1,I work out how to win from the game in front of me,42,26
 g39-10,level1,I read how the game in front of me is turning and act on it,b39-1,I work out how to win from the game in front of me,12,11
 g39-11,level1,I come to understand how the game really works so I can play better,b39-2,I work out how to build and play my decks well,16,16
 g39-12,level1,I work out how to play this game to beat my opponent,b39-2,I work out how to build and play my decks well,18,17
@@ -213,28 +213,27 @@ g39-30,level1,I want to build proficiency with a deck through practice,b39-2,I w
 g39-31,level1,I recognize where my own judgment or play went wrong,b39-2,I work out how to build and play my decks well,15,14
 g39-32,level1,I decide how to play from what my deck and my opponent's deck are doing in the game,b39-2,I work out how to build and play my decks well,24,19
 g39-33,level1,I try to make sense of how the rules and procedures work,b39-2,I work out how to build and play my decks well,6,6
-g39-35,level1,I look back on my play to see what went wrong and what to do differently,b39-3,I work at understanding the game and improving my play,88,54
+g39-35,level1,I look back on my play to see what went wrong and what to do differently,b39-3,I work at understanding the game and improving my play,89,55
 g39-36,level1,I look for practice and review that will make me play better,b39-3,I work at understanding the game and improving my play,35,30
-g39-37,level1,I take losses and mistakes as part of learning and keep playing,b39-3,I work at understanding the game and improving my play,9,9
+g39-37,level1,I take losses and mistakes as part of learning and keep playing,b39-3,I work at understanding the game and improving my play,11,11
 g39-38,level1,I recognize that I need more practice or preparation to perform as I want,b39-3,I work at understanding the game and improving my play,13,11
-g39-41,level1,I value seeing myself get better at the game,b39-3,I work at understanding the game and improving my play,10,10
 g39-42,level1,I want to understand the game well enough to play it well,b39-3,I work at understanding the game and improving my play,17,16
 g39-43,level1,I plan plays and builds to get ahead or guard against what could beat me,b39-3,I work at understanding the game and improving my play,21,17
 g39-45,level1,I look back at my play and mistakes to do better next time,b39-3,I work at understanding the game and improving my play,21,15
 g39-47,level1,I commit fully to competing to win,b39-3,I work at understanding the game and improving my play,4,4
 g39-48,level1,I decide whether to keep going in a losing position or give up,b39-3,I work at understanding the game and improving my play,9,8
-g39-49,level1,I come to understand how the game or its tools work,b39-3,I work at understanding the game and improving my play,13,12
+g39-49,level1,I come to understand how the game or its tools work,b39-3,I work at understanding the game and improving my play,14,13
 g39-50,level1,"I resolve to learn, improve or try again so I do better next time",b39-3,I work at understanding the game and improving my play,17,16
-g39-51,level1,I recognize my own growing competence in the game or my role,b39-3,I work at understanding the game and improving my play,8,8
+g39-51,level1,I recognize my own growing competence in the game or my role,b39-3,I work at understanding the game and improving my play,13,13
 g39-52,level1,I judge whether my deck and competitive choices will serve me,b39-3,I work at understanding the game and improving my play,10,10
-g39-54,level1,I judge and adjust which cards and counts belong in my deck so it works the way I intend,b39-4,I shape my deck so it works the way I intend,168,90
+g39-54,level1,I judge and adjust which cards and counts belong in my deck so it works the way I intend,b39-4,I shape my deck so it works the way I intend,169,90
 g39-55,level1,I get the specific cards and copies a deck needs,b39-4,I shape my deck so it works the way I intend,24,17
 g39-56,level1,I come to understand what my deck is really about and how it wins,b39-4,I shape my deck so it works the way I intend,11,8
 g39-59,level1,I work out which deck and plays will do well against the field I expect,b39-5,I build and choose decks that suit me and can win,88,58
 g39-60,level1,"I choose which deck, leader or hero to play by how it suits me and how well I think it will do",b39-5,I build and choose decks that suit me and can win,47,34
 g39-61,level1,I judge whether a card or deck earns its place by how it actually performed in play,b39-5,I build and choose decks that suit me and can win,62,39
 g39-62,level1,"I size up how strong or balanced a card, deck or game's power level is or will become",b39-5,I build and choose decks that suit me and can win,23,20
-g39-63,level1,"I enjoy seeing my deck, card or combo do what I want it to",b39-5,I build and choose decks that suit me and can win,13,13
+g39-63,level1,I play my deck's cards and combos and enjoy seeing them come off,b39-5,I build and choose decks that suit me and can win,13,13
 g39-64,level1,I react to how new cards change what my favoured deck can do,b39-5,I build and choose decks that suit me and can win,14,5
 g39-66,level1,I want to know how strong my deck really is,b39-6,I size up how my deck will stand against what I face,29,28
 g39-67,level1,I gauge my chances with my deck before I play,b39-6,I size up how my deck will stand against what I face,20,16
@@ -243,10 +242,10 @@ g39-69,level1,I anticipate what decks I will face or what the game will bring,b3
 g39-70,level1,"I see that a deck's power, not just my play, decides whether I can keep up",b39-6,I size up how my deck will stand against what I face,5,5
 g39-72,level1,I settle which deck will serve me best at an event and get it ready,b39-6,I size up how my deck will stand against what I face,41,33
 g39-73,level1,I want my deck to compete and do well at events,b39-7,I want my deck to prove itself and succeed in play,11,9
-g39-74,level1,I feel validated when my deck or my choices prove themselves in play,b39-7,I want my deck to prove itself and succeed in play,23,20
+g39-74,level1,"I take stock of how my deck, cards or choices came through when they succeeded in play",b39-7,I want my deck to prove itself and succeed in play,23,20
 g39-75,level1,I want to prove myself or my deck after doubt or defeat,b39-7,I want my deck to prove itself and succeed in play,7,6
-g39-76,level1,I feel discouraged when my deck fails me or cannot compete,b39-7,I want my deck to prove itself and succeed in play,22,20
-g39-77,level1,I enjoy getting one over on opponents with my deck,b39-7,I want my deck to prove itself and succeed in play,5,5
+g39-76,level1,I take stock of a deck that fails to compete or wears me down in play,b39-7,I want my deck to prove itself and succeed in play,22,20
+g39-77,level1,I play a deck that frustrates or tests my opponents,b39-7,I want my deck to prove itself and succeed in play,5,5
 g39-78,level1,I work out where I stand and what I still need to reach my goal in an event,b39-8,I size up my prospects in competition,23,13
 g39-79,level1,I weigh my chances against the particular opponent or matchup I face,b39-8,I size up my prospects in competition,16,13
 g39-80,level1,I keep my expectations modest so I can meet them,b39-8,I size up my prospects in competition,4,4
@@ -260,50 +259,49 @@ g39-89,level1,I think through how to build or play to win,b39-10,I play to compe
 g39-95,level1,I look for a way to improve as a player and compete,b39-12,"I put my own effort into growing within the game as a player, maker or professional",6,6
 g39-96,level1,I make my own game content and judge how well it works,b39-12,"I put my own effort into growing within the game as a player, maker or professional",11,8
 g39-97,level1,I work to establish myself and do good work as a paid Magic creator or official,b39-12,"I put my own effort into growing within the game as a player, maker or professional",6,4
-g39-98,level1,I feel proud or joyful at what I achieved in a game or event,b39-13,I feel and deal with what my results and setbacks mean to me,58,47
-g39-99,level1,I feel hurt as my result falls short of what I wanted or needed,b39-13,I feel and deal with what my results and setbacks mean to me,26,21
-g39-100,level1,I weigh what went right against what went wrong to judge how good my overall result was,b39-13,I feel and deal with what my results and setbacks mean to me,16,15
+g39-98,level1,"I celebrate a win, placing or qualification I achieved in a game or event",b39-13,I feel and deal with what my results and setbacks mean to me,50,40
+g39-99,level1,I take in a loss or result that falls short of what I wanted or needed,b39-13,I feel and deal with what my results and setbacks mean to me,27,21
+g39-100,level1,I weigh what went right against what went wrong to judge how good my overall result was,b39-13,I feel and deal with what my results and setbacks mean to me,25,20
 g39-101,level1,I want to make good on an earlier defeat,b39-13,I feel and deal with what my results and setbacks mean to me,5,4
-g39-103,level1,I feel the sting of losing or being thwarted,b39-13,I feel and deal with what my results and setbacks mean to me,7,7
-g39-104,level1,I feel the sting as a game goes against me or my expectations,b39-13,I feel and deal with what my results and setbacks mean to me,13,11
-g39-106,level1,I value enjoying the play more than the result,b39-13,I feel and deal with what my results and setbacks mean to me,4,4
-g39-108,level1,I choose not to let others' hostility or a setback take away my peace or enjoyment,b39-13,I feel and deal with what my results and setbacks mean to me,6,6
-g39-109,level1,I feel nervous under the pressure of a game or event that matters to me,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",8,8
+g39-103,level1,"I take losing to, or being thwarted by, other players hard",b39-13,I feel and deal with what my results and setbacks mean to me,10,9
+g39-104,level1,I realize a game or matchup is turning against me or against what I expected,b39-13,I feel and deal with what my results and setbacks mean to me,9,9
+g39-108,level1,I choose not to let others' hostility or a setback take away my peace or enjoyment,b39-13,I feel and deal with what my results and setbacks mean to me,7,7
+g39-109,level1,I play through nerves in a game or event that matters to me,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",8,8
 g39-110,level1,I keep my emotions level so that a result does not carry me away,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",5,4
 g39-111,level1,I keep myself going in an event despite setbacks or long odds,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",9,9
 g39-112,level1,"Once a good result is out of reach, I play on for enjoyment or move on",b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",5,5
 g39-113,level1,I lose my motivation to keep playing,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",11,11
-g39-114,level1,I feel the toll a long event or day of play takes on my energy and focus,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",15,14
-g39-115,level1,I feel nervous about facing other players,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",18,18
-g39-116,level1,I worry about how my play comes across to my opponent,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",8,7
+g39-114,level1,I gauge what my energy and focus allow through a long event or day in the hobby,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",15,14
+g39-115,level1,I deal with my nerves or intimidation about playing against other people,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",16,16
+g39-116,level1,"I check how my play, pace and manners come across to my opponent",b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",10,9
 g39-117,level1,I deal with my own mistakes and their sting during play,b39-14,"I cope with the pressure, nerves and upset that playing and competing bring",9,6
 g39-119,level1,I recognize what competition means in my life and where my drive for it comes from,b39-15,I work out what competing means to me and how far to pursue it,11,5
 g39-121,level1,I judge whether competitive play suits me,b39-15,I work out what competing means to me and how far to pursue it,7,6
 g39-123,level1,I want my limited playing time to yield wins that make it worthwhile,b39-15,I work out what competing means to me and how far to pursue it,6,4
 g39-124,level1,I pursue goals and chances at tournaments and events,b39-15,I work out what competing means to me and how far to pursue it,12,12
 g39-126,level1,I gauge whether I can hold my own against other players,b39-15,I work out what competing means to me and how far to pursue it,11,10
-g39-128,level1,I find my ability falls short of what a task asks,b39-16,I measure my ability and progress against what is asked of me,4,4
+g39-128,level1,I find out whether my ability is up to what a task asks,b39-16,I measure my ability and progress against what is asked of me,4,4
 g39-132,level1,I hold my own play or preparation responsible for how a game or event turned out,b39-18,I work out why my games and results turned out as they did,29,23
 g39-133,level1,I see luck shaping how my games and results turn out,b39-18,I work out why my games and results turned out as they did,22,19
 g39-134,level1,I try to make sense of results that do not match how I expect to play,b39-18,I work out why my games and results turned out as they did,8,6
 g39-135,level1,I accept a loss as deserved or unavoidable,b39-18,I work out why my games and results turned out as they did,10,8
-g39-136,level1,I feel wronged when conditions or others' conduct deny a fair game,b39-18,I work out why my games and results turned out as they did,10,9
-g39-137,level1,I struggle to grasp how to play a game while I am new to it,b39-19,I want to learn a game and manage what its rules demand of my understanding,37,34
-g39-138,level1,I judge how easy or hard a game is to learn,b39-19,I want to learn a game and manage what its rules demand of my understanding,13,11
-g39-139,level1,"I want to know how the rules, cards or game state actually work",b39-19,I want to learn a game and manage what its rules demand of my understanding,49,38
+g39-136,level1,"I judge whether rules, organisers or opponents gave players a fair game",b39-18,I work out why my games and results turned out as they did,10,9
+g39-137,level1,I try to get to grips with how to play a game while I am new to it or coming back to it,b39-19,I want to learn a game and manage what its rules demand of my understanding,34,32
+g39-138,level1,I judge how easy or hard a game is to learn,b39-19,I want to learn a game and manage what its rules demand of my understanding,15,13
+g39-139,level1,"I want to know how the rules, cards or game state actually work",b39-19,I want to learn a game and manage what its rules demand of my understanding,51,40
 g39-141,level1,I can't settle what a rule means when I try to apply it,b39-19,I want to learn a game and manage what its rules demand of my understanding,10,10
 g39-142,level1,I revise my understanding of how a game's rules work when something shows me otherwise,b39-19,I want to learn a game and manage what its rules demand of my understanding,11,11
 g39-143,level1,"I want the people at the table, me included, to know the rules well enough to play properly",b39-19,I want to learn a game and manage what its rules demand of my understanding,9,9
 g39-145,level1,I appreciate how a ruleset shapes the experience of playing,b39-19,I want to learn a game and manage what its rules demand of my understanding,5,5
-g39-147,level1,"I find a game's demands on my memory, reading or understanding hard to manage",b39-19,I want to learn a game and manage what its rules demand of my understanding,7,7
+g39-147,level1,"I work out whether I can cope with what a game demands of my memory, reading, understanding or time",b39-19,I want to learn a game and manage what its rules demand of my understanding,6,5
 g39-148,level1,I resist the effort of keeping up with ever more complicated or changing rules,b39-19,I want to learn a game and manage what its rules demand of my understanding,4,4
 g39-149,level1,I try to work out what a card does or how a rule applies,b39-20,I want to understand and correctly apply what cards and rules require when I play,41,39
-g39-150,level1,I find a card's or game's presentation makes it hard to grasp in play,b39-20,I want to understand and correctly apply what cards and rules require when I play,12,12
+g39-150,level1,I judge whether a card's or game's design lets me read and grasp it easily in play,b39-20,I want to understand and correctly apply what cards and rules require when I play,12,12
 g39-151,level1,I want cards in a language I can read and play in,b39-20,I want to understand and correctly apply what cards and rules require when I play,4,4
 g39-153,level1,I want my physical cards to carry the current corrected text,b39-20,I want to understand and correctly apply what cards and rules require when I play,5,4
 g39-154,level1,"I want my deck to be complete, correct and acceptable when it is played or checked",b39-20,I want to understand and correctly apply what cards and rules require when I play,11,10
 g39-157,level1,I want to be sure I resolve a rules interaction correctly,b39-20,I want to understand and correctly apply what cards and rules require when I play,7,5
-g39-161,level1,I find that instructions do not make clear what I need to understand,b39-21,I struggle to get a game's rules understood,5,5
+g39-161,level1,I try to make sense of instructions that leave unclear what I need to know,b39-21,I struggle to get a game's rules understood,5,5
 g39-163,level1,I want to treat everyone fairly in how I run things,b39-22,I want rules and rulings that keep play fair and working well,4,4
 g39-166,level1,I judge whether a rule or policy works well,b39-22,I want rules and rulings that keep play fair and working well,4,4
 g39-167,level1,I judge whether a ruling or penalty was handled rightly,b39-22,I want rules and rulings that keep play fair and working well,7,7
@@ -313,79 +311,77 @@ g39-170,level1,I want the cards and rules we play with to make the game play wel
 g39-171,level1,I want a varied field rather than one dominated by a few decks,b39-22,I want rules and rulings that keep play fair and working well,19,17
 g39-173,level1,I want card play to be honest and fair,b39-23,I want fairness in how card games are played and cards are obtained,10,10
 g39-174,level1,I think about how much skill rather than luck or raw power decides card games,b39-23,I want fairness in how card games are played and cards are obtained,8,6
-g39-175,level1,I feel frustrated when luck or a single card decides the game,b39-23,I want fairness in how card games are played and cards are obtained,9,9
-g39-176,level1,I resent that getting cards depends on money or chance rather than play,b39-23,I want fairness in how card games are played and cards are obtained,18,17
-g39-179,level1,"I am troubled that hoarding, speculation and adult demand undermine fair access to cards",b39-23,I want fairness in how card games are played and cards are obtained,15,13
+g39-175,level1,"I judge whether luck of the draw or an overpowering card, rather than play, is deciding my games",b39-23,I want fairness in how card games are played and cards are obtained,9,9
+g39-176,level1,I weigh whether getting cards depends on money or chance rather than play,b39-23,I want fairness in how card games are played and cards are obtained,18,17
+g39-179,level1,"I judge whether cards are reaching buyers fairly when scalping, hoarding and rising prices compete for them",b39-23,I want fairness in how card games are played and cards are obtained,15,13
 g39-180,level1,Hostile or condescending behaviour from other players makes playing hard for me to bear,b39-24,I want players to treat each other fairly and civilly,25,16
-g39-181,level1,I am frustrated when an opponent's conduct at the table makes the game hard to play through,b39-24,I want players to treat each other fairly and civilly,10,8
-g39-182,level1,I judge how other players treat the game and one another,b39-24,I want players to treat each other fairly and civilly,8,6
+g39-181,level1,"I cope with an opponent whose pace, attention or communication makes the game hard to play through",b39-24,I want players to treat each other fairly and civilly,9,7
+g39-182,level1,I judge how other players treat the game and one another,b39-24,I want players to treat each other fairly and civilly,9,7
 g39-183,level1,I judge whether someone is acting in bad faith,b39-24,I want players to treat each other fairly and civilly,18,12
 g39-184,level1,I decide how strictly or generously to treat my opponent,b39-24,I want players to treat each other fairly and civilly,15,12
 g39-185,level1,I check my own competitive attitude toward an opponent,b39-24,I want players to treat each other fairly and civilly,6,5
-g39-187,level1,I am angered or affronted by how someone treated me or others,b39-25,I am stirred by how well or badly people and companies treat others,9,9
-g39-188,level1,"I am dismayed by hostile, harmful or offensive behaviour in the community",b39-25,I am stirred by how well or badly people and companies treat others,12,11
-g39-190,level1,I feel let down by the people or companies running the game,b39-25,I am stirred by how well or badly people and companies treat others,7,7
-g39-191,level1,I am moved when people or companies treat others well,b39-25,I am stirred by how well or badly people and companies treat others,6,6
+g39-187,level1,I deal with feeling affronted by how someone has treated me or others,b39-25,I am stirred by how well or badly people and companies treat others,7,7
+g39-188,level1,"I size up hostile, harmful or offensive behaviour I come across in the community",b39-25,I am stirred by how well or badly people and companies treat others,12,11
+g39-189,level1,I weigh whether the way someone was treated was fair,b39-25,I am stirred by how well or badly people and companies treat others,5,5
+g39-190,level1,"I judge how well the companies, organisers or services behind a game are treating players",b39-25,I am stirred by how well or badly people and companies treat others,7,7
+g39-191,level1,I take note of people or companies treating others well,b39-25,I am stirred by how well or badly people and companies treat others,6,6
 g39-194,level1,I put others' chance to compete ahead of my own advantage,b39-26,I weigh fairness when my own stake in an event meets others' chances,4,4
 g39-196,level1,I hold my position against someone I think is in the wrong or pushing me,b39-27,I decide how to respond when someone wrongs me or my friend,9,9
 g39-197,level1,I keep pursuing a grievance through the proper channels so it can be escalated,b39-27,I decide how to respond when someone wrongs me or my friend,5,4
 g39-198,level1,I hold back from acting against someone because I fear what it would cost me,b39-27,I decide how to respond when someone wrongs me or my friend,5,5
 g39-202,level1,"I appraise what playing a particular game, format or mode is like for me",b39-28,I judge whether a game delivers the kind of play I value,90,81
-g39-203,level1,I feel let down when a game fails to deliver the play I hoped for,b39-28,I judge whether a game delivers the kind of play I value,27,26
-g39-204,level1,I find a game's design rewarding to play,b39-28,I judge whether a game delivers the kind of play I value,23,22
-g39-205,level1,I judge a game's direction by whether it offers the kind of play I value,b39-28,I judge whether a game delivers the kind of play I value,22,17
-g39-206,level1,I judge whether a game gives enough lasting variety for what it asks,b39-28,I judge whether a game delivers the kind of play I value,11,10
-g39-207,level1,I favour games that are quick and easy to get to the table,b39-28,I judge whether a game delivers the kind of play I value,5,5
+g39-203,level1,I judge a game's play as falling short of what I hoped for,b39-28,I judge whether a game delivers the kind of play I value,25,23
+g39-204,level1,I judge that a game's design plays well for me,b39-28,I judge whether a game delivers the kind of play I value,21,20
+g39-205,level1,I judge a game's direction by whether it offers the kind of play I value,b39-28,I judge whether a game delivers the kind of play I value,23,18
+g39-206,level1,I judge whether a game gives enough lasting variety for what it asks,b39-28,I judge whether a game delivers the kind of play I value,13,12
+g39-207,level1,I favour games that are quick and easy to get to the table,b39-28,I judge whether a game delivers the kind of play I value,8,8
 g39-208,level1,I judge a board game adaptation against the video game it comes from,b39-28,I judge whether a game delivers the kind of play I value,15,13
-g39-209,level1,I want a game's theme or world to come through in the experience,b39-28,I judge whether a game delivers the kind of play I value,23,21
-g39-210,level1,I want my play to reward my own decisions rather than luck or blunt force,b39-28,I judge whether a game delivers the kind of play I value,9,7
-g39-211,level1,I weigh playing a game digitally against playing it physically,b39-28,I judge whether a game delivers the kind of play I value,7,6
-g39-212,level1,I choose the way of playing that I enjoy,b39-28,I judge whether a game delivers the kind of play I value,7,7
-g39-213,level1,I find a card game rewarding to play,b39-28,I judge whether a game delivers the kind of play I value,24,23
-g39-214,level1,I find a card game or its products fall short of what I want,b39-28,I judge whether a game delivers the kind of play I value,30,30
-g39-215,level1,I want a game's design to give me play I enjoy,b39-28,I judge whether a game delivers the kind of play I value,7,7
+g39-209,level1,I want a game's theme or world to come through in the experience,b39-28,I judge whether a game delivers the kind of play I value,24,21
+g39-210,level1,I want my play to reward my own decisions rather than luck or blunt force,b39-28,I judge whether a game delivers the kind of play I value,11,9
+g39-211,level1,I weigh playing a game digitally against playing it physically,b39-28,I judge whether a game delivers the kind of play I value,9,8
+g39-212,level1,I choose the way of playing that I enjoy,b39-28,I judge whether a game delivers the kind of play I value,8,8
+g39-213,level1,I judge that a card game is fun for me to play,b39-28,I judge whether a game delivers the kind of play I value,23,22
+g39-214,level1,I judge where a card game or its components fall short of what I want,b39-28,I judge whether a game delivers the kind of play I value,19,19
+g39-215,level1,I want a game's design to give me play I enjoy,b39-28,I judge whether a game delivers the kind of play I value,9,9
 g39-216,level1,I feel hooked on playing a card game,b39-28,I judge whether a game delivers the kind of play I value,8,8
-g39-219,level1,I feel overwhelmed by how much there is to track or keep up with,b39-28,I judge whether a game delivers the kind of play I value,8,7
-g39-220,level1,I form views on how the game's publisher designs and manages its cards,b39-28,I judge whether a game delivers the kind of play I value,9,7
-g39-222,level1,I judge whether changes and releases suit what I want from the game,b39-28,I judge whether a game delivers the kind of play I value,18,15
+g39-219,level1,I work out whether I can keep up with the cards a game asks me to track when it feels like too much,b39-28,I judge whether a game delivers the kind of play I value,8,7
+g39-220,level1,I form views on how the game's publisher designs and manages its cards,b39-28,I judge whether a game delivers the kind of play I value,10,8
+g39-222,level1,I judge whether changes and releases suit what I want from the game,b39-28,I judge whether a game delivers the kind of play I value,24,20
 g39-223,level1,I look forward to new content for a game I care about,b39-28,I judge whether a game delivers the kind of play I value,20,19
-g39-224,level1,I judge whether a game's play gives me the kind of experience I enjoy,b39-28,I judge whether a game delivers the kind of play I value,31,29
-g39-225,level1,I feel let down when a game or event falls short of the experience I want,b39-28,I judge whether a game delivers the kind of play I value,8,8
+g39-224,level1,I judge whether a game's play gives me the kind of experience I enjoy,b39-28,I judge whether a game delivers the kind of play I value,32,30
 g39-226,level1,I judge whether the tools I play with work for me,b39-28,I judge whether a game delivers the kind of play I value,5,5
 g39-227,level1,"I relish a close, hard-fought game whatever the result",b39-28,I judge whether a game delivers the kind of play I value,10,10
-g39-230,level1,I feel shut out of play or an experience I hoped for,b39-28,I judge whether a game delivers the kind of play I value,7,6
-g39-231,level1,I enjoy the experience of playing a game,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,40,39
-g39-232,level1,I feel drawn to get into or keep playing a game,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,46,44
+g39-230,level1,I try to take part in play or an experience I hoped for and find myself shut out,b39-28,I judge whether a game delivers the kind of play I value,7,6
+g39-231,level1,"I take stock of how much fun a particular game, session or part of play was",b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,33,32
+g39-232,level1,I look for and look forward to games I want to get into or keep playing,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,52,50
 g39-233,level1,I recognise what makes playing worthwhile to me,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,6,6
-g39-234,level1,"I enjoy playing, treasure those experiences and want more",b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,31,27
-g39-236,level1,"I am drawn to take up Magic, for the first time or again after time away",b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,20,20
-g39-237,level1,I delight in how a card game captivates me when I play it,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,15,14
-g39-238,level1,I value the stories and flavour that come with these games,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,5,4
+g39-234,level1,"I savour playing with others at events and gatherings, in the moment and in memory",b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,33,28
+g39-236,level1,"I move toward taking up Magic, for the first time or again after time away",b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,19,19
+g39-237,level1,I delight in how a card game captivates me when I play it,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,24,23
+g39-238,level1,I take in the story and flavour a game gives me while I play,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,4,4
 g39-239,level1,I judge other card games against Magic to find the play that suits me,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,21,21
-g39-241,level1,I am drawn to start or return to a game,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,5,5
 g39-242,level1,I try to understand what draws me to the games and characters I love,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,12,5
-g39-243,level1,I enjoy the play experience and want more of it,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,6,6
 g39-244,level1,"I appraise how a game, card, event or show suits me",b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,20,20
-g39-245,level1,I respond to a story and its characters as I take them in,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,10,4
+g39-245,level1,I respond to a story and its characters as I take them in,b39-29,I am drawn to and enjoy playing the games and experiences that captivate me,12,4
 g39-247,level1,I pitch my deck's power to the people and occasion so games stay enjoyable,b39-30,"I put the enjoyment of play first, for myself and the table",47,33
-g39-248,level1,I value enjoyable play more than the result,b39-30,"I put the enjoyment of play first, for myself and the table",14,13
+g39-248,level1,"I judge my games by how much fun I have with my deck, not by whether I win",b39-30,"I put the enjoyment of play first, for myself and the table",13,12
 g39-249,level1,I want a cooperative challenge that my decks can handle,b39-30,"I put the enjoyment of play first, for myself and the table",4,4
 g39-250,level1,I want our salty-deck game to deliver the annoying play it promises,b39-30,"I put the enjoyment of play first, for myself and the table",5,4
-g39-251,level1,"I judge whether a game, format or venue suits the way I want to play",b39-30,"I put the enjoyment of play first, for myself and the table",40,37
+g39-251,level1,"I judge whether a game, format or venue suits the way I want to play",b39-30,"I put the enjoyment of play first, for myself and the table",41,38
 g39-252,level1,"I shape my deck, setup or play so the game feels right to me",b39-31,I shape my play around what I enjoy and can manage,21,19
 g39-253,level1,I play with cards I like and care about rather than only to win,b39-31,I shape my play around what I enjoy and can manage,16,9
 g39-254,level1,"I keep making my game manageable within my time, money and tools",b39-31,I shape my play around what I enjoy and can manage,10,10
 g39-255,level1,I work out how a game's costs and rules affect my play choices,b39-31,I shape my play around what I enjoy and can manage,11,10
 g39-258,level1,I work out how to play my deck better and get the rules right,b39-32,I want my play to go well and the game to suit how I like to play,9,9
 g39-260,level1,I judge whether the game's design gives me the kind of play I want,b39-32,I want my play to go well and the game to suit how I like to play,7,6
-g39-261,level1,"I build around and play the cards, characters or decks I love, whatever their strength",b39-33,I play and build decks that are mine and reflect what I love,74,49
-g39-262,level1,I value a deck for what it means to me personally as my own,b39-33,I play and build decks that are mine and reflect what I love,11,7
-g39-263,level1,I want my deck to be my own creation rather than a copy of what everyone plays,b39-33,I play and build decks that are mine and reflect what I love,9,9
-g39-265,level1,I find and want decks that suit the way I like to play,b39-33,I play and build decks that are mine and reflect what I love,20,18
-g39-266,level1,"I feel the pull of the decks, games and ways of playing from my past",b39-33,I play and build decks that are mine and reflect what I love,13,12
-g39-267,level1,I find satisfaction in playing a particular deck of mine,b39-33,I play and build decks that are mine and reflect what I love,10,10
-g39-268,level1,"I enjoy thinking up, building and tinkering with decks of my own",b39-34,I enjoy the creativity and novelty of decks,30,28
-g39-269,level1,I take interest in decks unlike what I expected or have seen before,b39-34,I enjoy the creativity and novelty of decks,26,21
+g39-261,level1,"I build around and play the cards, characters or decks I love, whatever their strength",b39-33,I play and build decks that are mine and reflect what I love,76,51
+g39-262,level1,I take stock of what my own deck means to me personally,b39-33,I play and build decks that are mine and reflect what I love,10,7
+g39-263,level1,I want my deck to be my own creation rather than a copy of what everyone plays,b39-33,I play and build decks that are mine and reflect what I love,10,10
+g39-265,level1,I work out which decks suit how I like and am able to play,b39-33,I play and build decks that are mine and reflect what I love,19,17
+g39-266,level1,"I return to or recall the decks, cards and ways of playing from my past",b39-33,I play and build decks that are mine and reflect what I love,13,12
+g39-267,level1,I find out how well a particular deck of mine plays and how much I enjoy it,b39-33,I play and build decks that are mine and reflect what I love,9,9
+g39-268,level1,"I think up, build and refine decks of my own",b39-34,I enjoy the creativity and novelty of decks,30,28
+g39-269,level1,I take interest in decks unlike what I expected or have seen before,b39-34,I enjoy the creativity and novelty of decks,28,23
 g39-270,level1,I want variety or novelty beyond the decks I already play,b39-34,I enjoy the creativity and novelty of decks,14,14
 g39-271,level1,I look forward eagerly to playing a new deck or card,b39-34,I enjoy the creativity and novelty of decks,14,11
 g39-274,level1,I savour how a game's play and story feel to me,b39-35,I savour or suffer how play itself feels to me,7,6
@@ -395,8 +391,8 @@ g39-280,level1,I judge my cube by how it actually plays for the people drafting 
 g39-282,level1,I draw on other people's cubes and views to shape my own,b39-36,I shape and enjoy my cube so drafting it gives the experience I want,5,5
 g39-284,level1,I cherish cubes that celebrate a part of Magic I loved,b39-36,I shape and enjoy my cube so drafting it gives the experience I want,9,9
 g39-285,level1,I relish getting to draft a cube,b39-36,I shape and enjoy my cube so drafting it gives the experience I want,4,4
-g39-286,level1,"I choose games, cubes and purchases that fit how, where and with whom I actually play",b39-37,"I fit my games and gear to how, where and with whom I actually play",26,25
-g39-289,level1,I feel the effort of making my cube has paid off,b39-37,"I fit my games and gear to how, where and with whom I actually play",5,5
+g39-286,level1,"I choose games, cubes and purchases that fit how, where and with whom I actually play",b39-37,"I fit my games and gear to how, where and with whom I actually play",27,26
+g39-289,level1,I judge whether the cube I made was worth the effort,b39-37,"I fit my games and gear to how, where and with whom I actually play",4,4
 g39-291,level1,I decide to start entering events after something sparks my interest,b39-38,I decide whether and which events to play in,18,15
 g39-293,level1,I intend to be at an upcoming event,b39-38,I decide whether and which events to play in,8,8
 g39-294,level1,I decide which events to attend by what I stand to get from them,b39-38,I decide whether and which events to play in,6,4
@@ -404,39 +400,39 @@ g39-296,level1,I enter or keep playing events to get a specific prize I want,b39
 g39-299,level1,I decide whether to keep playing an event through to the end,b39-38,I decide whether and which events to play in,8,7
 g39-300,level1,I weigh whether taking part in an event or in-person play is worth my time and money,b39-39,I judge what events and shops offer and whether they are worth going to,12,8
 g39-302,level1,I make sense of and judge the prizes an event offers,b39-39,I judge what events and shops offer and whether they are worth going to,6,6
-g39-303,level1,I care whether an event's atmosphere makes taking part pleasant,b39-39,I judge what events and shops offer and whether they are worth going to,10,10
+g39-303,level1,I judge an event by whether its atmosphere and how people treat each other make taking part pleasant,b39-39,I judge what events and shops offer and whether they are worth going to,10,10
 g39-304,level1,I take note of how large or how well run an event is,b39-39,I judge what events and shops offer and whether they are worth going to,11,10
 g39-307,level1,I want to make sure I get a place in an event I want to play,b39-40,I want to be able to take part in an event as I expect,9,9
 g39-308,level1,I want to know what an event requires and how I can take part in it,b39-40,I want to be able to take part in an event as I expect,20,20
 g39-309,level1,I want my physical needs accommodated so I can take part in an event,b39-40,I want to be able to take part in an event as I expect,4,4
-g39-310,level1,I enjoy the experience and the people an event gave me,b39-41,"I value play and events for the experience itself, as a player or a spectator",31,28
-g39-311,level1,I value playing even when the result does not go my way,b39-41,"I value play and events for the experience itself, as a player or a spectator",7,4
-g39-312,level1,I look forward to taking part in upcoming play,b39-41,"I value play and events for the experience itself, as a player or a spectator",14,13
+g39-310,level1,I take in and appraise what an event or venue gives me as a player,b39-41,"I value play and events for the experience itself, as a player or a spectator",19,17
+g39-311,level1,I enjoy playing and taking part whatever my result,b39-41,"I value play and events for the experience itself, as a player or a spectator",18,14
+g39-312,level1,I look forward to taking part in upcoming play,b39-41,"I value play and events for the experience itself, as a player or a spectator",15,13
 g39-313,level1,I respond to competitive play I watch as a spectator,b39-41,"I value play and events for the experience itself, as a player or a spectator",6,6
-g39-314,level1,I react to what I see when watching others play,b39-42,I watch and follow others' play and judge what I see,7,7
-g39-315,level1,I appraise the competitive play and commentary I watch,b39-42,I watch and follow others' play and judge what I see,9,7
+g39-314,level1,I react to what I see when watching others play,b39-42,I watch and follow others' play and judge what I see,9,9
+g39-315,level1,I appraise the competitive play and commentary I watch,b39-42,I watch and follow others' play and judge what I see,17,13
 g39-317,level1,I assess how well other players actually play,b39-42,I watch and follow others' play and judge what I see,8,8
-g39-319,level1,I value watching strong play and well-made broadcasts of it,b39-42,I watch and follow others' play and judge what I see,17,15
+g39-319,level1,"I decide which play, events and creators to watch and how to watch them",b39-42,I watch and follow others' play and judge what I see,8,8
 g39-320,level1,I want events and scenes I care about to have visible coverage,b39-42,I watch and follow others' play and judge what I see,4,4
-g39-322,level1,"I decide whether a game is still worth starting, returning to or staying with",b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",35,30
+g39-322,level1,"I decide whether a game is still worth starting, returning to or staying with",b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",38,31
 g39-323,level1,"I weigh whether a game is worth the time, effort and money it asks of me",b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",27,25
 g39-324,level1,I lose interest in or the will to keep playing a game,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",21,18
-g39-326,level1,I value a game through my memories and attachment to it,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",17,11
+g39-326,level1,I return to or look back on games through my memories of them,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",14,10
 g39-327,level1,I want to be part of a game from its start,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",4,4
 g39-328,level1,I come to see or enjoy a game differently once I understand it or get used to it,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",20,19
-g39-329,level1,"I feel play pull against my body, time or the rest of my life",b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",9,7
+g39-329,level1,"I fit play and my other pursuits around my time, energy and body",b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",8,6
 g39-330,level1,I weigh what the end of a game's official scene or support means for my game,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",9,7
 g39-331,level1,I decide whether an optional card mini-game is worth my time,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",9,6
 g39-332,level1,I judge whether a game's play still satisfies me enough to keep it,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",11,11
-g39-333,level1,I let go of a game I no longer get to play,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",12,12
+g39-333,level1,I let go of a game I no longer get to play,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",13,13
 g39-334,level1,I move my hobby spending to a game that suits me better,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",5,5
-g39-337,level1,"I weigh whether a game's costs and demands, and who I could play with, make it worth taking up or keeping up",b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",30,27
+g39-337,level1,"I weigh whether a game's costs and demands, and who I could play with, make it worth taking up or keeping up",b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",32,28
 g39-338,level1,I take up or return to a game for what it gives my life,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",9,9
 g39-339,level1,I take up a game because people around me play it or invite me,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",5,5
 g39-340,level1,I try something within reach to see what it offers,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",11,11
 g39-344,level1,I look forward eagerly to getting into a game or release,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",7,7
 g39-345,level1,I commit to a game once it has proved itself to me,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",8,8
-g39-346,level1,I hesitate to commit to a game that may ask more of me than I want to give,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",5,5
+g39-346,level1,I hesitate to commit to a game that may ask more of me than I want to give,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",6,6
 g39-348,level1,I weigh whether a game has a future before putting more into it,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",9,8
 g39-349,level1,I read signs of whether games can succeed in the market,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",6,6
 g39-350,level1,I work out where to start in a new game,b39-43,"I decide whether a game is worth taking up, putting more into, keeping or leaving",4,4
@@ -447,98 +443,97 @@ g39-361,level1,I set the hobby aside when other needs or priorities come first,b
 g39-363,level1,I manage my energy and focus around play,b39-45,"I weigh how much of my life, time and money the hobby should take",5,5
 g39-365,level1,I step away from the game when it hurts me more than it gives,b39-45,"I weigh how much of my life, time and money the hobby should take",6,5
 g39-368,level1,"I pull back from Magic, or weigh doing so, because keeping up costs more than I can justify",b39-45,"I weigh how much of my life, time and money the hobby should take",12,12
-g39-369,level1,"I find Magic taking more of my mind, time or money than feels healthy, so I want to pull back",b39-45,"I weigh how much of my life, time and money the hobby should take",7,5
+g39-369,level1,"I recognize when Magic is taking more of my mind, time or money than I want it to",b39-45,"I weigh how much of my life, time and money the hobby should take",7,5
 g39-371,level1,I look for a way to keep playing that stays within what I can afford,b39-45,"I weigh how much of my life, time and money the hobby should take",7,7
 g39-372,level1,I decide what to do with my collection as I leave or reconsider Magic,b39-45,"I weigh how much of my life, time and money the hobby should take",7,6
 g39-373,level1,I take stock of how my attachment to Magic has changed as I step away from it,b39-45,"I weigh how much of my life, time and money the hobby should take",13,10
-g39-374,level1,I decide whether a card game has a place in my life,b39-45,"I weigh how much of my life, time and money the hobby should take",18,18
-g39-375,level1,I feel drawn to start or return to playing a card game,b39-45,"I weigh how much of my life, time and money the hobby should take",18,18
-g39-376,level1,I anticipate starting to play a card game for real,b39-45,"I weigh how much of my life, time and money the hobby should take",4,4
-g39-378,level1,I take up cards as a hobby that fits what I want from my life,b39-45,"I weigh how much of my life, time and money the hobby should take",6,6
-g39-384,level1,"I fit play and event attendance around my time, travel, family and money",b39-46,"I fit play around what my life, means and circumstances allow",36,34
+g39-374,level1,I decide whether a card game has a place in my life,b39-45,"I weigh how much of my life, time and money the hobby should take",19,19
+g39-375,level1,"I start or return to a card game, as a player or collector, when something draws me in",b39-45,"I weigh how much of my life, time and money the hobby should take",15,15
+g39-376,level1,I anticipate starting to play a card game for real,b39-45,"I weigh how much of my life, time and money the hobby should take",5,5
+g39-378,level1,I take up cards as a hobby that fits what I want from my life,b39-45,"I weigh how much of my life, time and money the hobby should take",7,7
+g39-384,level1,"I fit play and event attendance around my time, travel, family and money",b39-46,"I fit play around what my life, means and circumstances allow",37,35
 g39-385,level1,I want playable copies so play does not depend on scarce originals,b39-46,"I fit play around what my life, means and circumstances allow",8,8
 g39-386,level1,I adjust my play and event plans to illness and the pandemic,b39-46,"I fit play around what my life, means and circumstances allow",5,5
 g39-387,level1,I come to terms with play I miss out on,b39-46,"I fit play around what my life, means and circumstances allow",6,6
-g39-388,level1,I find a way to pay for travelling to compete,b39-46,"I fit play around what my life, means and circumstances allow",4,4
-g39-389,level1,I struggle to keep the hobby from taking over my time and money,b39-46,"I fit play around what my life, means and circumstances allow",5,5
+g39-388,level1,I work toward getting to the major tournaments I want to compete in,b39-46,"I fit play around what my life, means and circumstances allow",4,4
+g39-389,level1,I check and rein in how much of my time and money Pokémon takes,b39-46,"I fit play around what my life, means and circumstances allow",4,4
 g39-391,level1,I keep away from the game because its scene has spoiled what I wanted from it,b39-47,I pull back from the game when it no longer gives me what I wanted from it,7,7
 g39-392,level1,I notice my drive to keep playing has faded or no longer seems worth sustaining,b39-47,I pull back from the game when it no longer gives me what I wanted from it,9,5
 g39-393,level1,I object to how Magic's game and products are changing away from what I valued,b39-48,I reckon with how far the hobby has moved from what I knew and valued,19,17
 g39-394,level1,I register how far Magic has moved from what I know and what catching up would take,b39-48,I reckon with how far the hobby has moved from what I knew and valued,11,10
 g39-401,level1,I cherish looking back on earlier times in the hobby,b39-49,I reflect on my history with a game and return to it,9,9
-g39-402,level1,I feel a game's pull again after time away from it,b39-49,I reflect on my history with a game and return to it,9,8
+g39-402,level1,I get back into a game after time away and take stock of where I stand with it,b39-49,I reflect on my history with a game and return to it,9,8
 g39-404,level1,I recall what Pokemon cards meant to me as a child,b39-50,"I find my way into the game, or back into it, and see where it takes me",5,5
 g39-405,level1,I want to get back into a hobby I once loved,b39-50,"I find my way into the game, or back into it, and see where it takes me",13,13
-g39-406,level1,I feel lost about what the hobby has become and where to start again,b39-50,"I find my way into the game, or back into it, and see where it takes me",9,8
-g39-407,level1,I find myself drawn further into the game once I try it,b39-50,"I find my way into the game, or back into it, and see where it takes me",23,17
-g39-408,level1,"I work out how to bring a newcomer, or myself, into the game",b39-50,"I find my way into the game, or back into it, and see where it takes me",6,5
+g39-406,level1,I work out where to start with Pokémon cards when the hobby feels unfamiliar or overwhelming,b39-50,"I find my way into the game, or back into it, and see where it takes me",9,8
+g39-407,level1,"I take up Pokémon cards and decide how far into collecting, playing or competing I go",b39-50,"I find my way into the game, or back into it, and see where it takes me",22,16
+g39-408,level1,"I work out how to bring a newcomer, or myself, into the game",b39-50,"I find my way into the game, or back into it, and see where it takes me",7,6
 g39-409,level1,"I want a way to start playing, such as a ready-made deck, without building my own first",b39-51,I want an easy way into a game and its decks,28,28
 g39-410,level1,I don't know where to start building or choosing a deck,b39-51,I want an easy way into a game and its decks,13,12
-g39-411,level1,I feel anxious stepping into an unfamiliar scene or among strangers,b39-52,I face stepping into something new in the hobby,7,7
-g39-412,level1,I work up the nerve to try something new in the hobby,b39-52,I face stepping into something new in the hobby,5,4
+g39-411,level1,I step into an unfamiliar scene or among strangers and deal with my nerves,b39-52,I face stepping into something new in the hobby,6,6
+g39-412,level1,I work up the nerve to try something new in the hobby,b39-52,I face stepping into something new in the hobby,6,5
 g39-420,level1,I want to find people to play with,b39-56,I want people and places to play with,34,32
-g39-421,level1,I find too few people to play the game with within my reach,b39-56,I want people and places to play with,24,24
+g39-421,level1,I judge whether a game has enough players within my reach to keep playing,b39-56,I want people and places to play with,25,25
 g39-422,level1,I look for a place to play that suits me,b39-56,I want people and places to play with,15,15
 g39-423,level1,I want a channel through which players can find each other,b39-56,I want people and places to play with,12,12
 g39-425,level1,"I want a casual, beginner-friendly setting to play in",b39-56,I want people and places to play with,6,5
 g39-426,level1,I want a regular group of people to draft cube with,b39-56,I want people and places to play with,12,11
-g39-427,level1,I choose and build decks to share play with people close to me,b39-56,I want people and places to play with,23,20
-g39-428,level1,I value the people and connections around play,b39-56,I want people and places to play with,19,18
-g39-429,level1,I look for people and places to play my decks with,b39-56,I want people and places to play with,11,11
-g39-430,level1,I regret missing chances to play that I wanted or have lost,b39-56,I want people and places to play with,4,4
-g39-431,level1,I feel accepted and looked after by the people in my game community,b39-57,I seek a place among people to play with and feel its warmth or its absence,13,12
-g39-432,level1,I feel I don't belong among the people I play with,b39-57,I seek a place among people to play with and feel its warmth or its absence,9,9
-g39-433,level1,I feel unsafe or diminished in the space because of who I am,b39-57,I seek a place among people to play with and feel its warmth or its absence,13,8
-g39-434,level1,I feel hurt as my play group drifts apart or stops being what I valued,b39-57,I seek a place among people to play with and feel its warmth or its absence,10,8
-g39-435,level1,I struggle to find people or places to play with,b39-57,I seek a place among people to play with and feel its warmth or its absence,4,4
-g39-436,level1,I seek out contact with people I don't yet know,b39-57,I seek a place among people to play with and feel its warmth or its absence,10,8
-g39-437,level1,I want to share play with the people close to me in a way that works for us,b39-58,I value sharing play with the people I play with and am close to,37,33
-g39-438,level1,I choose what and how to play to suit the people I play with,b39-58,I value sharing play with the people I play with and am close to,14,13
+g39-427,level1,I choose and build decks to share play with people close to me,b39-56,I want people and places to play with,24,21
+g39-428,level1,"I relate to other players through the decks we build, lend and play",b39-56,I want people and places to play with,17,16
+g39-429,level1,I look for people and places to play my decks with,b39-56,I want people and places to play with,13,12
+g39-431,level1,I take in how the people around my hobby receive and look after me,b39-57,I seek a place among people to play with and feel its warmth or its absence,12,11
+g39-432,level1,I work out whether I can fit in with the people I play with,b39-57,I seek a place among people to play with and feel its warmth or its absence,9,9
+g39-433,level1,I judge whether the space is safe and fair for someone like me,b39-57,I seek a place among people to play with and feel its warmth or its absence,13,8
+g39-434,level1,I make sense of my play group drifting apart or changing from what I valued,b39-57,I seek a place among people to play with and feel its warmth or its absence,10,8
+g39-435,level1,I look for people or places to play with and come up short,b39-57,I seek a place among people to play with and feel its warmth or its absence,4,4
+g39-436,level1,I seek out contact with people I don't yet know,b39-57,I seek a place among people to play with and feel its warmth or its absence,11,9
+g39-437,level1,I want to share play with the people close to me in a way that works for us,b39-58,I value sharing play with the people I play with and am close to,38,34
+g39-438,level1,I choose what and how to play to suit the people I play with,b39-58,I value sharing play with the people I play with and am close to,16,15
 g39-439,level1,I notice the people I play with want a different level of seriousness than I do,b39-58,I value sharing play with the people I play with and am close to,6,6
-g39-440,level1,I value the people the game connects me with,b39-58,I value sharing play with the people I play with and am close to,11,11
-g39-441,level1,I value the human contact of playing in person,b39-58,I value sharing play with the people I play with and am close to,9,8
+g39-440,level1,I draw support from and share in the successes of the people I play alongside,b39-58,I value sharing play with the people I play with and am close to,6,6
+g39-441,level1,I look for the human contact of playing people face to face,b39-58,I value sharing play with the people I play with and am close to,9,8
 g39-443,level1,I want games with a real back-and-forth contest,b39-58,I value sharing play with the people I play with and am close to,5,5
-g39-444,level1,I value the company and friendship that playing together brings,b39-58,I value sharing play with the people I play with and am close to,41,38
-g39-445,level1,I want to share play with the people close to me,b39-58,I value sharing play with the people I play with and am close to,10,10
+g39-444,level1,I keep playing and going to events for the company of friends and other players,b39-58,I value sharing play with the people I play with and am close to,41,37
+g39-445,level1,I want to share play with the people close to me,b39-58,I value sharing play with the people I play with and am close to,12,12
 g39-447,level1,I think about how the people I play with or teach will take to learning a game,b39-58,I value sharing play with the people I play with and am close to,6,4
-g39-449,level1,"I value the friendships, connection and shared moments the hobby gives me",b39-59,"I value the people, company and care the hobby brings me",25,23
-g39-450,level1,I enjoy a teasing rivalry with people close to me,b39-59,"I value the people, company and care the hobby brings me",4,4
-g39-453,level1,"I appreciate gifts, gestures and care others give me in my hobby",b39-59,"I value the people, company and care the hobby brings me",14,14
-g39-454,level1,I value the company and kindness of the people I play with,b39-59,"I value the people, company and care the hobby brings me",22,21
-g39-455,level1,I feel accepted among other players,b39-59,"I value the people, company and care the hobby brings me",5,5
-g39-457,level1,I feel grateful for help others gave me,b39-59,"I value the people, company and care the hobby brings me",17,15
-g39-458,level1,I appreciate what others contribute to the community,b39-59,"I value the people, company and care the hobby brings me",7,7
+g39-449,level1,I spend time with and grow close to friends and family through the hobby,b39-59,"I value the people, company and care the hobby brings me",30,26
+g39-450,level1,I joke about being outdone or betrayed by people close to me in the hobby,b39-59,"I value the people, company and care the hobby brings me",4,4
+g39-453,level1,"I appreciate gifts, gestures and care others give me in my hobby",b39-59,"I value the people, company and care the hobby brings me",16,16
+g39-454,level1,I meet and play with people whose kindness and company lift my experience,b39-59,"I value the people, company and care the hobby brings me",21,20
+g39-455,level1,I find my place among other players when they welcome me,b39-59,"I value the people, company and care the hobby brings me",5,5
+g39-457,level1,I acknowledge the help others gave me in the hobby,b39-59,"I value the people, company and care the hobby brings me",13,12
+g39-458,level1,I appreciate what others contribute to the community,b39-59,"I value the people, company and care the hobby brings me",8,8
 g39-460,level1,I turn to remote play to keep playing with people when meeting in person is out of reach,b39-60,I find a workable way to keep playing with people at a distance,23,20
 g39-461,level1,I weigh what remote play gives or takes away compared with playing in person,b39-60,I find a workable way to keep playing with people at a distance,11,9
 g39-462,level1,I look for a workable way to get games when I have no one nearby to play with,b39-60,I find a workable way to keep playing with people at a distance,13,12
 g39-463,level1,I appreciate remote-play tools that make playing at a distance work well,b39-60,I find a workable way to keep playing with people at a distance,4,4
-g39-466,level1,I value the game for the time and company it gives me with friends,b39-61,I value what Pokemon cards bring to my ties with the people around me,14,8
-g39-467,level1,I care how Pokemon plays into my relationships with the people close to me,b39-61,I value what Pokemon cards bring to my ties with the people around me,11,11
-g39-468,level1,I enjoy the connection my students' love of their cards gives me with them,b39-61,I value what Pokemon cards bring to my ties with the people around me,8,8
-g39-469,level1,I value the goodwill and connection I find with opponents,b39-62,I value goodwill and understanding between players,17,13
-g39-470,level1,I feel accepted and helped by other players while I am inexperienced,b39-62,I value goodwill and understanding between players,9,7
-g39-472,level1,I value a store where people make me feel welcome to play,b39-63,I look for a store where I feel at ease and can enjoy playing,11,11
-g39-473,level1,I feel delighted by a store I come across,b39-63,I look for a store where I feel at ease and can enjoy playing,9,7
-g39-474,level1,I am drawn to go play at a store or return to a game,b39-63,I look for a store where I feel at ease and can enjoy playing,8,8
-g39-476,level1,I feel anxious about fitting in or approaching people at a store,b39-63,I look for a store where I feel at ease and can enjoy playing,8,7
-g39-478,level1,I value Magic as a way to share time with my friends,b39-64,I share play with people in my life and bring new people into it,9,9
+g39-466,level1,I make and spend time with friends through Pokemon cards,b39-61,I value what Pokemon cards bring to my ties with the people around me,15,9
+g39-467,level1,I work out how Pokemon cards fit into my relationships with family and partners,b39-61,I value what Pokemon cards bring to my ties with the people around me,10,10
+g39-468,level1,I connect with my students through their love of Pokemon cards,b39-61,I value what Pokemon cards bring to my ties with the people around me,8,8
+g39-469,level1,I take in who my opponents are and how they act while I play them,b39-62,I value goodwill and understanding between players,14,12
+g39-470,level1,I play on with other players' acceptance and help when I am new or struggling,b39-62,I value goodwill and understanding between players,12,8
+g39-472,level1,"I work out what makes a store a good place to play, from its people and atmosphere",b39-63,I look for a store where I feel at ease and can enjoy playing,10,10
+g39-473,level1,I check out a store I come across or visit,b39-63,I look for a store where I feel at ease and can enjoy playing,10,8
+g39-474,level1,I decide whether to go play at a store or get back into a game,b39-63,I look for a store where I feel at ease and can enjoy playing,8,8
+g39-476,level1,I handle my unease about entering a store and dealing with its players and staff,b39-63,I look for a store where I feel at ease and can enjoy playing,8,7
+g39-478,level1,I share Magic with my friends and the people I spend my time with,b39-64,I share play with people in my life and bring new people into it,9,9
 g39-479,level1,I introduce someone close to me to Magic in a way they can grasp and enjoy,b39-64,I share play with people in my life and bring new people into it,13,11
 g39-480,level1,"I invest in a place or program where new players, especially young ones, can get into Magic",b39-64,I share play with people in my life and bring new people into it,16,14
 g39-482,level1,I use Magic and cards to connect with people I don't yet know,b39-64,I share play with people in my life and bring new people into it,4,4
-g39-483,level1,I feel exposed to how others will see or judge me,b39-65,I care how others see and judge me,6,6
-g39-486,level1,I am concerned with how others see me as a player,b39-65,I care how others see and judge me,6,6
-g39-488,level1,I worry about how others see me because of the deck I play,b39-65,I care how others see and judge me,11,10
-g39-490,level1,I care whether the players around me make me feel welcome and included,b39-66,I care how I fit in among the players and spaces around card games,19,17
+g39-483,level1,I brace for how others will judge me when I am on show or in charge,b39-65,I care how others see and judge me,6,6
+g39-486,level1,I read how others see me as a player around my results and conduct,b39-65,I care how others see and judge me,6,6
+g39-488,level1,I weigh how others will react to the deck I play or build,b39-65,I care how others see and judge me,11,10
+g39-490,level1,"I gauge whether the players I meet include me, and whether to keep playing among them",b39-66,I care how I fit in among the players and spaces around card games,18,16
 g39-491,level1,I face my unease about fitting in among unfamiliar players,b39-66,I care how I fit in among the players and spaces around card games,19,17
 g39-495,level1,I pull away from Magic play because of how other players treat me or behave,b39-66,I care how I fit in among the players and spaces around card games,12,10
 g39-496,level1,"I gauge whether I, or people like me, are accepted in Magic's spaces",b39-66,I care how I fit in among the players and spaces around card games,12,11
-g39-497,level1,I struggle when people around me are absorbed in Magic I do not share,b39-66,I care how I fit in among the players and spaces around card games,6,5
-g39-499,level1,I care how autistic and disabled players are represented and served in Magic,b39-66,I care how I fit in among the players and spaces around card games,4,4
-g39-503,level1,I value the people card games bring me together with,b39-66,I care how I fit in among the players and spaces around card games,13,13
-g39-504,level1,I notice who card-game communities welcome or push away,b39-66,I care how I fit in among the players and spaces around card games,5,4
-g39-505,level1,I feel put off by how other players behave,b39-66,I care how I fit in among the players and spaces around card games,5,5
-g39-506,level1,I worry about how I come across to opponents while playing,b39-66,I care how I fit in among the players and spaces around card games,5,5
-g39-507,level1,I am conscious of how my card hobby makes me look to others,b39-66,I care how I fit in among the players and spaces around card games,5,5
+g39-497,level1,I deal with people around me being absorbed in Magic I do not share,b39-66,I care how I fit in among the players and spaces around card games,6,5
+g39-499,level1,I look at how autistic and disabled players are represented and served in Magic,b39-66,I care how I fit in among the players and spaces around card games,4,4
+g39-503,level1,I find and keep up the people I play cards with,b39-66,I care how I fit in among the players and spaces around card games,14,14
+g39-504,level1,I notice who card-game communities welcome or push away,b39-66,I care how I fit in among the players and spaces around card games,6,5
+g39-505,level1,I feel put off by how other players behave,b39-66,I care how I fit in among the players and spaces around card games,4,4
+g39-506,level1,I manage how I come across to opponents when I don't know the cards well,b39-66,I care how I fit in among the players and spaces around card games,5,5
+g39-507,level1,I weigh how my card hobby makes me look to others,b39-66,I care how I fit in among the players and spaces around card games,5,5
 g39-512,level1,I affirm a lasting attachment to Pokemon that sets it apart for me,b39-68,I place Pokemon in who I am and how others see me,4,4
 g39-513,level1,I know which card game holds my loyalty and which does not,b39-68,I place Pokemon in who I am and how others see me,4,4
 g39-514,level1,I weigh my love of Pokemon against expectations of being a grown-up,b39-68,I place Pokemon in who I am and how others see me,5,5
@@ -546,32 +541,33 @@ g39-516,level1,I want my view heard rightly in a public discussion,b39-69,I want
 g39-518,level1,I need to voice what I am going through,b39-69,I want what I say and go through to be heard rightly,4,4
 g39-522,level1,I want to deal with a sensitive matter without damaging the relationship or the peace,b39-71,I take care over how I approach others so things go well between us,10,9
 g39-529,level1,I try to make sense of why others act or react as they do,b39-72,I try to make sense of the people I encounter,11,11
-g39-532,level1,I worry I have wronged or burdened someone,b39-73,I worry I have done wrong by others,8,8
-g39-535,level1,"I struggle with being blamed, attacked or punished when I don't think I did wrong",b39-74,I struggle with being blamed or accused,10,7
+g39-532,level1,"I weigh whether I have wronged, burdened or let someone down",b39-73,I worry I have done wrong by others,8,8
+g39-535,level1,"I deal with being blamed, attacked or punished when I don't think I did wrong",b39-74,I struggle with being blamed or accused,10,7
 g39-540,level1,I make sure other people have decks so they can play,b39-76,I help newcomers and others get into the game and enjoy it,23,23
 g39-541,level1,"I pass on what I know so others, including newcomers, can understand and enjoy the game",b39-76,I help newcomers and others get into the game and enjoy it,29,22
 g39-543,level1,I want the newcomers I introduce to the game to learn it and enjoy it,b39-76,I help newcomers and others get into the game and enjoy it,18,16
 g39-544,level1,I want the game's learning path to meet newcomers at their level,b39-76,I help newcomers and others get into the game and enjoy it,11,10
-g39-545,level1,I am struck by how young players take to the game on their own terms,b39-76,I help newcomers and others get into the game and enjoy it,5,5
+g39-545,level1,I watch how young players take to the game on their own terms,b39-76,I help newcomers and others get into the game and enjoy it,5,5
 g39-547,level1,I share in how other players fare,b39-77,I care how others in my play fare and whether they enjoy it,17,14
-g39-548,level1,I care about my opponent's feelings and fairness to them in how I win or lose,b39-77,I care how others in my play fare and whether they enjoy it,10,9
-g39-549,level1,I am glad when people close to me enjoy the game with me,b39-77,I care how others in my play fare and whether they enjoy it,5,5
+g39-548,level1,I attend to my opponent's feelings and fair treatment in the games we play,b39-77,I care how others in my play fare and whether they enjoy it,10,9
+g39-549,level1,I share the game with people close to me and take in whether they enjoy it,b39-77,I care how others in my play fare and whether they enjoy it,5,5
 g39-550,level1,"I want others, newcomers and kids especially, to come to enjoy the game",b39-77,I care how others in my play fare and whether they enjoy it,13,10
 g39-551,level1,I measure my part in how my team or friends fare together,b39-77,I care how others in my play fare and whether they enjoy it,9,7
-g39-552,level1,I find meaning in building up the people and community around me,b39-78,I find reward in other people growing and thriving in the community,14,11
+g39-552,level1,I set out to build up the people and community around me and judge how it is going,b39-78,I find reward in other people growing and thriving in the community,12,10
+g39-553,level1,I take pleasure in someone I play with learning and growing,b39-78,I find reward in other people growing and thriving in the community,5,5
 g39-554,level1,I take pleasure in how young players carry themselves,b39-78,I find reward in other people growing and thriving in the community,6,5
 g39-555,level1,I keep local play going for others,b39-79,I look after others' enjoyment of play and packs,4,4
 g39-556,level1,I decide how packs and prizes are handed out so my group or event goes well,b39-79,I look after others' enjoyment of play and packs,10,10
 g39-557,level1,I want the packs I sell or give away to bring joy to the people who get them,b39-79,I look after others' enjoyment of play and packs,7,5
 g39-558,level1,I watch over how packs fit into a child's hobby,b39-79,I look after others' enjoyment of play and packs,13,9
 g39-559,level1,I want to make it possible for kids and players to play together in an organized setting,b39-80,I want to create organized places where kids and players can play together,15,12
-g39-560,level1,I work to build local play and events where they are lacking,b39-81,I work and care for my local community and its chances to play to stay alive,41,37
-g39-561,level1,I want newcomers and others to feel welcome and have a place to play,b39-81,I work and care for my local community and its chances to play to stay alive,25,22
-g39-562,level1,I want to help new players learn to play,b39-81,I work and care for my local community and its chances to play to stay alive,11,10
-g39-563,level1,I gauge what brings players to our gatherings and whether turnout will keep them going,b39-81,I work and care for my local community and its chances to play to stay alive,16,14
-g39-564,level1,I feel proud to see what I put into the community take hold,b39-81,I work and care for my local community and its chances to play to stay alive,4,4
+g39-560,level1,I work to build local play and events where they are lacking,b39-81,I work and care for my local community and its chances to play to stay alive,43,39
+g39-561,level1,I want newcomers and others to feel welcome and have a place to play,b39-81,I work and care for my local community and its chances to play to stay alive,28,24
+g39-562,level1,I want to help new players learn to play,b39-81,I work and care for my local community and its chances to play to stay alive,12,11
+g39-563,level1,I gauge what brings players to our gatherings and whether turnout will keep them going,b39-81,I work and care for my local community and its chances to play to stay alive,17,14
+g39-564,level1,I see the play I started or supplied take hold in my community,b39-81,I work and care for my local community and its chances to play to stay alive,4,4
 g39-565,level1,I notice whether stores and official programs support play of the game where I am,b39-81,I work and care for my local community and its chances to play to stay alive,17,16
-g39-566,level1,I care whether a game's community welcomes and sustains its players,b39-81,I work and care for my local community and its chances to play to stay alive,25,24
+g39-566,level1,I judge whether a game's community is welcoming and keeping its players,b39-81,I work and care for my local community and its chances to play to stay alive,18,17
 g39-567,level1,"I act to keep my playgroup and community fair, civil and alive",b39-81,I work and care for my local community and its chances to play to stay alive,16,14
 g39-568,level1,I want there to be a game with people to play when I want to play,b39-81,I work and care for my local community and its chances to play to stay alive,12,12
 g39-574,level1,I want my teaching to actually reach the learners,b39-83,I make my teaching work for the learners,5,5
@@ -588,9 +584,9 @@ g39-586,level1,I want people who come to what I run to be well looked after and 
 g39-597,level1,As an official I care that judging serves the players well,b39-87,I weigh what running play for others asks of me,8,7
 g39-598,level1,I manage my duties as event staff,b39-88,I weigh what my role as event staff or judge asks of me and gives me,6,5
 g39-599,level1,I want event staff fairly compensated for their work,b39-88,I weigh what my role as event staff or judge asks of me and gives me,6,5
-g39-600,level1,I weigh what it takes to progress or stay recognised as a judge,b39-88,I weigh what my role as event staff or judge asks of me and gives me,7,6
-g39-603,level1,I struggle to get local stores to support the play or game I want,b39-89,I depend on what stores allow and sustain for the play I care about,10,9
-g39-604,level1,I feel the loss as a game or store community fades from my area,b39-89,I depend on what stores allow and sustain for the play I care about,6,6
+g39-600,level1,I weigh what it takes to progress or stay recognised as a judge,b39-88,I weigh what my role as event staff or judge asks of me and gives me,8,7
+g39-603,level1,I try to find or win local store support for the game or play I want,b39-89,I depend on what stores allow and sustain for the play I care about,10,9
+g39-604,level1,I cope with how few stores and players for my game remain within reach,b39-89,I depend on what stores allow and sustain for the play I care about,6,6
 g39-605,level1,I contend with how a store's rules and formats shape my play,b39-89,I depend on what stores allow and sustain for the play I care about,6,6
 g39-606,level1,I judge how industry and store decisions play out for players and stores,b39-89,I depend on what stores allow and sustain for the play I care about,9,9
 g39-607,level1,I try to get a place at a store event,b39-89,I depend on what stores allow and sustain for the play I care about,4,4
@@ -607,30 +603,29 @@ g39-625,level1,I use cards to do something for people I care about,b39-92,I use 
 g39-627,level1,I want students' card trading kept fair and under control,b39-92,I use cards to care for and connect with children and people close to me,6,4
 g39-628,level1,"I use cards to motivate, reward or delight the kids in my care",b39-92,I use cards to care for and connect with children and people close to me,5,5
 g39-629,level1,"I try to keep my child's relationship with cards, money and winning healthy",b39-92,I use cards to care for and connect with children and people close to me,11,11
-g39-630,level1,I feel the weight of my family's disapproval of my card hobby or spending,b39-93,I deal with how my card hobby sits with my family,5,4
-g39-633,level1,I feel troubled when cards strain my dealings with people,b39-93,I deal with how my card hobby sits with my family,5,5
+g39-633,level1,I work out how to handle people when cards cause friction between us,b39-93,I deal with how my card hobby sits with my family,4,4
 g39-638,level1,I delight in people close to me sharing in the hobby,b39-94,I value the people and relationships the hobby connects me with,4,4
-g39-639,level1,I value an item for what it means to me or to someone close to me,b39-94,I value the people and relationships the hobby connects me with,9,8
-g39-640,level1,I am pleased with how something made for me turned out,b39-94,I value the people and relationships the hobby connects me with,6,6
+g39-639,level1,"I choose, make or keep items for what they mean to me or someone close to me",b39-94,I value the people and relationships the hobby connects me with,9,8
+g39-640,level1,I judge how something made for me turned out,b39-94,I value the people and relationships the hobby connects me with,6,6
 g39-646,level1,I decide deliberately what place people have in my life,b39-95,I decide who has a place in my life and how close they come,17,4
 g39-648,level1,I try to understand who I am and what shaped me,b39-96,I try to understand myself and where I stand,18,4
 g39-650,level1,I check whether my own impression or claim holds more widely,b39-96,I try to understand myself and where I stand,10,6
-g39-652,level1,I feel unsure how to move forward,b39-97,I struggle when demands outstrip what I have left to give,5,5
-g39-653,level1,I feel worn down by demands on my time and energy,b39-97,I struggle when demands outstrip what I have left to give,11,11
-g39-655,level1,I feel out of my depth because I don't know the cards others care about,b39-98,I find myself unfamiliar with the cards that matter to someone else,5,5
+g39-652,level1,I face what comes next without knowing how to handle it,b39-97,I struggle when demands outstrip what I have left to give,5,5
+g39-653,level1,I get through demands and conditions that drain my energy,b39-97,I struggle when demands outstrip what I have left to give,12,12
+g39-655,level1,I handle cards others care about without knowing them myself,b39-98,I find myself unfamiliar with the cards that matter to someone else,5,5
 g39-658,level1,"I make deliberate choices about how my game, set or card pool should play",b39-100,I make games and tools and want them to work for their players,60,48
 g39-659,level1,I shape a game or its presentation so its players can enjoy it as intended,b39-100,I make games and tools and want them to work for their players,8,7
-g39-660,level1,I test my game with other players to learn whether it works,b39-100,I make games and tools and want them to work for their players,41,37
-g39-661,level1,I care how people respond when they try my game,b39-100,I make games and tools and want them to work for their players,8,8
+g39-660,level1,I test my game with other players to learn whether it works,b39-100,I make games and tools and want them to work for their players,43,39
+g39-661,level1,I watch how players take to my game when they try it,b39-100,I make games and tools and want them to work for their players,7,7
 g39-662,level1,I weigh what testing my game costs me against what it returns,b39-100,I make games and tools and want them to work for their players,4,4
-g39-663,level1,I take part in testing other designers' games,b39-100,I make games and tools and want them to work for their players,6,6
-g39-664,level1,I invest myself in building my own game or play tool,b39-100,I make games and tools and want them to work for their players,16,14
+g39-663,level1,I take part in testing other designers' games,b39-100,I make games and tools and want them to work for their players,8,7
+g39-664,level1,I invest myself in building my own game or play tool,b39-100,I make games and tools and want them to work for their players,18,16
 g39-666,level1,I design my card game so players can understand and learn it,b39-100,I make games and tools and want them to work for their players,10,9
 g39-667,level1,I design my card game to be balanced and fun to play,b39-100,I make games and tools and want them to work for their players,12,11
 g39-668,level1,I decide what kind of game I am making,b39-100,I make games and tools and want them to work for their players,9,8
 g39-669,level1,I work to make my own game's cards play as I intend,b39-100,I make games and tools and want them to work for their players,13,11
 g39-670,level1,I want my own card text and layout to convey its rules clearly and correctly,b39-100,I make games and tools and want them to work for their players,15,13
-g39-672,level1,I want my card game to reach players,b39-100,I make games and tools and want them to work for their players,6,4
+g39-672,level1,I want my card game to reach players,b39-100,I make games and tools and want them to work for their players,7,5
 g39-677,level1,I seek testers' feedback to shape what I am making,b39-100,I make games and tools and want them to work for their players,21,18
 g39-679,level1,"I weigh what to build, and how far to take it, against the effort and who it serves",b39-100,I make games and tools and want them to work for their players,12,12
 g39-682,level1,"I shape a game, tool or pack supply I am making for others to use",b39-100,I make games and tools and want them to work for their players,19,17
@@ -647,61 +642,62 @@ g39-700,level1,I notice how a rulebook's visual presentation affects reading it,
 g39-701,level1,I read a published rulebook's flaws as a sign it was not adequately tested or cared for,b39-103,I weigh how well a rulebook serves me when I read it,5,5
 g39-704,level1,I judge how my own finished work turned out,b39-104,"I find out how well my work turned out, by my own judgment or others' response",14,11
 g39-705,level1,I recognize a mistake in my own work,b39-104,"I find out how well my work turned out, by my own judgment or others' response",12,10
-g39-706,level1,I value other people's testing and suggestions for improving my work,b39-104,"I find out how well my work turned out, by my own judgment or others' response",14,14
-g39-707,level1,I value others' response to what I make,b39-104,"I find out how well my work turned out, by my own judgment or others' response",9,7
-g39-709,level1,I work out a way of making my own cards or components that gives results I am happy with,b39-105,I work out how to make my cards and pieces come out the way I intend,27,17
-g39-710,level1,I work out the technique that makes my piece look right,b39-105,I work out how to make my cards and pieces come out the way I intend,16,6
-g39-711,level1,I try to find out why what I make or print is not coming out as I want,b39-105,I work out how to make my cards and pieces come out the way I intend,12,9
-g39-717,level1,I care that the cards I make look and print the way I intend,b39-105,I work out how to make my cards and pieces come out the way I intend,73,49
-g39-718,level1,I make choices so the cards suit what I am creating,b39-105,I work out how to make my cards and pieces come out the way I intend,6,5
-g39-719,level1,I want to create cards of my own,b39-105,I work out how to make my cards and pieces come out the way I intend,5,4
-g39-720,level1,I find creating something absorbing and rewarding in itself,b39-106,I find meaning and growth in making things,10,9
+g39-706,level1,I use other people's testing and suggestions to improve my work,b39-104,"I find out how well my work turned out, by my own judgment or others' response",15,15
+g39-707,level1,I take in how others respond to what I make,b39-104,"I find out how well my work turned out, by my own judgment or others' response",9,8
+g39-709,level1,I work out a way of making my own cards or components that gives results I am happy with,b39-105,I work out how to make my cards and pieces come out the way I intend,60,34
+g39-710,level1,I work out the technique that makes my piece look right,b39-105,I work out how to make my cards and pieces come out the way I intend,26,13
+g39-711,level1,I try to find out why what I make or print is not coming out as I want,b39-105,I work out how to make my cards and pieces come out the way I intend,18,12
+g39-717,level1,I take stock of how my own card work is going and how it turns out,b39-105,I work out how to make my cards and pieces come out the way I intend,19,18
+g39-718,level1,I make choices so the cards suit what I am creating,b39-105,I work out how to make my cards and pieces come out the way I intend,11,8
+g39-719,level1,I want to create cards of my own,b39-105,I work out how to make my cards and pieces come out the way I intend,6,5
+g39-720,level1,I take pleasure in the work of making a piece or a set,b39-106,I find meaning and growth in making things,10,9
 g39-721,level1,I discover and develop my own abilities as a maker,b39-106,I find meaning and growth in making things,7,5
 g39-722,level1,I take inspiration from something I encounter for what I make,b39-106,I find meaning and growth in making things,4,4
-g39-726,level1,I enjoy creating my own things from or inspired by Pokemon cards,b39-107,I put my own creative work into Pokemon and want it to turn out well,9,8
+g39-726,level1,I make my own creations from or drawing on Pokemon cards,b39-107,I put my own creative work into Pokemon and want it to turn out well,9,8
 g39-727,level1,I want my Pokemon content to be worth making and to land well with its audience,b39-107,I put my own creative work into Pokemon and want it to turn out well,8,8
 g39-728,level1,I time the release of my work to when it is ready or appropriate,b39-108,I shape and pace my creative work on my own terms,6,5
-g39-733,level1,"I want my camera, lighting and sound to present my physical play clearly to people watching remotely",b39-109,I care how the content I make comes across to its audience,25,19
-g39-734,level1,I care how my content presents me and the game to viewers,b39-109,I care how the content I make comes across to its audience,8,7
+g39-733,level1,"I want my camera, lighting and sound to present my physical play clearly to people watching remotely",b39-109,I care how the content I make comes across to its audience,26,20
+g39-734,level1,I decide how my videos present me and the game to viewers,b39-109,I care how the content I make comes across to its audience,5,5
+g39-735,level1,I want what I post to engage and please my audience,b39-109,I care how the content I make comes across to its audience,4,4
 g39-738,level1,I decide what to write or share for others in the community,b39-109,I care how the content I make comes across to its audience,9,9
 g39-740,level1,I make content about what I think is worth sharing,b39-110,I make content and work and want it to reach people,22,21
-g39-741,level1,I want my channel to grow and keep its reach and community,b39-110,I make content and work and want it to reach people,13,10
-g39-742,level1,I feel the reward of being seen in the game's public spaces,b39-110,I make content and work and want it to reach people,4,4
-g39-745,level1,I care whether my creative work reaches and matters to people,b39-110,I make content and work and want it to reach people,7,7
-g39-746,level1,I work at getting my name and business in front of people,b39-110,I make content and work and want it to reach people,6,5
+g39-741,level1,I want my channel to grow and keep its reach and community,b39-110,I make content and work and want it to reach people,14,11
+g39-742,level1,I take in what being visible through my videos and play brings me,b39-110,I make content and work and want it to reach people,4,4
+g39-745,level1,I read signs of whether my creative project is worth carrying on,b39-110,I make content and work and want it to reach people,4,4
+g39-746,level1,I work at getting my name and business in front of people,b39-110,I make content and work and want it to reach people,7,6
 g39-751,level1,I design a game or cards with deck building in mind,b39-111,I pursue work around the game beyond playing it,5,4
 g39-754,level1,I work out the right route to get my game produced,b39-113,I manage the practicalities of getting my project made and to people,5,5
 g39-755,level1,I judge whether the money in my project works out,b39-113,I manage the practicalities of getting my project made and to people,4,4
-g39-756,level1,I find ways to get work done within limited money or time,b39-113,I manage the practicalities of getting my project made and to people,6,6
-g39-760,level1,I work out how art and help from others fit my project,b39-113,I manage the practicalities of getting my project made and to people,8,6
+g39-756,level1,I find workable ways to get the work done with the resources I have,b39-113,I manage the practicalities of getting my project made and to people,4,4
+g39-760,level1,I work out how art and help from others fit my project,b39-113,I manage the practicalities of getting my project made and to people,10,8
 g39-770,level1,I want to stay within the law and rights holders' terms when making or using cards,b39-115,I want cards made and used within rights holders' terms,4,4
+g39-772,level1,I check whether a claim holds up against the evidence,b39-116,I check whether what I see or am told is actually so,4,4
 g39-773,level1,I question whether I have understood a calculation or argument correctly,b39-116,I check whether what I see or am told is actually so,6,5
 g39-775,level1,I try to work out whether a failure was my mistake or the system's,b39-116,I check whether what I see or am told is actually so,6,4
 g39-777,level1,I try to make out what an image or item actually shows,b39-116,I check whether what I see or am told is actually so,6,6
 g39-778,level1,I reflect on what is shaping the hobby I take part in,b39-117,I make sense of what I notice and learn about the hobby around me,8,7
-g39-779,level1,I am struck by something I learn about the wider game world,b39-117,I make sense of what I notice and learn about the hobby around me,4,4
-g39-780,level1,I come upon something in my hobby I had not known about,b39-117,I make sense of what I notice and learn about the hobby around me,9,9
-g39-782,level1,I try to make sense of things I notice around the card hobby,b39-117,I make sense of what I notice and learn about the hobby around me,10,10
-g39-783,level1,I find out something about cards that I had not known,b39-117,I make sense of what I notice and learn about the hobby around me,10,8
+g39-780,level1,I come upon something in my hobby I had not known about,b39-117,I make sense of what I notice and learn about the hobby around me,20,20
+g39-782,level1,I try to make sense of things I notice around the card hobby,b39-117,I make sense of what I notice and learn about the hobby around me,12,12
+g39-783,level1,I find out that a card I own is rarer or more valued than I knew,b39-117,I make sense of what I notice and learn about the hobby around me,6,4
 g39-784,level1,"I gauge how popular, big and lasting the card hobby is",b39-117,I make sense of what I notice and learn about the hobby around me,5,5
-g39-789,level1,"I find that something in the hobby, its rules or its events is other than I assumed",b39-117,I make sense of what I notice and learn about the hobby around me,12,12
+g39-789,level1,I find out that an event or a rule works differently from what I assumed,b39-117,I make sense of what I notice and learn about the hobby around me,8,8
 g39-791,level1,I take note of what I learn about how the Pokemon card world works,b39-117,I make sense of what I notice and learn about the hobby around me,12,11
-g39-800,level1,I judge whether a piece of writing is worth my time,b39-119,I judge whether what I read or watch is worth my attention,7,7
-g39-801,level1,I value writing that helps me understand the game better,b39-119,I judge whether what I read or watch is worth my attention,6,6
-g39-802,level1,I am put off when a broadcast's presentation spoils my watching,b39-119,I judge whether what I read or watch is worth my attention,7,6
-g39-804,level1,"I value what others' help, teaching and perspectives give me",b39-120,I draw on others' knowledge and help,10,10
-g39-805,level1,I weigh suggested advice against my needs and take it up when it fits,b39-120,I draw on others' knowledge and help,10,10
+g39-800,level1,I judge whether a piece of writing is worth my time,b39-119,I judge whether what I read or watch is worth my attention,13,13
+g39-802,level1,I judge whether a stream or video's presentation makes it worth watching,b39-119,I judge whether what I read or watch is worth my attention,7,6
+g39-804,level1,I take in what others' help and perspectives give me,b39-120,I draw on others' knowledge and help,9,9
+g39-805,level1,I weigh suggested advice against my needs and take it up when it fits,b39-120,I draw on others' knowledge and help,11,11
 g39-806,level1,I want someone more knowledgeable to confirm before I rely on my own reading,b39-120,I draw on others' knowledge and help,5,5
 g39-807,level1,I seek and value others' input and help with my deck,b39-121,I draw on others' knowledge of decks while weighing whose judgment to trust,22,21
 g39-808,level1,"I lean on, or weigh leaning on, deck lists others have built",b39-121,I draw on others' knowledge of decks while weighing whose judgment to trust,7,7
 g39-810,level1,I revise my understanding of how the hobby's trade and customers work,b39-122,I make sense of how the hobby's trade works and help others understand it,13,13
-g39-813,level1,I hope for a tool that does what I want better than what I have,b39-123,I look for tools and services that serve my needs,6,6
+g39-813,level1,I look or wait for a tool that does what I want better than what I have,b39-123,I look for tools and services that serve my needs,6,6
 g39-814,level1,I appreciate a tool or service that solves my problem,b39-123,I look for tools and services that serve my needs,10,10
 g39-815,level1,I make what I need myself when nothing available serves me,b39-123,I look for tools and services that serve my needs,7,7
 g39-817,level1,I judge tools and services by how well they serve what I need to do with cards,b39-123,I look for tools and services that serve my needs,37,29
 g39-818,level1,I want reliable information about cards that I cannot easily find,b39-123,I look for tools and services that serve my needs,5,5
-g39-819,level1,"I value the places, platforms and tools that let me play",b39-124,"I want the places, tools and setup I play with to let me play well",20,20
-g39-823,level1,I want the tools I play with to do what I need,b39-124,"I want the places, tools and setup I play with to let me play well",44,40
+g39-819,level1,"I weigh which places and platforms I can play on, including online ones when local play is out of reach",b39-124,"I want the places, tools and setup I play with to let me play well",14,14
+g39-823,level1,I want the tools I play with to do what I need,b39-124,"I want the places, tools and setup I play with to let me play well",49,43
+g39-824,level1,I want our games and their state kept trackable,b39-124,"I want the places, tools and setup I play with to let me play well",4,4
 g39-825,level1,I decide which decks or games to keep or let go,b39-125,I manage the decks and cards I keep and the effort they take,13,13
 g39-826,level1,I want to cut the time and effort that keeping track of decks takes,b39-125,I manage the decks and cards I keep and the effort they take,4,4
 g39-827,level1,I carry my decks between online and paper play,b39-125,I manage the decks and cards I keep and the effort they take,7,7
@@ -714,17 +710,17 @@ g39-837,level1,I weigh how to get the items I want for my collection,b39-127,I p
 g39-838,level1,"I want the right version or printing of a card, not just any copy",b39-127,I pursue the cards and items I want for my collection,6,4
 g39-842,level1,I want to complete a set or build I am working toward,b39-127,I pursue the cards and items I want for my collection,7,7
 g39-843,level1,I weigh trades by whether they get me cards I want,b39-127,I pursue the cards and items I want for my collection,10,10
-g39-847,level1,I look for where and how to get the cards I want at a price I can afford,b39-128,"I pursue, obtain and enjoy having the cards I want",24,20
+g39-847,level1,I look for where and how to get the cards I want at a price I can afford,b39-128,"I pursue, obtain and enjoy having the cards I want",28,21
 g39-848,level1,I want particular cards and pursue a way to get them,b39-128,"I pursue, obtain and enjoy having the cards I want",25,22
 g39-849,level1,I seek the cards my deck or collection still needs,b39-128,"I pursue, obtain and enjoy having the cards I want",30,28
 g39-850,level1,I buy a wanted card now rather than risk missing it or paying more later,b39-128,"I pursue, obtain and enjoy having the cards I want",5,5
-g39-851,level1,I am glad to get a card I wanted at a price I can accept,b39-128,"I pursue, obtain and enjoy having the cards I want",9,8
-g39-852,level1,I feel joy at having in hand a card I wanted,b39-128,"I pursue, obtain and enjoy having the cards I want",14,13
-g39-853,level1,I feel grateful when someone gives me cards,b39-128,"I pursue, obtain and enjoy having the cards I want",6,6
+g39-851,level1,I judge whether a card I wanted is worth the price I pay for it,b39-128,"I pursue, obtain and enjoy having the cards I want",4,4
+g39-852,level1,"I take possession of a card I wanted, or wait for it to arrive",b39-128,"I pursue, obtain and enjoy having the cards I want",14,13
+g39-853,level1,I receive cards or prizes that other people give or get for me,b39-128,"I pursue, obtain and enjoy having the cards I want",6,6
 g39-854,level1,I play to obtain or use cards I want,b39-128,"I pursue, obtain and enjoy having the cards I want",4,4
 g39-855,level1,I look for a workable route to get cards to or from somewhere far away,b39-128,"I pursue, obtain and enjoy having the cards I want",9,9
-g39-856,level1,I struggle to get hold of cards where supply is scarce or unreliable,b39-128,"I pursue, obtain and enjoy having the cards I want",5,4
-g39-857,level1,I want to play with the cards I need without paying full price for them,b39-128,"I pursue, obtain and enjoy having the cards I want",16,16
+g39-856,level1,I look for a dependable way to get cards when few places stock them or supply is unreliable,b39-128,"I pursue, obtain and enjoy having the cards I want",5,4
+g39-857,level1,I want to play with the cards I need without paying full price for them,b39-128,"I pursue, obtain and enjoy having the cards I want",17,17
 g39-858,level1,I want and delight in getting a particular card or item I prize,b39-129,I care about what I get and keep from collecting and trading,24,17
 g39-859,level1,I want to complete a collection I am building,b39-129,I care about what I get and keep from collecting and trading,5,5
 g39-860,level1,"I weigh what I got in value from an opening, purchase, trade or sale",b39-129,I care about what I get and keep from collecting and trading,26,19
@@ -732,112 +728,111 @@ g39-861,level1,I come to terms with leaving a game or collection,b39-129,I care 
 g39-862,level1,"I pick and pursue a collecting goal of my own, such as completing a set",b39-130,I build and treasure a collection of my own,18,14
 g39-863,level1,"I decide which cards to acquire or keep for my collection, judging their condition and fit",b39-130,I build and treasure a collection of my own,28,17
 g39-864,level1,"I long for a special card, item or prize for its own appeal",b39-130,I build and treasure a collection of my own,14,13
-g39-866,level1,I regret letting go of cards or a collection I owned,b39-130,I build and treasure a collection of my own,6,6
+g39-866,level1,I reckon with having let go of cards or a collection I owned,b39-130,I build and treasure a collection of my own,6,6
 g39-867,level1,I delight in an unexpected find,b39-130,I build and treasure a collection of my own,4,4
-g39-868,level1,I value cards for what they mean or appeal to me rather than their market price,b39-131,I value cards for what they personally mean to me,17,14
-g39-869,level1,I find personal meaning in cards beyond play,b39-131,I value cards for what they personally mean to me,13,11
-g39-870,level1,I feel connected to my past through cards,b39-131,I value cards for what they personally mean to me,33,27
-g39-874,level1,I care about winning prize cards and the wins they mark,b39-131,I value cards for what they personally mean to me,7,6
-g39-876,level1,"I am drawn to particular cards for their art, look or appeal",b39-131,I value cards for what they personally mean to me,10,10
-g39-877,level1,I feel thrilled when a pull or search turns up a card I treasure,b39-131,I value cards for what they personally mean to me,4,4
+g39-868,level1,I judge cards by what they mean or look like to me rather than their market price,b39-131,I value cards for what they personally mean to me,14,11
+g39-869,level1,I read personal meaning into cards beyond their use in play,b39-131,I value cards for what they personally mean to me,13,11
+g39-870,level1,I reconnect with my earlier days in the hobby through cards,b39-131,I value cards for what they personally mean to me,34,28
+g39-874,level1,I compete for prize cards and items that mark my wins,b39-131,I value cards for what they personally mean to me,7,6
+g39-876,level1,"I single out cards and products that appeal to me, often for how they look",b39-131,I value cards for what they personally mean to me,12,12
+g39-877,level1,"I come across a card I treasure when I pull, search or look through my cards",b39-131,I value cards for what they personally mean to me,4,4
 g39-879,level1,"I judge how well the art of a card, set or object works for me",b39-132,"I respond to cards' art, look, characters and ideas",25,21
 g39-880,level1,I want a particular card because its artwork appeals to me,b39-132,"I respond to cards' art, look, characters and ideas",23,13
-g39-882,level1,"I make sense of the stories, characters and art behind the cards",b39-132,"I respond to cards' art, look, characters and ideas",10,4
-g39-883,level1,"I respond to how cards look, feel and what they depict",b39-132,"I respond to cards' art, look, characters and ideas",38,31
-g39-884,level1,I care that cards connect to stories and characters I know,b39-132,"I respond to cards' art, look, characters and ideas",12,11
-g39-888,level1,I care about the artists behind the cards and about connecting with them,b39-133,I care about card artists and how card art is valued,9,8
+g39-882,level1,"I make sense of the stories, characters and art behind the cards",b39-132,"I respond to cards' art, look, characters and ideas",12,5
+g39-883,level1,"I respond to how cards look, feel and what they depict",b39-132,"I respond to cards' art, look, characters and ideas",39,32
+g39-884,level1,"I connect cards with stories, characters and media I already know",b39-132,"I respond to cards' art, look, characters and ideas",10,9
+g39-888,level1,"I pay attention to the artists behind the cards, their work and their signatures",b39-133,I care about card artists and how card art is valued,9,8
 g39-893,level1,I look back on a card choice with regret or justification,b39-134,I look back on card choices and what they cost me,10,7
 g39-894,level1,I reckon with having parted with cards I once had,b39-134,I look back on card choices and what they cost me,20,19
 g39-896,level1,I arrange my collection the way I want to keep it,b39-135,I organise and keep track of what I own,7,7
 g39-901,level1,I want what I treasure protected and presented in a way that does it justice,b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",11,10
 g39-902,level1,"I want my cards and boxes stored, carried or displayed in a way that fits my space",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",8,6
 g39-903,level1,I want to keep the box itself intact,b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",5,4
-g39-904,level1,"I judge how well a product's make, packaging or sturdiness serves me",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",12,7
+g39-904,level1,"I judge how well a product's make, packaging or sturdiness serves me",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",13,8
 g39-905,level1,"I get the sleeves, boxes and accessories I need in a way that suits me",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",6,5
-g39-908,level1,"I feel burdened by surplus packs, cards or packaging I do not want",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",8,7
+g39-908,level1,"I deal with surplus cards, packs and clutter piling up that I do not want",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",7,6
 g39-909,level1,I want my cards protected from damage or loss,b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",33,28
-g39-910,level1,"I want my cards arranged, stored or displayed in a way that suits me",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",26,23
-g39-911,level1,I care about what my collection holds and how it is kept,b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",17,16
+g39-910,level1,"I want my cards arranged, stored or displayed in a way that suits me",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",28,25
+g39-911,level1,"I decide what I want my collection to hold: what to keep, chase, complete or let go",b39-136,"I want my cards, product and gear kept, protected and stored in a way that serves me",15,14
 g39-912,level1,"I judge whether an accessory suits how I play, carry or store cards",b39-137,"I want my decks, accessories and play gear to look right and suit how I play",8,7
-g39-913,level1,I want accessories that look and feel right in my play,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",7,6
+g39-913,level1,I want accessories that look and feel right in my play,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",8,6
 g39-915,level1,I want my play software to look the way I like,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",5,5
-g39-916,level1,I care about how a deck I have customised or designed looks and turns out,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",14,13
-g39-917,level1,I care for my deck as a physical possession and how it looks,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",8,8
+g39-916,level1,I create or get a custom deck and judge how its design looks and turns out,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",15,14
+g39-917,level1,I keep my deck intact and decide when to upgrade how it looks,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",6,6
 g39-918,level1,I choose accessories that suit me and my decks,b39-137,"I want my decks, accessories and play gear to look right and suit how I play",14,13
-g39-919,level1,"I value and enjoy visiting card events, shops and shows",b39-138,I enjoy the places and hunts where I find cards,29,24
-g39-920,level1,"I enjoy hunting for cards in shops, bins, collections and on my travels",b39-138,I enjoy the places and hunts where I find cards,10,9
+g39-919,level1,"I go to card shops, shows and events and take in what the visit offers",b39-138,I enjoy the places and hunts where I find cards,27,23
+g39-920,level1,"I hunt for and look through cards in shops, bins, collections and on my travels",b39-138,I enjoy the places and hunts where I find cards,12,11
 g39-921,level1,I want to secure the product by committing or showing up early enough,b39-139,I try to get hold of scarce product before my chance is gone,8,7
 g39-922,level1,I learn the patterns of restocks and packs so I can find the good product,b39-139,I try to get hold of scarce product before my chance is gone,5,4
-g39-923,level1,I look for another route to a product my usual source cannot supply,b39-139,I try to get hold of scarce product before my chance is gone,8,8
-g39-924,level1,I worry about getting product that is scarce or only available at inflated prices,b39-139,I try to get hold of scarce product before my chance is gone,9,9
-g39-925,level1,I doubt the fight to get product is worth it any more,b39-139,I try to get hold of scarce product before my chance is gone,6,5
-g39-926,level1,I feel joy at finding stock on the shelf,b39-139,I try to get hold of scarce product before my chance is gone,4,4
-g39-927,level1,I take in that a copy or chance I wanted is lost to me,b39-139,I try to get hold of scarce product before my chance is gone,7,6
-g39-929,level1,I look ahead to when a release or reprint will become available,b39-139,I try to get hold of scarce product before my chance is gone,6,6
+g39-923,level1,I look for another route to a product my usual source cannot supply,b39-139,I try to get hold of scarce product before my chance is gone,10,10
+g39-924,level1,I work out what I can buy and where when product is scarce or overpriced locally,b39-139,I try to get hold of scarce product before my chance is gone,5,5
+g39-925,level1,I decide whether the fight to get product is still worth it to me,b39-139,I try to get hold of scarce product before my chance is gone,6,5
+g39-926,level1,I find product back in stock at retail,b39-139,I try to get hold of scarce product before my chance is gone,4,4
+g39-927,level1,I take in that a copy or chance I wanted is lost to me,b39-139,I try to get hold of scarce product before my chance is gone,10,9
+g39-929,level1,I look ahead to when a release or reprint will become available,b39-139,I try to get hold of scarce product before my chance is gone,7,7
 g39-930,level1,I weigh or find out whether my order will be filled on time and in full,b39-139,I try to get hold of scarce product before my chance is gone,22,19
-g39-934,level1,I worry about and try to secure product before it is gone,b39-139,I try to get hold of scarce product before my chance is gone,41,31
+g39-934,level1,I try to get hold of scarce product before it is gone and weigh how my chances or attempt turn out,b39-139,I try to get hold of scarce product before my chance is gone,39,29
 g39-935,level1,I work to secure reliable access to product I can sell,b39-140,I contend with how scarce product is obtained and distributed,12,12
 g39-936,level1,I try to make sense of how product and promos are allocated among stores,b39-140,I contend with how scarce product is obtained and distributed,5,5
 g39-937,level1,I contend with how hard it is to get product at retail,b39-140,I contend with how scarce product is obtained and distributed,15,15
-g39-939,level1,I question whether scarce product is priced and shared out fairly,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,13,12
-g39-940,level1,I resent sellers exploiting scarcity at buyers' expense,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,14,12
+g39-939,level1,I question whether scarce product is priced and shared out fairly,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,24,21
 g39-941,level1,I think those controlling supply should have been upfront about how little there was,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,7,4
-g39-942,level1,I suspect product is being held back somewhere in the distribution chain,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,5,4
-g39-945,level1,"I am troubled by how scalpers, resellers and bad actors distort the card market at the expense of players, kids and parents",b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,17,16
-g39-946,level1,I feel my disappointment or relief turn on whether the cards people want can actually be had,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,7,7
-g39-947,level1,I am constrained by store rules on who may buy Pokemon cards,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,4,4
-g39-949,level1,I want assurance that the sealed product I buy is genuine and unsearched,b39-142,I want packs and purchases to be honest and fairly come by,17,15
-g39-950,level1,I suspect that a pack product or its seller is not delivering what it should,b39-142,I want packs and purchases to be honest and fairly come by,9,9
+g39-942,level1,I work out whether product is being held back somewhere in the distribution chain,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,5,4
+g39-945,level1,"I take in who is buying up cards and what it does to players, kids and parents",b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,20,19
+g39-946,level1,I find out whether the Pokémon cards I or others want can actually be had,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,7,7
+g39-947,level1,I work out whether store rules let me buy Pokémon cards,b39-141,I want scarce product priced and shared fairly so it reaches the players it is meant for,4,4
+g39-949,level1,I want assurance that the sealed product I buy is genuine and unsearched,b39-142,I want packs and purchases to be honest and fairly come by,20,18
+g39-950,level1,I question whether a pack product or its seller is giving me what it should when something about it seems off,b39-142,I want packs and purchases to be honest and fairly come by,6,6
 g39-951,level1,I condemn people who rig or take product at others' expense,b39-142,I want packs and purchases to be honest and fairly come by,8,8
-g39-953,level1,I hope for or fear what my unopened packs or box will yield,b39-143,"I hope for, weigh and feel what opening packs and product gives me",36,15
-g39-954,level1,I care whether the packs and products I open give me the cards I hope for,b39-143,"I hope for, weigh and feel what opening packs and product gives me",37,19
-g39-955,level1,I want my pulls to serve the decks I play,b39-143,"I hope for, weigh and feel what opening packs and product gives me",5,5
-g39-956,level1,I feel delighted when my packs or box give me a good or lucky result,b39-143,"I hope for, weigh and feel what opening packs and product gives me",35,25
-g39-957,level1,I feel let down when what my packs or box yield falls short of what it cost or what I hoped,b39-143,"I hope for, weigh and feel what opening packs and product gives me",38,20
-g39-959,level1,I find something to be satisfied with in my packs even when the hits I wanted do not come,b39-143,"I hope for, weigh and feel what opening packs and product gives me",5,5
-g39-965,level1,I react to the luck of others opening packs,b39-143,"I hope for, weigh and feel what opening packs and product gives me",4,4
-g39-966,level1,I hope for and feel thrilled by pulls that give me cards I value,b39-143,"I hope for, weigh and feel what opening packs and product gives me",42,25
-g39-967,level1,I enjoy the excitement of opening packs to see what I get,b39-143,"I hope for, weigh and feel what opening packs and product gives me",7,6
+g39-953,level1,I gauge what my unopened packs or the rest of a box may still yield,b39-143,"I hope for, weigh and feel what opening packs and product gives me",38,15
+g39-955,level1,I want my pulls to serve the decks I play,b39-143,"I hope for, weigh and feel what opening packs and product gives me",10,8
+g39-956,level1,I take stock of how my packs or box turned out when the result is good or lucky,b39-143,"I hope for, weigh and feel what opening packs and product gives me",37,26
+g39-957,level1,I take stock of how my packs or box turned out when the result falls short of the cost or my hopes,b39-143,"I hope for, weigh and feel what opening packs and product gives me",38,19
+g39-959,level1,I look for what is good in my pulls when the hits I wanted do not come,b39-143,"I hope for, weigh and feel what opening packs and product gives me",7,7
+g39-963,level1,"I find out a box, bag or pack holds something other than what I took it for",b39-143,"I hope for, weigh and feel what opening packs and product gives me",5,4
+g39-965,level1,I react to the luck of others opening packs,b39-143,"I hope for, weigh and feel what opening packs and product gives me",7,7
+g39-966,level1,I hope for the particular cards I value and judge each pull by whether it brings them,b39-143,"I hope for, weigh and feel what opening packs and product gives me",58,29
+g39-967,level1,I open packs for the pleasure of opening them,b39-143,"I hope for, weigh and feel what opening packs and product gives me",8,8
 g39-968,level1,I deal with pulls that fall short of what I hoped for,b39-143,"I hope for, weigh and feel what opening packs and product gives me",15,11
-g39-970,level1,I weigh pulling a card myself against buying it,b39-143,"I hope for, weigh and feel what opening packs and product gives me",5,5
+g39-970,level1,I weigh pulling a card myself against buying it,b39-143,"I hope for, weigh and feel what opening packs and product gives me",6,6
 g39-972,level1,I measure what I or those with me pull or obtain against the hits I hoped for,b39-143,"I hope for, weigh and feel what opening packs and product gives me",15,12
-g39-973,level1,I try to work out what packs will give me from evidence I gather,b39-143,"I hope for, weigh and feel what opening packs and product gives me",15,4
-g39-977,level1,I care whether what I open or receive gives me the cards I want,b39-143,"I hope for, weigh and feel what opening packs and product gives me",12,7
-g39-978,level1,I read my pulls by what they do for a deck I am building or might build,b39-143,"I hope for, weigh and feel what opening packs and product gives me",15,8
+g39-973,level1,I try to work out what packs will give me from evidence I gather,b39-143,"I hope for, weigh and feel what opening packs and product gives me",18,7
+g39-978,level1,I read my pulls by what they do for a deck I am building or might build,b39-143,"I hope for, weigh and feel what opening packs and product gives me",17,8
 g39-979,level1,I want to secure exclusive items tied to an event or product,b39-143,"I hope for, weigh and feel what opening packs and product gives me",4,4
-g39-980,level1,I care how my pulls and chances at scarce product turn out,b39-144,I care how my chances at cards I want turn out,6,5
+g39-980,level1,I take in how my pulls and tries for scarce product are going,b39-144,I care how my chances at cards I want turn out,6,5
 g39-981,level1,I judge whether the effort to secure a chance at product is worth it,b39-144,I care how my chances at cards I want turn out,4,4
-g39-984,level1,I care about the experience of opening packs or boxes for its own sake,b39-145,I value opening packs as an experience worth having,26,15
-g39-985,level1,I enjoy opening packs or boxes as a shared moment with people I care about or play with,b39-145,I value opening packs as an experience worth having,17,13
+g39-984,level1,"I open packs or boxes for the enjoyment of the opening itself, judging how much fun it is",b39-145,I value opening packs as an experience worth having,25,15
+g39-985,level1,I make opening packs or boxes something I share with or give to people I care about or play with,b39-145,I value opening packs as an experience worth having,17,13
 g39-986,level1,I treasure opening packs as a return to something I loved before,b39-145,I value opening packs as an experience worth having,7,4
-g39-989,level1,I judge whether something is worth its price to me,b39-146,I weigh whether what I pay for cards and products is worth it to me,50,44
-g39-990,level1,I choose where and how to buy to avoid paying more than I need to,b39-146,I weigh whether what I pay for cards and products is worth it to me,24,16
+g39-987,level1,I miss the enjoyment of opening packs now that I cannot get them,b39-145,I value opening packs as an experience worth having,5,4
+g39-989,level1,I judge whether something is worth its price to me,b39-146,I weigh whether what I pay for cards and products is worth it to me,51,45
+g39-990,level1,I choose where and how to buy to avoid paying more than I need to,b39-146,I weigh whether what I pay for cards and products is worth it to me,25,17
 g39-992,level1,I want trustworthy information about what cards and products are worth,b39-146,I weigh whether what I pay for cards and products is worth it to me,12,10
 g39-993,level1,I weigh where prices are heading before I buy or hold,b39-146,I weigh whether what I pay for cards and products is worth it to me,8,6
-g39-994,level1,I am struck by how much cards and products now sell for,b39-146,I weigh whether what I pay for cards and products is worth it to me,8,8
-g39-995,level1,I am unsure how to buy in sensibly as a newcomer or returner,b39-146,I weigh whether what I pay for cards and products is worth it to me,4,4
-g39-998,level1,I feel let down when what I have is worth less than I hoped or paid,b39-146,I weigh whether what I pay for cards and products is worth it to me,7,6
+g39-994,level1,I take note of how high card and product prices and sales have climbed,b39-146,I weigh whether what I pay for cards and products is worth it to me,8,8
+g39-995,level1,I work out a sensible way to buy into a game as a newcomer or returner,b39-146,I weigh whether what I pay for cards and products is worth it to me,4,4
+g39-998,level1,I reckon what my cards and pulls are worth against what I paid or hoped for,b39-146,I weigh whether what I pay for cards and products is worth it to me,7,6
 g39-999,level1,I weigh whether a purchase is worth its price for what it will give me,b39-146,I weigh whether what I pay for cards and products is worth it to me,42,38
 g39-1000,level1,I look for the price or way of buying that will actually get me what I want,b39-146,I weigh whether what I pay for cards and products is worth it to me,29,26
-g39-1001,level1,I feel satisfied with what I got for what I paid,b39-146,I weigh whether what I pay for cards and products is worth it to me,7,7
+g39-1001,level1,I judge after buying whether what I got lived up to what I paid,b39-146,I weigh whether what I pay for cards and products is worth it to me,6,6
 g39-1002,level1,I weigh what my cube costs against what I want it to be,b39-146,I weigh whether what I pay for cards and products is worth it to me,5,4
 g39-1003,level1,I judge whether cards are worth the price when buying or trading,b39-146,I weigh whether what I pay for cards and products is worth it to me,19,17
 g39-1004,level1,I decide whether a game or more cards are worth buying,b39-146,I weigh whether what I pay for cards and products is worth it to me,12,12
 g39-1005,level1,I weigh loyalty to my local card shop against its prices,b39-146,I weigh whether what I pay for cards and products is worth it to me,6,5
 g39-1006,level1,I judge whether a product gives me enough to play without buying more,b39-146,I weigh whether what I pay for cards and products is worth it to me,8,8
 g39-1008,level1,I weigh what cards and decks cost me against what they give me and what I can afford,b39-146,I weigh whether what I pay for cards and products is worth it to me,22,21
-g39-1009,level1,I look for a deck that keeps costs down and still plays well enough for me,b39-146,I weigh whether what I pay for cards and products is worth it to me,14,14
+g39-1009,level1,I look for a deck that keeps costs down and still plays well enough for me,b39-146,I weigh whether what I pay for cards and products is worth it to me,15,15
 g39-1010,level1,I judge whether a deck product is well made and worth its price,b39-146,I weigh whether what I pay for cards and products is worth it to me,12,10
-g39-1011,level1,I care whether my decks and deck purchases stay playable,b39-146,I weigh whether what I pay for cards and products is worth it to me,17,13
+g39-1011,level1,"I work out whether my decks and deck purchases stay playable as bans, rotation, rules and new cards change the game",b39-146,I weigh whether what I pay for cards and products is worth it to me,16,12
 g39-1012,level1,I hold back from acquiring more cards or decks than I need,b39-146,I weigh whether what I pay for cards and products is worth it to me,9,8
 g39-1013,level1,I build around which cards I own or can afford to get,b39-146,I weigh whether what I pay for cards and products is worth it to me,12,11
 g39-1014,level1,I want to know what my cards are worth,b39-147,I judge what cards are worth and where their value is heading,24,22
-g39-1015,level1,I am surprised by how much cards turn out to be worth,b39-147,I judge what cards are worth and where their value is heading,8,7
+g39-1015,level1,I discover cards can be worth far more than I expected,b39-147,I judge what cards are worth and where their value is heading,4,4
 g39-1016,level1,I judge where card values are heading,b39-147,I judge what cards are worth and where their value is heading,14,11
 g39-1017,level1,I weigh how power creep and rotation change the value of the cards I have,b39-147,I judge what cards are worth and where their value is heading,5,4
-g39-1019,level1,I find an offer for cards far below what I think they are worth,b39-147,I judge what cards are worth and where their value is heading,5,4
-g39-1020,level1,I want to establish what the cards I own are worth,b39-147,I judge what cards are worth and where their value is heading,8,8
-g39-1021,level1,I read the market to judge cards as holdings that gain or lose value,b39-147,I judge what cards are worth and where their value is heading,10,9
+g39-1019,level1,I judge whether an offer for cards matches what I think they are worth,b39-147,I judge what cards are worth and where their value is heading,5,4
+g39-1020,level1,I want to establish what the cards I own are worth,b39-147,I judge what cards are worth and where their value is heading,10,10
+g39-1021,level1,I read the market to judge cards as holdings that gain or lose value,b39-147,I judge what cards are worth and where their value is heading,12,11
 g39-1023,level1,"I weigh the grade, scarcity or market value of cards or sealed product when deciding to buy or hold",b39-148,"I weigh what my cards and sealed product are worth when deciding to buy, keep, open, grade or sell",18,13
 g39-1024,level1,"I weigh whether to keep, open or sell the product I have",b39-148,"I weigh what my cards and sealed product are worth when deciding to buy, keep, open, grade or sell",11,8
 g39-1027,level1,I keep my card buying within what I can or should spend,b39-149,"I keep my card spending in line with my means, impulses and commitments",33,28
@@ -846,25 +841,26 @@ g39-1033,level1,I cap my buying so I can keep enjoying a game within what I can 
 g39-1035,level1,I recognise and struggle with my own urge to buy or open more,b39-149,"I keep my card spending in line with my means, impulses and commitments",24,23
 g39-1036,level1,I pace my buying to how much of what I own I have played,b39-149,"I keep my card spending in line with my means, impulses and commitments",6,4
 g39-1038,level1,I judge that what I already have is enough of a game for me,b39-149,"I keep my card spending in line with my means, impulses and commitments",7,7
-g39-1041,level1,I feel the cost of playing and collecting weighing on me or others who play,b39-150,I care how the cost of playing and collecting weighs on me and others,10,10
+g39-1041,level1,"I weigh how much a game costs to play and collect, for me and for others who would play",b39-150,I care how the cost of playing and collecting weighs on me and others,10,10
 g39-1042,level1,I keep my spending within what I can afford,b39-150,I care how the cost of playing and collecting weighs on me and others,8,7
 g39-1045,level1,I want to handle card value responsibly with children,b39-150,I care how the cost of playing and collecting weighs on me and others,6,5
 g39-1048,level1,I decide to buy a product because something about it or the moment draws me to it,b39-151,I let my interest in a game or product move me to buy it,21,21
 g39-1049,level1,"I buy because of my attachment to a game, line or franchise",b39-151,I let my interest in a game or product move me to buy it,10,10
-g39-1050,level1,I am concerned whether cards or sellers are genuine,b39-152,"I want cards I get to be genuine, intact and as described",41,35
+g39-1050,level1,"I judge whether I can trust a seller, shop, market or kind of item not to leave me with fakes or a scam",b39-152,"I want cards I get to be genuine, intact and as described",14,12
 g39-1051,level1,I check that cards I get match the condition or version I expected,b39-152,"I want cards I get to be genuine, intact and as described",23,17
 g39-1052,level1,"I want to identify which printing, era or error a card is",b39-152,"I want cards I get to be genuine, intact and as described",20,11
-g39-1053,level1,"I am concerned with cards lost, damaged or withheld in transit",b39-152,"I want cards I get to be genuine, intact and as described",33,29
-g39-1054,level1,I seek redress when a purchase or delivery of cards goes wrong,b39-152,"I want cards I get to be genuine, intact and as described",8,8
-g39-1055,level1,I want to know whether cards are genuine,b39-152,"I want cards I get to be genuine, intact and as described",5,5
+g39-1053,level1,"I look out for whether cards I send or order arrive safely, and judge what went wrong when they do not",b39-152,"I want cards I get to be genuine, intact and as described",27,24
+g39-1054,level1,I seek redress when a purchase or delivery of cards goes wrong,b39-152,"I want cards I get to be genuine, intact and as described",18,18
+g39-1055,level1,I want to know whether cards are genuine,b39-152,"I want cards I get to be genuine, intact and as described",28,24
 g39-1056,level1,I want to know whether a card or slab is genuine,b39-153,"I assess a card's authenticity, condition and grading before committing to it",4,4
 g39-1058,level1,"I assess a card's condition to decide how to list, grade or keep it",b39-153,"I assess a card's authenticity, condition and grading before committing to it",7,7
 g39-1060,level1,I judge whether grading companies can be trusted,b39-153,"I assess a card's authenticity, condition and grading before committing to it",5,4
 g39-1061,level1,I judge whether a card's condition makes it worth sending for grading,b39-153,"I assess a card's authenticity, condition and grading before committing to it",10,10
-g39-1062,level1,I feel pleased about having my cards graded,b39-153,"I assess a card's authenticity, condition and grading before committing to it",5,5
-g39-1065,level1,I suspect the other party in a deal is not being honest with me,b39-154,I size up whether others in a deal are honest and protect myself from being cheated,36,32
-g39-1066,level1,I guard against being cheated before money or goods change hands,b39-154,I size up whether others in a deal are honest and protect myself from being cheated,16,14
-g39-1072,level1,I try to make sense of whether and by whom my items were taken or tampered with,b39-154,I size up whether others in a deal are honest and protect myself from being cheated,16,11
+g39-1062,level1,I take in how cards I had graded turned out,b39-153,"I assess a card's authenticity, condition and grading before committing to it",5,5
+g39-1065,level1,I work out whether someone I deal with is lying to me or trying to cheat me,b39-154,I size up whether others in a deal are honest and protect myself from being cheated,31,27
+g39-1066,level1,I guard against being cheated before money or goods change hands,b39-154,I size up whether others in a deal are honest and protect myself from being cheated,17,15
+g39-1068,level1,I judge whether a company's account of its decisions holds up,b39-154,I size up whether others in a deal are honest and protect myself from being cheated,6,6
+g39-1072,level1,I try to make sense of whether and by whom my items were taken or tampered with,b39-154,I size up whether others in a deal are honest and protect myself from being cheated,17,12
 g39-1073,level1,I judge whether the other party in a card deal is treating me fairly,b39-155,"I want card dealings between people to be fair and honest, on my side too",19,15
 g39-1074,level1,I want the people on the other side of my card dealings not to lose out,b39-155,"I want card dealings between people to be fair and honest, on my side too",13,12
 g39-1076,level1,I respond to being wronged by others over cards,b39-155,"I want card dealings between people to be fair and honest, on my side too",10,9
@@ -872,37 +868,38 @@ g39-1081,level1,"I want to deal honestly and fairly with the people I buy from, 
 g39-1082,level1,I set my prices to be fair to customers while staying viable,b39-155,"I want card dealings between people to be fair and honest, on my side too",13,11
 g39-1083,level1,I work out deal terms I consider fair and reasonable,b39-155,"I want card dealings between people to be fair and honest, on my side too",24,19
 g39-1087,level1,I pursue the money or item I believe I am owed,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,19,18
-g39-1088,level1,I hope for or find a resolution that gives me back my money or makes good my loss,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,28,22
-g39-1089,level1,"I doubt that pursuing support, a claim or an appeal will resolve my problem",b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,14,11
-g39-1090,level1,I weigh whether pursuing a claim or dispute is worth its cost and effort,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,9,6
-g39-1091,level1,I try to gauge where my claim stands and what to expect from it,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,10,10
-g39-1093,level1,"I find I cannot recover my loss because I lack the proof, coverage or eligibility a claim requires",b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,10,7
+g39-1088,level1,"I get my money or item back, or my loss made good, through a claim, refund or redelivery",b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,18,14
+g39-1089,level1,"I judge whether support, a claim or an appeal can resolve my problem",b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,11,9
+g39-1090,level1,I weigh whether pursuing a claim or dispute is worth its cost and effort,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,12,9
+g39-1091,level1,I try to gauge where my claim stands and what to expect from it,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,12,12
+g39-1092,level1,I assess how well a service recovers money owed to me,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,11,10
+g39-1093,level1,"I work out whether I have the proof, coverage or eligibility a claim requires",b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,10,7
 g39-1094,level1,I gather and keep records so I can prove my case if a dispute arises,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,7,6
 g39-1095,level1,I take a loss rather than fight over it,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,8,8
 g39-1096,level1,I take in that my item is lost and what that loss costs me,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,5,5
 g39-1097,level1,I weigh blaming someone for my loss against being unfair to them when I cannot be sure they are at fault,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,8,5
-g39-1098,level1,I weigh what a buyer's refund claim actually deserves before I agree to it,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,11,8
+g39-1098,level1,I weigh what a buyer's refund claim actually deserves before I agree to it,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,12,9
 g39-1099,level1,I want a failed delivery resolved in a way that is fair to me and the other party,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,7,7
 g39-1100,level1,I accept my own share of blame for a loss or problem,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,6,6
 g39-1101,level1,I want my side recognized so disputes do not count against my standing,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,11,10
 g39-1105,level1,I work out how the platform's rules and decisions apply to me as a seller or buyer,b39-156,I work out and pursue a fair resolution when a deal or shipment goes wrong,18,14
-g39-1106,level1,"I decide whether to keep dealing with a seller, platform or service after it has failed me",b39-157,"I decide whether to keep relying on a seller, carrier or service",28,24
-g39-1107,level1,"I am frustrated when a seller, carrier or service keeps failing me or leaves me stuck",b39-157,"I decide whether to keep relying on a seller, carrier or service",27,20
+g39-1106,level1,"I decide whether to keep dealing with a seller, platform or service after it has failed me",b39-157,"I decide whether to keep relying on a seller, carrier or service",29,25
+g39-1107,level1,"I gauge how far I can count on a seller, carrier or service that keeps failing me or leaves me stuck",b39-157,"I decide whether to keep relying on a seller, carrier or service",26,19
 g39-1109,level1,"I work out what tracking or insurance protection my shipments have and need, weighing its cost against the risk of loss",b39-158,I get my items shipped and delivered reliably and protected,12,11
-g39-1110,level1,I try to figure out a shipping method that works reliably and affordably for me,b39-158,I get my items shipped and delivered reliably and protected,15,11
-g39-1111,level1,I care whether shipped product is packed and handled so it arrives as sent,b39-158,I get my items shipped and delivered reliably and protected,18,14
-g39-1112,level1,"I try to get goods across borders without unexpected fees, rules or trouble",b39-158,I get my items shipped and delivered reliably and protected,10,10
+g39-1110,level1,I try to figure out a shipping method that works reliably and affordably for me,b39-158,I get my items shipped and delivered reliably and protected,17,13
+g39-1111,level1,I check whether a shipment was packed and handled well enough to arrive as sent,b39-158,I get my items shipped and delivered reliably and protected,14,12
+g39-1112,level1,"I try to get goods across borders without unexpected fees, rules or trouble",b39-158,I get my items shipped and delivered reliably and protected,12,11
 g39-1114,level1,I object to how a company or platform treats me,b39-159,I expect companies to treat me and my things fairly,8,8
 g39-1115,level1,I judge how fairly a publisher treats its customers over flaws in what it released,b39-159,I expect companies to treat me and my things fairly,7,6
 g39-1116,level1,I try to get a damage or sale claim handled fairly,b39-159,I expect companies to treat me and my things fairly,7,7
 g39-1117,level1,I respond to an item of mine being damaged,b39-159,I expect companies to treat me and my things fairly,11,9
 g39-1118,level1,I want errors in a published game corrected,b39-159,I expect companies to treat me and my things fairly,7,6
-g39-1123,level1,"I feel wronged by how a customer, trader or seller treated me",b39-161,"I object to treatment I see as unfair, to me or to others",13,12
-g39-1124,level1,"I feel the platform's rules or rulings unfairly leave me, or people like me, carrying the loss",b39-161,"I object to treatment I see as unfair, to me or to others",20,13
+g39-1123,level1,I object to how someone I deal with has treated me,b39-161,"I object to treatment I see as unfair, to me or to others",13,12
+g39-1124,level1,"I object to platform rules or rulings that leave me, or people like me, carrying the loss",b39-161,"I object to treatment I see as unfair, to me or to others",20,13
 g39-1126,level1,I want to warn or inform others so they can protect themselves or get recourse,b39-161,"I object to treatment I see as unfair, to me or to others",7,7
-g39-1130,level1,I feel let down or disrespected by how a store treats me,b39-162,I judge whether a store treats me fairly and deserves my custom,9,8
+g39-1130,level1,I judge how a store treats me as a customer or player,b39-162,I judge whether a store treats me fairly and deserves my custom,7,6
 g39-1131,level1,I question whether a store is dealing honestly with me,b39-162,I judge whether a store treats me fairly and deserves my custom,6,4
-g39-1132,level1,I decide whether to keep going to a store after a bad experience,b39-162,I judge whether a store treats me fairly and deserves my custom,6,6
+g39-1132,level1,I decide whether to keep going to a store after a bad experience,b39-162,I judge whether a store treats me fairly and deserves my custom,8,8
 g39-1133,level1,I react to how other people's conduct shapes the atmosphere at a store,b39-162,I judge whether a store treats me fairly and deserves my custom,7,7
 g39-1135,level1,I decide whether and how to raise a problem with those responsible,b39-162,I judge whether a store treats me fairly and deserves my custom,8,8
 g39-1136,level1,I check whether a store or listing is real and safe to buy from,b39-162,I judge whether a store treats me fairly and deserves my custom,7,7
@@ -930,12 +927,12 @@ g39-1166,level1,I weigh whether my time and staff can keep up with running the b
 g39-1167,level1,I judge whether a service or tool is worth it compared with what already serves me,b39-166,I steer my card business so it serves people and stays viable,6,5
 g39-1168,level1,I work out what actually brings customers to my business,b39-166,I steer my card business so it serves people and stays viable,14,13
 g39-1169,level1,I decide what my marketplace product should offer,b39-166,I steer my card business so it serves people and stays viable,4,4
-g39-1171,level1,I weigh whether the money side of my card business holds up,b39-166,I steer my card business so it serves people and stays viable,8,6
+g39-1171,level1,I weigh whether the money side of my card business holds up,b39-166,I steer my card business so it serves people and stays viable,9,7
 g39-1178,level1,I build a card business or tool I think people need,b39-166,I steer my card business so it serves people and stays viable,20,18
 g39-1179,level1,I weigh whether and how to start a card-selling business,b39-166,I steer my card business so it serves people and stays viable,14,12
 g39-1180,level1,I choose how to run my card store to control its costs and risks,b39-166,I steer my card business so it serves people and stays viable,7,5
 g39-1182,level1,I plan how to run a card show that works,b39-166,I steer my card business so it serves people and stays viable,6,4
-g39-1185,level1,I care how my work handling other people's cards goes,b39-166,I steer my card business so it serves people and stays viable,5,5
+g39-1185,level1,I take stock of how my work with other people's cards is going,b39-166,I steer my card business so it serves people and stays viable,4,4
 g39-1192,level1,I gauge whether my selling is earning what it should,b39-166,I steer my card business so it serves people and stays viable,24,20
 g39-1193,level1,I size up what it really takes to start or go full-time in selling,b39-166,I steer my card business so it serves people and stays viable,11,9
 g39-1194,level1,I weigh the money risk of committing funds to my business,b39-166,I steer my card business so it serves people and stays viable,11,6
@@ -948,35 +945,34 @@ g39-1203,level1,I stake my work on Pokemon and look for what makes it worthwhile
 g39-1204,level1,I want a shop that can stand without depending on Pokemon allocation,b39-166,I steer my card business so it serves people and stays viable,14,6
 g39-1205,level1,"I work to secure a dependable supply for my store, even at extra cost",b39-167,I keep my store supplied despite depending on others for stock,17,9
 g39-1206,level1,I depend on distribution for stock and allocations I do not control,b39-167,I keep my store supplied despite depending on others for stock,26,15
-g39-1208,level1,I value it when ordering from a source goes smoothly,b39-167,I keep my store supplied despite depending on others for stock,6,5
+g39-1208,level1,I judge how an order or pickup from a source is going,b39-167,I keep my store supplied despite depending on others for stock,6,5
 g39-1209,level1,I want to open a store of my own and weigh what it would take to try,b39-168,"I weigh whether, where and how to set up a store of my own",9,5
 g39-1210,level1,I judge where there is unmet demand that a store or business could serve,b39-168,"I weigh whether, where and how to set up a store of my own",11,8
 g39-1211,level1,I look for trustworthy guidance on how to start or run a store,b39-168,"I weigh whether, where and how to set up a store of my own",6,6
 g39-1213,level1,I make choices about how my store is set up and presented,b39-168,"I weigh whether, where and how to set up a store of my own",7,6
 g39-1215,level1,I manage my stock and selling to keep my business moving and profitable,b39-169,I run my hobby as a business or content I offer to others,24,23
 g39-1217,level1,I shape my box content around my audience and my filming constraints,b39-169,I run my hobby as a business or content I offer to others,7,7
-g39-1219,level1,I feel what building our auction house can mean,b39-170,I value what selling and building a business mean to me beyond money,4,4
+g39-1219,level1,I weigh what building our auction house means for me and for the people it serves,b39-170,I value what selling and building a business mean to me beyond money,4,4
 g39-1220,level1,I avoid promising customers stock I may not be able to supply,b39-171,I serve customers only with what we can reliably deliver and stand behind,7,5
 g39-1221,level1,I want orders to go out on time without overwhelming us,b39-171,I serve customers only with what we can reliably deliver and stand behind,5,5
 g39-1226,level1,I run regular play at the store so people make it their place,b39-172,I build relationships with the people my store or event serves,5,5
-g39-1228,level1,I enjoy meeting people in the hobby in person and hearing what they love,b39-172,I build relationships with the people my store or event serves,7,6
-g39-1231,level1,I find running my business rewarding even with its difficulties,b39-173,"I take stock of how my work in the hobby is going, in its rewards and setbacks",9,6
-g39-1232,level1,I feel proud when my work is recognized or turns out well,b39-173,"I take stock of how my work in the hobby is going, in its rewards and setbacks",7,7
+g39-1228,level1,I connect in person with people in the hobby and hear from them,b39-172,I build relationships with the people my store or event serves,7,6
+g39-1231,level1,I take stock of what running my store or business gives me so far,b39-173,"I take stock of how my work in the hobby is going, in its rewards and setbacks",9,6
+g39-1232,level1,I check how my work is received and how it turns out,b39-173,"I take stock of how my work in the hobby is going, in its rewards and setbacks",7,7
 g39-1233,level1,I reckon with losing stock to theft or loss,b39-173,"I take stock of how my work in the hobby is going, in its rewards and setbacks",5,5
 g39-1235,level1,I make choices to keep my game business viable,b39-174,I make choices for the viability of my game work and livelihood,6,5
 g39-1238,level1,I weigh whether my work suits my life,b39-175,I weigh what work suits me and what it should pay,5,4
 g39-1241,level1,I offer my rules-writing and editing skill as a paid service to other designers,b39-176,I weigh what rulebook expertise is worth as paid work,5,4
-g39-1247,level1,I find meaning in my working role in the hobby,b39-179,I care about my work for the hobby and what it achieves,11,9
-g39-1248,level1,I feel the strain of what my hobby work demands of me,b39-179,I care about my work for the hobby and what it achieves,7,7
+g39-1247,level1,I take on work in the hobby that I enjoy and look forward to,b39-179,I care about my work for the hobby and what it achieves,11,9
+g39-1248,level1,I keep up the demands of my hobby work even when they wear on me,b39-179,I care about my work for the hobby and what it achieves,7,7
 g39-1250,level1,I carry the responsibility of running or officiating an event for others,b39-179,I care about my work for the hobby and what it achieves,13,10
 g39-1251,level1,I take pride in what my work or my community's work for the hobby has achieved,b39-179,I care about my work for the hobby and what it achieves,24,22
 g39-1252,level1,I want what I show my audience to be worth seeing and come across as it should,b39-179,I care about my work for the hobby and what it achieves,8,8
 g39-1253,level1,I judge whether my work at events is paid fairly,b39-180,I judge whether what I am offered for my work at events is fair,6,6
 g39-1257,level1,"I judge whether a game's way of selling suits me, favouring models that do not push me to buy more than I need",b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",18,17
-g39-1258,level1,I hope the maker keeps the game fair and accessible for players like me,b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",4,4
 g39-1259,level1,I turn away from a game because of what its company has done to it,b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",12,10
-g39-1262,level1,I judge whether the companies and organizers behind a game serve its players,b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",27,24
+g39-1262,level1,I judge whether the companies and organizers behind a game serve its players,b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",31,28
 g39-1263,level1,I want what is said publicly about a game to be accurate and fair,b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",13,11
-g39-1264,level1,I care whether organisers handle prizes and event terms honestly and openly,b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",6,6
+g39-1264,level1,I check whether organisers handle prizes and event terms honestly,b39-181,"I judge whether the companies, organisers and markets behind a game treat players fairly",5,5
 g39-1268,level1,I judge how those running my game treat its community,b39-182,I want my game's community to thrive and be treated well,13,12
 g39-1269,level1,I want my game's player scene to thrive,b39-182,I want my game's community to thrive and be treated well,11,11

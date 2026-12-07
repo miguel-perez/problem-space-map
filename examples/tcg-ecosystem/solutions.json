@@ -6,24 +6,12 @@
   "domain": "ebay.com",
   "placements": [
    {
-    "section": "g39-817",
-    "use": "Every time I search eBay for a pre-made cube I only get single cards."
-   },
-   {
     "section": "g39-823",
     "use": "I try to bulk-list my card auctions on eBay with a CSV upload but cannot get it to work."
    },
    {
     "section": "g39-832",
     "use": "I search eBay with intentionally wrong terms to find sellers who don't know what their Pokémon cards are."
-   },
-   {
-    "section": "g39-847",
-    "use": "I got scammed looking for my Gengar on eBay and won't use it for this again."
-   },
-   {
-    "section": "g39-904",
-    "use": "I buy mystery packs on eBay and rate whether each lives up to its listing."
    },
    {
     "section": "g39-909",
@@ -34,20 +22,8 @@
     "use": "I buy random mystery packs on eBay and they're always filled with the easiest current sets."
    },
    {
-    "section": "g39-957",
-    "use": "I buy mystery packs on eBay and rate what is inside."
-   },
-   {
-    "section": "g39-990",
-    "use": "I check recent sold listings of the exact card and condition to judge whether a shop price is fair."
-   },
-   {
     "section": "g39-1014",
     "use": "I checked Collectr's values against eBay sold listings."
-   },
-   {
-    "section": "g39-1050",
-    "use": "I bought the card there after failing to find it in person, though I didn't love it."
    },
    {
     "section": "g39-1053",
@@ -66,36 +42,12 @@
     "use": "I check what the card sells for on eBay to judge a fair asking price."
    },
    {
-    "section": "g39-1087",
-    "use": "I escalated my case to eBay customer support because they would read the messages anyway."
-   },
-   {
-    "section": "g39-1089",
-    "use": "I'm done dealing with eBay customer service, whose agent told me things that weren't accurate."
-   },
-   {
     "section": "g39-1090",
     "use": "I file claims on lost eBay standard envelopes because it is worth the time and effort."
    },
    {
-    "section": "g39-1095",
-    "use": "I sell on eBay and sometimes accept a bad refund rather than fight it."
-   },
-   {
     "section": "g39-1099",
     "use": "I worry an eBay return request would send back the whole shipment."
-   },
-   {
-    "section": "g39-1101",
-    "use": "I sell cards there and fear I'm stuck in below-standard seller status after cancelling orders."
-   },
-   {
-    "section": "g39-1105",
-    "use": "I sell on eBay.ca and found the authentication label going to the buyer's home instead of the authenticator."
-   },
-   {
-    "section": "g39-1106",
-    "use": "I only sell bulk on eBay because returns and claims are a headache."
    },
    {
     "section": "g39-1110",
@@ -114,20 +66,8 @@
     "use": "I sell Pokemon cards on eBay and buyers want shipping refunds when cards arrive a few days late."
    },
    {
-    "section": "g39-1124",
-    "use": "I sell on eBay and rely on its authentication for seller protection."
-   },
-   {
-    "section": "g39-1126",
-    "use": "I started the thread to let people know they can contact eBay for a refund on these slabs."
-   },
-   {
     "section": "g39-1139",
     "use": "I listed the card there because prices are high."
-   },
-   {
-    "section": "g39-1155",
-    "use": "I sell on eBay and tried my own international shipping instead of its program, but it didn't increase my sales."
    },
    {
     "section": "g39-1156",
@@ -146,23 +86,11 @@
     "use": "We cut our eBay listings from over 10,000 to about 300 and kept the same sales volume."
    },
    {
-    "section": "g39-55",
-    "use": "I sold off some stuff on eBay to pay for singles for my deck."
-   },
-   {
     "section": "g39-197",
     "use": "On the call with eBay I took down the SR number and the rep's name."
    },
    {
-    "section": "g39-912",
-    "use": "Work out whether a rigid top loader is allowed in this cheap tracked envelope for cards."
-   },
-   {
     "section": "g39-1003",
-    "use": "Check what a card of mine goes for, and pick up underpriced lots with a best offer."
-   },
-   {
-    "section": "g39-1015",
     "use": "Check what a card of mine goes for, and pick up underpriced lots with a best offer."
    },
    {
@@ -178,16 +106,8 @@
     "use": "eBay resolved my disputes quickly."
    },
    {
-    "section": "g39-1098",
-    "use": "I'm trying to work out whether eBay's shipping protection already covers the parcel or if I need the insurance upsell."
-   },
-   {
     "section": "g39-1109",
     "use": "Use its international shipping so I am covered as a seller once the parcel reaches the hub."
-   },
-   {
-    "section": "g39-1111",
-    "use": "I bought a sealed box there and am asking whether eBay will back a refund."
    },
    {
     "section": "g39-1117",
@@ -208,6 +128,82 @@
    {
     "section": "g39-1166",
     "use": "Run an online card shop beside my job until the shipping got too far behind."
+   },
+   {
+    "section": "g39-989",
+    "use": "I do a minute of eBay research before bidding."
+   },
+   {
+    "section": "g39-1020",
+    "use": "Check what a card of mine goes for, and pick up underpriced lots with a best offer."
+   },
+   {
+    "section": "g39-1055",
+    "use": "Buy or sell cards there while weighing seller feedback and the risk of scams."
+   },
+   {
+    "section": "g39-1092",
+    "use": "I file claims through eBay standard envelope and the process is really simple."
+   },
+   {
+    "section": "g39-741",
+    "use": "I run rip-and-ship lives on eBay and record them."
+   },
+   {
+    "section": "g39-817",
+    "use": "Buy or sell cards there while weighing seller feedback and the risk of scams."
+   },
+   {
+    "section": "g39-847",
+    "use": "Buy the cards I want there once I see how little the shop will credit for mine."
+   },
+   {
+    "section": "g39-957",
+    "use": "I buy mystery slab-and-pack boxes on eBay."
+   },
+   {
+    "section": "g39-990",
+    "use": "Check recent sales of the exact card to judge whether an asking price is fair."
+   },
+   {
+    "section": "g39-1050",
+    "use": "Buy or sell cards there while weighing seller feedback and the risk of scams."
+   },
+   {
+    "section": "g39-1087",
+    "use": "Escalate my refund request to it after the waiting week and keep my buyer protection in place."
+   },
+   {
+    "section": "g39-1089",
+    "use": "I called eBay support and the person wasn't very helpful."
+   },
+   {
+    "section": "g39-1095",
+    "use": "The parcel arrived empty at eBay's international hub and I'm not sure if eBay or USPS is at fault."
+   },
+   {
+    "section": "g39-1101",
+    "use": "eBay ruled for the buyer with a return and I mean to call and appeal."
+   },
+   {
+    "section": "g39-1105",
+    "use": "eBay's support couldn't explain why my order went through authentication as international."
+   },
+   {
+    "section": "g39-1106",
+    "use": "Sold sealed product there until returns of opened boxes and fees made me quit."
+   },
+   {
+    "section": "g39-1124",
+    "use": "Sold sealed product there until returns of opened boxes and fees made me quit."
+   },
+   {
+    "section": "g39-1126",
+    "use": "I'm trying to work out whether eBay's shipping protection already covers the parcel or if I need the insurance upsell."
+   },
+   {
+    "section": "g39-1155",
+    "use": "List cards for sale there, though the fees eat into every sale."
    }
   ]
  },
@@ -242,16 +238,8 @@
     "use": "I use its prices to work out the value difference in a trade."
    },
    {
-    "section": "g39-1014",
-    "use": "I browse scarce cards on TCGplayer and one store's listings crowd them."
-   },
-   {
     "section": "g39-1083",
     "use": "I price my bundle against the TCGplayer market price."
-   },
-   {
-    "section": "g39-1088",
-    "use": "I sell through TCGplayer, where about 3,000 orders went out."
    },
    {
     "section": "g39-1089",
@@ -274,24 +262,12 @@
     "use": "I sell there but it lacks integrated tracked envelope shipping."
    },
    {
-    "section": "g39-1140",
-    "use": "I pull up TCGplayer to price a binder card when someone asks about it."
-   },
-   {
-    "section": "g39-1141",
-    "use": "I will not match TCGplayer Low prices in my own store."
-   },
-   {
     "section": "g39-1156",
     "use": "I price my cards at TCGplayer market price."
    },
    {
     "section": "g39-1192",
     "use": "I list bulk there but big sellers undercut me at a loss."
-   },
-   {
-    "section": "g39-1235",
-    "use": "Customers quote TCGplayer Low and I refuse to keep matching it."
    },
    {
     "section": "g39-55",
@@ -302,24 +278,12 @@
     "use": "Look for listings of a promo I can't find any other way to get in my country."
    },
    {
-    "section": "g39-1004",
-    "use": "I've been ordering cards on TCGplayer and it's been frustrating these past months."
-   },
-   {
     "section": "g39-1005",
     "use": "I checked boxes and ETBs there and they were over MSRP."
    },
    {
     "section": "g39-1051",
     "use": "Apply its condition standards to call a card Lightly Played from the defects I can count."
-   },
-   {
-    "section": "g39-1072",
-    "use": "I ship my TCGplayer orders in plain envelopes."
-   },
-   {
-    "section": "g39-1126",
-    "use": "Sell on it and watch buyers scam sellers while it does nothing."
    },
    {
     "section": "g39-1138",
@@ -332,6 +296,18 @@
    {
     "section": "g39-1158",
     "use": "TCGplayer suggests tracking at that order value but doesn't require it, so I ship untracked."
+   },
+   {
+    "section": "g39-1098",
+    "use": "I sell my cards on TCGplayer."
+   },
+   {
+    "section": "g39-1065",
+    "use": "Sell there and deal with buyers who claim an order never came."
+   },
+   {
+    "section": "g39-1141",
+    "use": "Price competitively for volume so I can qualify for Direct."
    }
   ]
  },
@@ -358,20 +334,12 @@
     "use": "I don't think this card will get a 10 from them."
    },
    {
-    "section": "g39-1023",
-    "use": "I bought the top-graded PSA10 versions, thinking about value as well as liking."
-   },
-   {
     "section": "g39-1051",
     "use": "With PSA grades and sales history I can finally price cards accurately."
    },
    {
     "section": "g39-1060",
     "use": "PSA is actively working with the FBI against fake slabs, which impresses me."
-   },
-   {
-    "section": "g39-1061",
-    "use": "PSA refused to grade my card over its size."
    },
    {
     "section": "g39-1062",
@@ -388,6 +356,10 @@
    {
     "section": "g39-864",
     "use": "Get hold of a graded copy so I finally own the card in a top-grade slab."
+   },
+   {
+    "section": "g39-1023",
+    "use": "Look up how many top-grade copies exist to judge how scarce a card really is before I buy."
    }
   ]
  },
@@ -414,16 +386,8 @@
     "use": "I watched YouTube videos for a fairy deck but found only old lists."
    },
    {
-    "section": "g39-620",
-    "use": "I watched a quick YouTube video to learn how many cards my son needs to actually play."
-   },
-   {
     "section": "g39-828",
     "use": "I watch deck profiles there but they rarely post text lists."
-   },
-   {
-    "section": "g39-847",
-    "use": "I watched beginner guides to card shows on YouTube to learn how to approach vendors and get good deals."
    },
    {
     "section": "g39-1182",
@@ -450,18 +414,6 @@
     "use": "I post in local Discords looking for practice games."
    },
    {
-    "section": "g39-420",
-    "use": "I asked questions in the webcam league Discord but got no responses."
-   },
-   {
-    "section": "g39-423",
-    "use": "I'll post in the suggested Discord to find players after finding no Facebook groups."
-   },
-   {
-    "section": "g39-460",
-    "use": "We gathered on Discord to play remotely when local play dried up."
-   },
-   {
     "section": "g39-466",
     "use": "I play the card game with friends over webcam on Discord."
    },
@@ -470,16 +422,8 @@
     "use": "We were booted from the league chat on Discord for missing two months."
    },
    {
-    "section": "g39-741",
-    "use": "I made a server to deepen ties with the people my streams gather."
-   },
-   {
     "section": "g39-807",
     "use": "I ask my local metagame Discord to look over my decks, but the opinions are all alike."
-   },
-   {
-    "section": "g39-913",
-    "use": "I scout out extra copies of the mat through the maker's Discord channel."
    },
    {
     "section": "g39-148",
@@ -494,14 +438,6 @@
     "use": "Join a server and play remote matches so I face people other than my spouse."
    },
    {
-    "section": "g39-457",
-    "use": "Reach a volunteer tester to arrange a blind playtest."
-   },
-   {
-    "section": "g39-463",
-    "use": "I'll put the new SpellTable alternative on my Discord."
-   },
-   {
     "section": "g39-563",
     "use": "Keep a friendly space for the people coming to our regular KeyForge night."
    },
@@ -510,8 +446,20 @@
     "use": "I play Pokemon over Discord webcam, which is awful."
    },
    {
-    "section": "g39-1130",
-    "use": "Share things in the store's server, which I've stopped doing since the owner never answered."
+    "section": "g39-420",
+    "use": "Set up or join a server to get closer to players and look for a group."
+   },
+   {
+    "section": "g39-460",
+    "use": "Join a server and play remote matches so I face people other than my spouse."
+   },
+   {
+    "section": "g39-741",
+    "use": "Open channels in several languages so newcomers can talk with us and the community in their own."
+   },
+   {
+    "section": "g39-913",
+    "use": "I scout old mats through the maker's Discord."
    }
   ]
  },
@@ -526,10 +474,6 @@
     "use": "I wait at Walmart's shelves for the vendor to restock boosters and tins."
    },
    {
-    "section": "g39-1054",
-    "use": "I ordered cards in the Walmart app and then found them cheaper in store."
-   },
-   {
     "section": "g39-1107",
     "use": "Walmart still refused to file a claim on the three-way call."
    },
@@ -542,12 +486,16 @@
     "use": "Check the restocked packs on the shelf and pick by what I can see inside."
    },
    {
-    "section": "g39-940",
+    "section": "g39-1050",
+    "use": "Buy packs as a gift and then wonder whether repackaged ones are sound."
+   },
+   {
+    "section": "g39-945",
     "use": "Check the card shelf to see whether new product ever arrives or only repacks are on sale."
    },
    {
-    "section": "g39-1050",
-    "use": "Buy packs as a gift and then wonder whether repackaged ones are sound."
+    "section": "g39-1054",
+    "use": "Order sealed cards online and wait for the package to show up."
    }
   ]
  },
@@ -634,10 +582,6 @@
     "use": "Play practice games against other people online whenever I have time, without waiting for a store event."
    },
    {
-    "section": "g39-104",
-    "use": "Play the matchup online many times, so I know going in how much I dread it."
-   },
-   {
     "section": "g39-260",
     "use": "I played Live and it barely feels like a game."
    },
@@ -722,16 +666,16 @@
   "domain": "target.com",
   "placements": [
    {
-    "section": "g39-924",
-    "use": "I had to snatch the boxes my nephew wanted out of a scalper's basket at Target."
-   },
-   {
     "section": "g39-621",
     "use": "Pick up a pack for my kid on our next shopping trip."
    },
    {
     "section": "g39-836",
     "use": "I can stop at Target on the way home and grab an ETB because they are in stock here."
+   },
+   {
+    "section": "g39-934",
+    "use": "I had to snatch the boxes my nephew wanted out of a scalper's basket at Target."
    }
   ]
  },
@@ -758,10 +702,6 @@
     "use": "I bought the bulk lot on Mercari after checking recent sale prices."
    },
    {
-    "section": "g39-1016",
-    "use": "I flip cheap retro cards on Mercari rather than tying money up in expensive raw cards."
-   },
-   {
     "section": "g39-1105",
     "use": "I looked at Mercari's return policy and saw lots are not eligible for returns."
    },
@@ -776,10 +716,6 @@
    {
     "section": "g39-1194",
     "use": "I resell the card on Mercari and count its 10% fee into my profit."
-   },
-   {
-    "section": "g39-190",
-    "use": "Mercari only acted after my third attempt to contact them."
    },
    {
     "section": "g39-191",
@@ -802,16 +738,12 @@
     "use": "I sell on Mercari and wait for the buyer to rate me so I get paid."
    },
    {
-    "section": "g39-1111",
-    "use": "I looked up Mercari's return policy to see why the claim was denied."
-   },
-   {
     "section": "g39-1116",
     "use": "I sell on Mercari and filed the claim there."
    },
    {
-    "section": "g39-1215",
-    "use": "Mercari only acted after my third attempt to contact them."
+    "section": "g39-1072",
+    "use": "The buyer claims damage on Mercari but won't open a case."
    }
   ]
  },
@@ -834,16 +766,16 @@
     "use": "I bought the cards on Cardmarket and could only hope they were the right versions."
    },
    {
-    "section": "g39-1053",
-    "use": "I already bought a playset from Cardmarket, but I doubt the seller will ever send it."
-   },
-   {
     "section": "g39-1097",
     "use": "I bought cards there and got the wrong version three times in a row."
    },
    {
     "section": "g39-1027",
     "use": "Buy a few loose packs instead of a whole display I cannot afford."
+   },
+   {
+    "section": "g39-1053",
+    "use": "I order my cards on Cardmarket."
    }
   ]
  },
@@ -853,18 +785,6 @@
   "url": "https://www.amazon.com",
   "domain": "amazon.com",
   "placements": [
-   {
-    "section": "g39-1027",
-    "use": "I bought discounted booster boxes on Amazon."
-   },
-   {
-    "section": "g39-1055",
-    "use": "I checked the Amazon listing my son bought from and concluded the cards are fake."
-   },
-   {
-    "section": "g39-1087",
-    "use": "I sell there and their roughly 20% fee leaves me no room to take the hit."
-   },
    {
     "section": "g39-1088",
     "use": "Amazon support reassured me I will get my $300 back in full."
@@ -884,6 +804,14 @@
    {
     "section": "g39-1196",
     "use": "Bought the pack of 250 dividers there for about $20."
+   },
+   {
+    "section": "g39-1090",
+    "use": "A payment went missing and the arbitration would have cost me upwards of $15K."
+   },
+   {
+    "section": "g39-1055",
+    "use": "I checked the Amazon listing the cards came from to see they were fake."
    }
   ]
  },
@@ -893,14 +821,6 @@
   "url": "https://www.facebook.com/marketplace",
   "domain": "facebook.com",
   "placements": [
-   {
-    "section": "g39-849",
-    "use": "Seeing someone sell their deck on Facebook Marketplace got me ordering cards for my first commander deck in a decade."
-   },
-   {
-    "section": "g39-1111",
-    "use": "I'm listing the box on Facebook Marketplace because I don't know how to post it without scratching it."
-   },
    {
     "section": "g39-1168",
     "use": "I ran a Facebook Marketplace ad to spread the word about my card show and it worked really well."
@@ -940,6 +860,10 @@
    {
     "section": "g39-832",
     "use": "Ask friends there for old cards gathering dust that I can hand out in class."
+   },
+   {
+    "section": "g39-913",
+    "use": "I find mats through a Facebook resale group."
    }
   ]
  },
@@ -949,10 +873,6 @@
   "url": "https://www.paypal.com",
   "domain": "paypal.com",
   "placements": [
-   {
-    "section": "g39-1003",
-    "use": "I offer to cover the difference with a PayPal payment."
-   },
    {
     "section": "g39-1065",
     "use": "I checked his PayPal and saw the hidden payments."
@@ -978,16 +898,8 @@
     "use": "USPS's letter told me to continue my claim, though they say it's too early."
    },
    {
-    "section": "g39-1088",
-    "use": "I filed two claims for lost mail with USPS and got paid out both times."
-   },
-   {
     "section": "g39-1093",
     "use": "I filed a USPS claim but it was denied because I couldn't prove the card's value."
-   },
-   {
-    "section": "g39-1110",
-    "use": "I ship tracked with USPS and have lost 4 of about 200 parcels this year."
    },
    {
     "section": "g39-1072",
@@ -1008,6 +920,18 @@
    {
     "section": "g39-1158",
     "use": "Ship singles by plain mail, which has become too much of a headache without a higher shipping charge."
+   },
+   {
+    "section": "g39-1092",
+    "use": "USPS customer service followed up on my missing package."
+   },
+   {
+    "section": "g39-1088",
+    "use": "My USPS insurance claim paid promptly and I'm more confident using them now."
+   },
+   {
+    "section": "g39-1110",
+    "use": "Send cards by First Class letter or a Click-N-Ship label and try to get a tracking number from it."
    }
   ]
  },
@@ -1022,16 +946,8 @@
     "use": "Customers return to my Whatnot shows and real relationships are developing."
    },
    {
-    "section": "g39-741",
-    "use": "I stream on Whatnot to sell my Pokémon cards."
-   },
-   {
     "section": "g39-1053",
     "use": "My friend's Whatnot card orders keep arriving bent and damaged."
-   },
-   {
-    "section": "g39-1081",
-    "use": "I sell Pokemon cards on Whatnot and share my numbers openly."
    },
    {
     "section": "g39-1117",
@@ -1096,6 +1012,10 @@
    {
     "section": "g39-1066",
     "use": "I search the price of each card as soon as a trade offer comes in."
+   },
+   {
+    "section": "g39-772",
+    "use": "I googled the print-run numbers to check the claim."
    }
   ]
  },
@@ -1110,10 +1030,6 @@
     "use": "It taught me all the rules so I lost the fear of messing up across the table."
    },
    {
-    "section": "g39-441",
-    "use": "Arena handles the play well but not the social side of the game."
-   },
-   {
     "section": "g39-999",
     "use": "I spent too many gems on Omenpaths draft on Arena."
    },
@@ -1124,10 +1040,6 @@
    {
     "section": "g39-323",
     "use": "I've given up on Arena; it's just not for me."
-   },
-   {
-    "section": "g39-870",
-    "use": "plays limited there"
    }
   ]
  },
@@ -1137,10 +1049,6 @@
   "url": "https://www.kickstarter.com",
   "domain": "kickstarter.com",
   "placements": [
-   {
-    "section": "g39-682",
-    "use": "I'll search Kickstarter to find a publisher that fits my game."
-   },
    {
     "section": "g39-1048",
     "use": "We backed the game early on Kickstarter for several boxes."
@@ -1166,10 +1074,6 @@
   "domain": "pokemoncenter.com",
   "placements": [
    {
-    "section": "g39-629",
-    "use": "I buy some packs from the Pokémon Center."
-   },
-   {
     "section": "g39-1106",
     "use": "Next time I'll preorder straight from the Pokémon Center instead of the local shop."
    },
@@ -1178,12 +1082,12 @@
     "use": "Hold a timed entry slot and hope it is early enough to get the items."
    },
    {
-    "section": "g39-908",
-    "use": "Buy the trainer box direct and see how the maker packs and treats what I paid for."
-   },
-   {
     "section": "g39-1021",
     "use": "Watch how easily people got stock in the latest drop to judge whether demand is cooling."
+   },
+   {
+    "section": "g39-904",
+    "use": "Buy the trainer box direct and see how the maker packs and treats what I paid for."
    }
   ]
  },
@@ -1208,10 +1112,6 @@
    {
     "section": "g39-1110",
     "use": "FedEx held my shipment of Pokémon tins at customs and asked for a certificate."
-   },
-   {
-    "section": "g39-1100",
-    "use": "I still take responsibility for the loss despite FedEx's handling."
    }
   ]
  },
@@ -1224,6 +1124,10 @@
    {
     "section": "g39-999",
     "use": "I order from the Japanese Pokemon Center Online through Buyee and still get an insanely good deal with shipping."
+   },
+   {
+    "section": "g39-1087",
+    "use": "Ask the buying service to take up a problem with a seller I cannot reach myself."
    }
   ]
  },
@@ -1254,10 +1158,6 @@
     "use": "I'm planning to stream RPG sessions on Twitch but every category choice either irks people or buries the stream."
    },
    {
-    "section": "g39-823",
-    "use": "Following games rather than channels on Twitch made it more pleasurable on my phone, but the D&D follow won't stick."
-   },
-   {
     "section": "g39-740",
     "use": "Record the weekly news live and roll straight into the tournament."
    }
@@ -1276,10 +1176,6 @@
    {
     "section": "g39-54",
     "use": "I filter EDHREC for decks with Thalia and without Soul Warden so lifegain cards drop off the page."
-   },
-   {
-    "section": "g39-171",
-    "use": "I look at which decks drive a card's EDHREC number to judge whether it's reasonable."
    },
    {
     "section": "g39-269",
@@ -1338,24 +1234,12 @@
   "domain": "chatgpt.com",
   "placements": [
    {
-    "section": "g39-709",
-    "use": "I worked through the print settings with ChatGPT and chose premium semi-gloss."
+    "section": "g39-1054",
+    "use": "I asked it what collectors could do when graded cards go missing."
    },
    {
-    "section": "g39-1053",
-    "use": "I asked it what collectors could do when graded cards go missing."
-   }
-  ]
- },
- {
-  "name": "Book-Off",
-  "kind": "tool",
-  "url": "https://www.bookoff.co.jp",
-  "domain": "bookoff.co.jp",
-  "placements": [
-   {
-    "section": "g39-851",
-    "use": "I found a card I'd never seen at 20% off in Book-Off's trading card section."
+    "section": "g39-709",
+    "use": "I work through printer settings with ChatGPT."
    }
   ]
  },
@@ -1365,10 +1249,6 @@
   "url": "https://boardgamearena.com",
   "domain": "boardgamearena.com",
   "placements": [
-   {
-    "section": "g39-849",
-    "use": "Being able to play my cards on BGA was a big reason I went all-in on Altered."
-   },
    {
     "section": "g39-827",
     "use": "Play the starter decks online while I wait for my own copy to arrive."
@@ -1390,24 +1270,12 @@
     "use": "I join Commander lobbies on SpellTable and pick a deck that fits the lobby's power level."
    },
    {
-    "section": "g39-420",
-    "use": "I mostly play Commander online on SpellTable."
-   },
-   {
-    "section": "g39-463",
-    "use": "I've used SpellTable for years to play remotely and keep finding fun tools in it."
-   },
-   {
     "section": "g39-180",
     "use": "I play EDH games in SpellTable lobbies."
    },
    {
     "section": "g39-231",
     "use": "I played my first three Commander games on SpellTable."
-   },
-   {
-    "section": "g39-423",
-    "use": "SpellTable gave me a better webcam experience when I played Magic."
    },
    {
     "section": "g39-460",
@@ -1432,6 +1300,14 @@
    {
     "section": "g39-823",
     "use": "I search cards in SpellTable but the list is one unsortable column."
+   },
+   {
+    "section": "g39-420",
+    "use": "Play over webcam with strangers, which I was too anxious to try until recently."
+   },
+   {
+    "section": "g39-463",
+    "use": "I play on SpellTable with two flex lights set at the right angle."
    }
   ]
  },
@@ -1494,32 +1370,12 @@
   "domain": "cgccards.com",
   "placements": [
    {
-    "section": "g39-817",
-    "use": "They graded my charity cards without charging me."
-   },
-   {
     "section": "g39-1020",
     "use": "I'm considering grading with them instead."
    },
    {
-    "section": "g39-990",
-    "use": "I'm grading through Fanatics because its PSA grading prices look cheap right now."
-   },
-   {
     "section": "g39-1208",
     "use": "I send cards through the CGC and Fanatics grade-and-consign service, and it has been smooth."
-   }
-  ]
- },
- {
-  "name": "Steam",
-  "kind": "tool",
-  "url": "https://store.steampowered.com",
-  "domain": "store.steampowered.com",
-  "placements": [
-   {
-    "section": "g39-326",
-    "use": "I bought Time Stranger on Steam on launch day."
    }
   ]
  },
@@ -1550,10 +1406,6 @@
     "use": "I hold a second-wave preorder with no firm arrival date."
    },
    {
-    "section": "g39-1061",
-    "use": "I sent my cards to PSA through GameStop and figured it would be fine."
-   },
-   {
     "section": "g39-856",
     "use": "Check it as my last place to find the cards when everywhere else is out."
    }
@@ -1582,16 +1434,8 @@
     "use": "I play on Talishar but refuse to play against Kano and D-React Boltyn there."
    },
    {
-    "section": "g39-457",
-    "use": "As a dad I can play Flesh and Blood on Talishar, which is a blessing."
-   },
-   {
     "section": "g39-460",
     "use": "I play Silver Age with my long-distance friends on Talishar and we always have a blast."
-   },
-   {
-    "section": "g39-819",
-    "use": "I love that the Talishar roguelike mode is back."
    },
    {
     "section": "g39-42",
@@ -1602,8 +1446,12 @@
     "use": "Play the deck I like online because the paper list costs more than I will pay."
    },
    {
-    "section": "g39-441",
-    "use": "I played heavily on Talishar and got good at beating its AI."
+    "section": "g39-458",
+    "use": "As a dad I can play Flesh and Blood on Talishar, which is a blessing."
+   },
+   {
+    "section": "g39-819",
+    "use": "Talishar has become my backup for practice since my Armory is an hour away."
    }
   ]
  },
@@ -1646,16 +1494,12 @@
   "domain": "www.mtgo.com",
   "placements": [
    {
-    "section": "g39-462",
-    "use": "Magic Online is my only way to play since my housemates aren't interested, and I wish there were something else."
-   },
-   {
-    "section": "g39-491",
-    "use": "I used to play a lot on Magic Online, but screens give me real trouble now."
-   },
-   {
     "section": "g39-42",
     "use": "Play matches online with a friend who can ask about each decision."
+   },
+   {
+    "section": "g39-462",
+    "use": "I thought I'd read you have to buy your cards again to play on Magic Online."
    }
   ]
  },
@@ -1700,10 +1544,6 @@
    {
     "section": "g39-139",
     "use": "I checked the card text on Gatherer the next morning and saw my opponent had played Zurgo wrong all night."
-   },
-   {
-    "section": "g39-236",
-    "use": "Checked whether a card was Standard legal."
    },
    {
     "section": "g39-888",
@@ -1786,10 +1626,6 @@
   "domain": "www.tabletopsimulator.com",
   "placements": [
    {
-    "section": "g39-203",
-    "use": "I tried it on TTS and playing digitally is not my thing."
-   },
-   {
     "section": "g39-211",
     "use": "I tried playing Commander on Tabletop Simulator but it never felt as fun as playing in person."
    },
@@ -1798,16 +1634,8 @@
     "use": "I practised the game with friends on Tabletop Simulator before release."
    },
    {
-    "section": "g39-254",
-    "use": "I plan to learn scripting in Tabletop Simulator using my current card game as practice."
-   },
-   {
     "section": "g39-323",
     "use": "I might try the game on TTS first to see if the heroes and villains interest me enough."
-   },
-   {
-    "section": "g39-338",
-    "use": "I sometimes test future releases on TTS with my cousin."
    },
    {
     "section": "g39-420",
@@ -1830,12 +1658,12 @@
     "use": "I play Magic on it using photos of my own cards."
    },
    {
-    "section": "g39-813",
-    "use": "I play Warhammer in TTS and had to allow its permissions to load it."
-   },
-   {
     "section": "g39-823",
     "use": "I'd rather play on TTS and stay in control than use the automated client."
+   },
+   {
+    "section": "g39-423",
+    "use": "I want to play Kill Team on Tabletop Simulator but can't find opponents."
    }
   ]
  },
@@ -1845,10 +1673,6 @@
   "url": "https://zoom.us",
   "domain": "zoom.us",
   "placements": [
-   {
-    "section": "g39-204",
-    "use": "We play Codenames over Zoom when we can't meet in person."
-   },
    {
     "section": "g39-733",
     "use": "I play remote games over Zoom with my document camera and it works great."
@@ -1866,10 +1690,6 @@
     "use": "I made a Modern game on Cockatrice and waited an hour and a half with nobody joining."
    },
    {
-    "section": "g39-241",
-    "use": "I wanted to join Cockatrice again after leaving it a year ago."
-   },
-   {
     "section": "g39-421",
     "use": "I registered on the Cockatrice servers I could join, but there is nobody there to play."
    },
@@ -1880,10 +1700,6 @@
    {
     "section": "g39-462",
     "use": "We still play Magic together on Cockatrice since we moved apart."
-   },
-   {
-    "section": "g39-711",
-    "use": "I'm happy Cockatrice now downloads non-promo art by default and the dark theme looks great."
    },
    {
     "section": "g39-780",
@@ -1900,6 +1716,18 @@
    {
     "section": "g39-1268",
     "use": "I play on Cockatrice and I'm heartbroken by the news about its developer."
+   },
+   {
+    "section": "g39-232",
+    "use": "I wanted to join Cockatrice again after leaving it a year ago."
+   },
+   {
+    "section": "g39-817",
+    "use": "I can't get Yu-Gi-Oh card art to appear in Cockatrice."
+   },
+   {
+    "section": "g39-823",
+    "use": "I can't get Yu-Gi-Oh card art to appear in Cockatrice."
    }
   ]
  },
@@ -1912,10 +1740,6 @@
    {
     "section": "g39-248",
     "use": "Play a loaner deck in a limited-time event without having to build it myself."
-   },
-   {
-    "section": "g39-658",
-    "use": "Tried it for the feel I wanted and didn't get it, so I started my own game."
    }
   ]
  },
@@ -1932,10 +1756,6 @@
    {
     "section": "g39-284",
     "use": "Hosts their classic unpowered cube list."
-   },
-   {
-    "section": "g39-286",
-    "use": "My cube is on Cube Cobra, but I still need a way to draft it online with my friends."
    }
   ]
  },
@@ -1964,10 +1784,6 @@
    {
     "section": "g39-999",
     "use": "I check its score before deciding whether the game is worth buying."
-   },
-   {
-    "section": "g39-1118",
-    "use": "I compared my copy against the errata PDF published on BGG to identify my printing."
    }
   ]
  },
@@ -1982,7 +1798,7 @@
     "use": "Play online now that the local scene has dried up."
    },
    {
-    "section": "g39-566",
+    "section": "g39-562",
     "use": "Play beginner teaching games online with other fresh players instead of facing veterans."
    }
   ]
@@ -2032,18 +1848,6 @@
    {
     "section": "g39-658",
     "use": "Do some light playtesting of my custom deck online and find it loops too much."
-   }
-  ]
- },
- {
-  "name": "Yu-Gi-Oh! Duel Links",
-  "kind": "product",
-  "url": "https://www.konami.com/yugioh/duel_links",
-  "domain": "duellinks.konami.net",
-  "placements": [
-   {
-    "section": "g39-658",
-    "use": "Tried it for the feel I wanted and didn't get it, so I started my own game."
    }
   ]
  },
@@ -2112,10 +1916,6 @@
    {
     "section": "g39-815",
     "use": "Build a custom template to draft my Lorcana cube online."
-   },
-   {
-    "section": "g39-870",
-    "use": "publishes card-pool files so the cube can be drafted online"
    }
   ]
  },
@@ -2238,12 +2038,8 @@
   "domain": "manapool.com",
   "placements": [
    {
-    "section": "g39-1004",
-    "use": "I switched to Manapool."
-   },
-   {
-    "section": "g39-1107",
-    "use": "I switched to Manapool."
+    "section": "g39-1053",
+    "use": "Manapool had my first missing order too."
    }
   ]
  },
@@ -2253,10 +2049,6 @@
   "url": "https://www.bandai-tcg-plus.com",
   "domain": "bandai-tcg-plus.com",
   "placements": [
-   {
-    "section": "g39-1065",
-    "use": "Look up my shop's prerelease listing, though it is wrong often enough that I phone as well."
-   },
    {
     "section": "g39-1114",
     "use": "Register my deck and results in the app, then get told to write them on paper too."
@@ -2282,12 +2074,24 @@
   "domain": "www.ups.com",
   "placements": [
    {
-    "section": "g39-1093",
+    "section": "g39-1101",
+    "use": "I appealed the damage claim with UPS by phone."
+   },
+   {
+    "section": "g39-1054",
+    "use": "The driver lost or stole the package of cards I sold; I got my money but the package is still lost."
+   },
+   {
+    "section": "g39-1090",
     "use": "I have to start a UPS investigation for my lost high-value package."
    },
    {
-    "section": "g39-1101",
-    "use": "I appealed the damage claim with UPS by phone."
+    "section": "g39-1092",
+    "use": "My damage claim paid out and they even covered return shipping."
+   },
+   {
+    "section": "g39-1107",
+    "use": "I have to go through UPS to open an investigation on a lost shipment."
    }
   ]
  },
@@ -2300,18 +2104,6 @@
    {
     "section": "g39-1124",
     "use": "Sell on it and get my withdrawals blocked and my daily orders capped."
-   }
-  ]
- },
- {
-  "name": "Melee",
-  "kind": "product",
-  "url": "https://melee.gg",
-  "domain": "melee.gg",
-  "placements": [
-   {
-    "section": "g39-1130",
-    "use": "Check how many places the event still shows open before I go to the store."
    }
   ]
  },
@@ -2344,6 +2136,30 @@
    {
     "section": "g39-1206",
     "use": "Apply for a direct account so I can get product, and get told to host tournaments first."
+   }
+  ]
+ },
+ {
+  "name": "Telegram",
+  "kind": "tool",
+  "url": "https://telegram.org",
+  "domain": "telegram.org",
+  "placements": [
+   {
+    "section": "g39-423",
+    "use": "Start a group chat for players of my game because I cannot find a good one."
+   }
+  ]
+ },
+ {
+  "name": "Book-Off",
+  "kind": "tool",
+  "url": "https://www.bookoff.co.jp",
+  "domain": "bookoff.co.jp",
+  "placements": [
+   {
+    "section": "g39-847",
+    "use": "I found a discounted card I'd never seen in Book-Off's trading card section."
    }
   ]
  }
